@@ -1,0 +1,14 @@
+{
+  "dataset_source": "全部照片均为校内拍摄",
+  "source_type": "campus_photo",
+  "campus_flag": 1,
+  "source_statement_basis": "dataset owner statement",
+  "classes": [
+    "玉兰",
+    "蓝花楹",
+    "紫藤"
+  ],
+  "images": 892,
+  "capture_dates_and_specific_locations": "not provided; not inferred",
+  "labeling": "labels supplied through the three class folders"
+}

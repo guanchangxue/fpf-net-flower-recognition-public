@@ -1,0 +1,35 @@
+{
+  "scheme": "70/15/15",
+  "seed": 20261103,
+  "counts_per_class": {
+    "magnolia_denudata": {
+      "train": 210,
+      "val": 45,
+      "test": 45
+    },
+    "jacaranda_mimosifolia": {
+      "train": 204,
+      "val": 44,
+      "test": 44
+    },
+    "wisteria_sinensis": {
+      "train": 210,
+      "val": 45,
+      "test": 45
+    }
+  },
+  "overall_counts": {
+    "train": 624,
+    "test": 134,
+    "val": 134
+  },
+  "group_preserving": true,
+  "source_groups": 864,
+  "duplicate_or_scene_groups": 27,
+  "rounding": "round train and validation per class; test receives remainder",
+  "all_original_images_retained": true,
+  "source_group_method": "pHash DCT 64-bit <=12 or dHash <=5 candidate search, visual review; byte-identical, confirmed crops/reencodes and two visually confirmed same-scene/session pairs grouped; all original images retained",
+  "source_metadata_limit": "No capture/source metadata; visually confirmed groups only",
+  "original_pixels_and_exif_preserved": true,
+  "loader_exif_behavior": "Original loader does not apply EXIF transpose; retained"
+}

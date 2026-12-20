@@ -1,0 +1,10 @@
+{
+  "lock_kind": "subset export integrity only; created after test evaluation; not the historical model selection lock",
+  "created_after_test_evaluation": true,
+  "historical_selection_lock": "../../provenance/original_selection_lock.json",
+  "historical_selection_lock_sha256": "b55587f0810f57846c2277fce767dbe1c1af9710d77fb5aaa3c3263fa13a5056",
+  "historical_screen_test_seen": false,
+  "protocol_sha256": "55bc0b1620b5b2936f3b2bc9e42f3aa1c7eeb9ca48667bbb1a8a72f2def25339",
+  "validation_runs_sha256": "38307e6a2980d53d83300df01ab0fecb1427ee30445388ac16192d6c7ee34c75",
+  "cache_index_sha256": "54ef5458ca3c4106a8abeea77dcfab92459dac98d918d770908d975e9968e6f0"
+}

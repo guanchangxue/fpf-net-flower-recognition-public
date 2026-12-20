@@ -1,0 +1,54 @@
+
+COMMAND ['C:\\Users\\Ayaka\\.conda\\envs\\ubench\\python.exe', 'run_ablation.py', '--data', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\data\\new_flowers_70_15_15', '--comparison', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\models\\comparison', '--output', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\models\\ablation', '--phase', 'train', '--resume']
+C:\Users\Ayaka\.conda\envs\ubench\Lib\site-packages\pydantic\_internal\_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+C:\Users\Ayaka\.conda\envs\ubench\Lib\site-packages\pydantic\_internal\_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+baseline seed=11 epoch=1 val_f1=0.9254
+baseline seed=11 epoch=50 val_f1=0.9553
+baseline seed=11 epoch=100 val_f1=0.9477
+baseline seed=11 epoch=150 val_f1=0.9477
+baseline seed=22 epoch=1 val_f1=0.9250
+baseline seed=22 epoch=50 val_f1=0.9626
+baseline seed=22 epoch=100 val_f1=0.9626
+baseline seed=22 epoch=150 val_f1=0.9553
+baseline seed=33 epoch=1 val_f1=0.9328
+baseline seed=33 epoch=50 val_f1=0.9625
+baseline seed=33 epoch=100 val_f1=0.9404
+baseline seed=33 epoch=150 val_f1=0.9404
+pscf seed=11 epoch=1 val_f1=0.9254
+pscf seed=11 epoch=50 val_f1=0.9477
+pscf seed=11 epoch=100 val_f1=0.9404
+pscf seed=11 epoch=150 val_f1=0.9404
+pscf seed=22 epoch=1 val_f1=0.9250
+pscf seed=22 epoch=50 val_f1=0.9700
+pscf seed=22 epoch=100 val_f1=0.9553
+pscf seed=22 epoch=150 val_f1=0.9553
+pscf seed=33 epoch=1 val_f1=0.9328
+pscf seed=33 epoch=50 val_f1=0.9478
+pscf seed=33 epoch=100 val_f1=0.9404
+pscf seed=33 epoch=150 val_f1=0.9404
+fsag seed=11 epoch=1 val_f1=0.9254
+fsag seed=11 epoch=50 val_f1=0.9480
+fsag seed=11 epoch=100 val_f1=0.9406
+fsag seed=11 epoch=150 val_f1=0.9406
+fsag seed=22 epoch=1 val_f1=0.9250
+fsag seed=22 epoch=50 val_f1=0.9480
+fsag seed=22 epoch=100 val_f1=0.9332
+fsag seed=22 epoch=150 val_f1=0.9332
+fsag seed=33 epoch=1 val_f1=0.9328
+fsag seed=33 epoch=50 val_f1=0.9256
+fsag seed=33 epoch=100 val_f1=0.9256
+fsag seed=33 epoch=150 val_f1=0.9256
+pscf_fsag seed=11 epoch=1 val_f1=0.9254
+pscf_fsag seed=11 epoch=50 val_f1=0.9553
+pscf_fsag seed=11 epoch=100 val_f1=0.9553
+pscf_fsag seed=11 epoch=150 val_f1=0.9480
+pscf_fsag seed=22 epoch=1 val_f1=0.9250
+pscf_fsag seed=22 epoch=50 val_f1=0.9553
+pscf_fsag seed=22 epoch=100 val_f1=0.9406
+pscf_fsag seed=22 epoch=150 val_f1=0.9406
+pscf_fsag seed=33 epoch=1 val_f1=0.9328
+pscf_fsag seed=33 epoch=50 val_f1=0.9256
+pscf_fsag seed=33 epoch=100 val_f1=0.9256
+pscf_fsag seed=33 epoch=150 val_f1=0.9256

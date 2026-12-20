@@ -1,0 +1,61 @@
+
+COMMAND ['C:\\Users\\Ayaka\\.conda\\envs\\ubench\\python.exe', 'run_ablation.py', '--data', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\data\\new_flowers_70_15_15', '--comparison', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\models\\comparison', '--output', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\models\\ablation', '--phase', 'evaluate', '--resume']
+C:\Users\Ayaka\.conda\envs\ubench\Lib\site-packages\pydantic\_internal\_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+C:\Users\Ayaka\.conda\envs\ubench\Lib\site-packages\pydantic\_internal\_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+cached fastvit_t8/test: [134, 192, 14, 14]
+[
+  {
+    "variant": "baseline",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "accuracy_mean": 0.9328358208955224,
+    "accuracy_std_ddof0": 0.0,
+    "macro_f1_mean": 0.9328798075111729,
+    "macro_f1_std_ddof0": 5.279340938682532e-05,
+    "trainable_parameters": 2087475
+  },
+  {
+    "variant": "pscf",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "accuracy_mean": 0.937810945273632,
+    "accuracy_std_ddof0": 0.009307605439736159,
+    "macro_f1_mean": 0.9378840140257183,
+    "macro_f1_std_ddof0": 0.009288649888517918,
+    "trainable_parameters": 2192980
+  },
+  {
+    "variant": "fsag",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "accuracy_mean": 0.937810945273632,
+    "accuracy_std_ddof0": 0.0035179441850077087,
+    "macro_f1_mean": 0.9378881270800479,
+    "macro_f1_std_ddof0": 0.0035936266115073044,
+    "trainable_parameters": 2161997
+  },
+  {
+    "variant": "pscf_fsag",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "accuracy_mean": 0.9402985074626867,
+    "accuracy_std_ddof0": 1.1102230246251565e-16,
+    "macro_f1_mean": 0.9404117489372613,
+    "macro_f1_std_ddof0": 4.887416705448421e-05,
+    "trainable_parameters": 2267502
+  }
+]

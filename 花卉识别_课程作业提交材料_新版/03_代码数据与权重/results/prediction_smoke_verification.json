@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "source": "comparison",
+      "image_id": "jacaranda_mimosifolia/3 (100).png",
+      "prediction": "wisteria_sinensis",
+      "matches_saved_test_prediction": true
+    },
+    {
+      "source": "ablation",
+      "image_id": "jacaranda_mimosifolia/3 (100).png",
+      "prediction": "wisteria_sinensis",
+      "matches_saved_test_prediction": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "original_package": "C:\\Users\\Ayaka\\Desktop\\花卉识别_课程作业提交材料\\04_代码数据与权重",
+  "original_sources_sha256": {
+    "benchmark_backbones.py": "1873e8c09c489664c1dd796d5171499c1d288fb9102ac142d1b590581e735cc3",
+    "fastvit_flower_specialized.py": "7b7759bfdb839d313b0be5c96a94f208177e57c662eff1b2de0bd2ccd7edaf3e",
+    "predict_fastvit_specialized.py": "3b04722cab8347d37b2d77123c753d69ca45d39e4dbedaf9ff90ea438eb65d62",
+    "predict_flower900_benchmark.py": "84227754aa4a50bc546fe43b1036aacf20413dae71a0fe5f77caa398648bbc1d",
+    "test_benchmark_backbones.py": "0b51e6da0befaf639e841bc8b600a93c6eccc8e87e7c10be90f9c5d82423a55b",
+    "test_fastvit_specialized.py": "5dd2d972df92f0bc1830ffe1c888c65b60e9cbd1ed3376d72fbcb4596b697207",
+    "train_fastvit900_specialized.py": "9dff612044d8e7698a6003367c7c4dead19ef1cdfbfc8abfb843df9846b84c39",
+    "train_fastvit900_staged.py": "107898d7bd3a910192eff1fe13b293cec293e139ce2262c17b2d867614fb8dfe",
+    "train_flower900_benchmark.py": "d3e47d3bf93bffd58382253b7e1977dc3baad1ca1a26f797fafc4f5216fbf97e"
+  },
+  "input_class_folders": [
+    "C:/Users/Ayaka/Desktop/玉兰",
+    "C:/Users/Ayaka/Desktop/花卉识别/蓝花楹",
+    "C:/Users/Ayaka/Desktop/花卉识别/紫藤"
+  ],
+  "new_dataset": "data/new_flowers_70_15_15",
+  "input_files_modified": false,
+  "training_hyperparameters_preserved": true,
+  "interpretation": "preserve actual archived implementations; comparison freezes BN affine, specialized ablation trains BN affine",
+  "original_source_verified": true
+}

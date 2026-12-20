@@ -1,0 +1,73 @@
+{
+  "purpose": "source verification evidence, not a newly executed subset verification",
+  "source_package": "花卉识别_扩展基线对比实验_20261114",
+  "reports": {
+    "verification.json": {
+      "sha256": "5c52b0d2d6cce3f28048100ef2edfac0f42041086ae8a3ba4d71d32fffce6c4f",
+      "passed": true,
+      "check_count": 2969,
+      "failure_count": 0
+    },
+    "image_inference_verification.json": {
+      "sha256": "ea222fb5a87993a61994070ad7641832f9cc6b3d11461e2a1c9c2265488d84c6",
+      "passed": true,
+      "check_count": 814,
+      "failure_count": 0
+    }
+  },
+  "resnet34_image_spot_check": [
+    {
+      "model": "resnet34",
+      "seed": 11,
+      "image_ids": [
+        "magnolia_denudata/1 (101).png",
+        "jacaranda_mimosifolia/3 (100).png",
+        "wisteria_sinensis/2 (10).jpg"
+      ],
+      "max_absolute_error": 0.0,
+      "microbatch_max_absolute_error": 0.00016176700592041016,
+      "prefix_batch_size": 64,
+      "tail_batch_size": 128,
+      "expected_probabilities": [
+        [
+          0.9347702860832214,
+          0.020980587229132652,
+          0.044249214231967926
+        ],
+        [
+          0.039093323051929474,
+          0.6619718670845032,
+          0.29893478751182556
+        ],
+        [
+          0.09282545745372772,
+          0.5122026801109314,
+          0.3949718773365021
+        ]
+      ],
+      "fresh_probabilities": [
+        [
+          0.9347702860832214,
+          0.020980587229132652,
+          0.044249214231967926
+        ],
+        [
+          0.039093323051929474,
+          0.6619718670845032,
+          0.29893478751182556
+        ],
+        [
+          0.09282545745372772,
+          0.5122026801109314,
+          0.3949718773365021
+        ]
+      ],
+      "predictions": [
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    }
+  ]
+}

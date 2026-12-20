@@ -1,0 +1,8 @@
+{
+  "resnet18_train_prefix.pt": "4ada32c3c8da1eb2c5f2c693eb64c8a04378b96ea4f68267f8f0ea9269c2cc10",
+  "resnet18_val_prefix.pt": "868fa909f16ccc2a7d7ccba6a42c02b457db00c24eb49b3fa208c464a8fd1524",
+  "deit_tiny_patch16_224_train_prefix.pt": "cdd97dd08f79f426a703bbeebffbb5ed13b4b04f03cbb5a446918ae680b3d54f",
+  "deit_tiny_patch16_224_val_prefix.pt": "79502dc6aef086d69a84dca14d683fdbd3c6612222b058d8a2187e0d1cfcd876",
+  "fastvit_t8_train_prefix.pt": "200396c60b17ee926265fbe64439bb754d5b8bb3178822b9e16967ba443dd85c",
+  "fastvit_t8_val_prefix.pt": "5a9638a9747a393892db0e8142a3ec0e325dc1a7b00ff18a0782b44cb300e56e"
+}

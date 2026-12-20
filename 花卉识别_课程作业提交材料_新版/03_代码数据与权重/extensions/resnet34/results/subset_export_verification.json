@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "check_count": 28,
+  "failure_count": 0,
+  "checks": [
+    {
+      "check": "filtered validation records byte-value equality with source",
+      "passed": true
+    },
+    {
+      "check": "filtered test records unchanged",
+      "passed": true
+    },
+    {
+      "check": "filtered test summary unchanged",
+      "passed": true
+    },
+    {
+      "check": "common test metadata unchanged: classes",
+      "passed": true
+    },
+    {
+      "check": "common test metadata unchanged: test_image_ids",
+      "passed": true
+    },
+    {
+      "check": "common test metadata unchanged: test_labels",
+      "passed": true
+    },
+    {
+      "check": "common test metadata unchanged: test_groups",
+      "passed": true
+    },
+    {
+      "check": "common test metadata unchanged: prior_test_exposure",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_frozen_seed11.pth",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_warm_seed11.pth",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_frozen_seed22.pth",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_warm_seed22.pth",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_frozen_seed33.pth",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_warm_seed33.pth",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_train_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_val_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/resnet34_test_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/source_snapshot/benchmark_backbones.py",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: models/comparison/source_snapshot/train_flower900_benchmark.py",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: weights/resnet34_a1_in1k.safetensors",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: weights/resnet34_hub_metadata.json",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: weights/resnet34_model_card.md",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: weights/resnet34_pretrained_config.json",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: weights/resnet34_provenance.json",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: provenance/original_protocol.json",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: provenance/original_selection_lock.json",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: environment_effective.json",
+      "passed": true
+    },
+    {
+      "check": "source/target SHA equality: requirements.txt",
+      "passed": true
+    }
+  ],
+  "mode": "direct source-to-subset equality; no retraining or numerical alteration"
+}

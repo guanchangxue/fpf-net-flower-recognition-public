@@ -1,0 +1,194 @@
+
+COMMAND ['C:\\Users\\Ayaka\\.conda\\envs\\ubench\\python.exe', 'train_flower900_benchmark.py', 'screen', '--data', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\data\\new_flowers_70_15_15', '--output', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\models\\comparison', '--models', 'resnet18', 'deit_tiny_patch16_224', 'fastvit_t8', '--epochs', '150', '--seeds', '11', '22', '33']
+C:\Users\Ayaka\.conda\envs\ubench\Lib\site-packages\pydantic\_internal\_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+C:\Users\Ayaka\.conda\envs\ubench\Lib\site-packages\pydantic\_internal\_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+cached resnet18/train: [624, 256, 14, 14]
+cached resnet18/val: [134, 256, 14, 14]
+frozen resnet18 seed=11 epoch=1 val_f1=0.5159
+frozen resnet18 seed=11 epoch=50 val_f1=0.8587
+frozen resnet18 seed=11 epoch=100 val_f1=0.8740
+frozen resnet18 seed=11 epoch=150 val_f1=0.8740
+warm resnet18 seed=11 epoch=1 val_f1=0.8667
+warm resnet18 seed=11 epoch=50 val_f1=0.8740
+warm resnet18 seed=11 epoch=100 val_f1=0.8740
+warm resnet18 seed=11 epoch=150 val_f1=0.8740
+frozen resnet18 seed=22 epoch=1 val_f1=0.5225
+frozen resnet18 seed=22 epoch=50 val_f1=0.8740
+frozen resnet18 seed=22 epoch=100 val_f1=0.8666
+frozen resnet18 seed=22 epoch=150 val_f1=0.8666
+warm resnet18 seed=22 epoch=1 val_f1=0.8740
+warm resnet18 seed=22 epoch=50 val_f1=0.8740
+warm resnet18 seed=22 epoch=100 val_f1=0.8740
+warm resnet18 seed=22 epoch=150 val_f1=0.8819
+frozen resnet18 seed=33 epoch=1 val_f1=0.2172
+frozen resnet18 seed=33 epoch=50 val_f1=0.8667
+frozen resnet18 seed=33 epoch=100 val_f1=0.8740
+frozen resnet18 seed=33 epoch=150 val_f1=0.8740
+warm resnet18 seed=33 epoch=1 val_f1=0.8740
+warm resnet18 seed=33 epoch=50 val_f1=0.8740
+warm resnet18 seed=33 epoch=100 val_f1=0.8819
+warm resnet18 seed=33 epoch=150 val_f1=0.8819
+cached deit_tiny_patch16_224/train: [624, 197, 192]
+cached deit_tiny_patch16_224/val: [134, 197, 192]
+frozen deit_tiny_patch16_224 seed=11 epoch=1 val_f1=0.4679
+frozen deit_tiny_patch16_224 seed=11 epoch=50 val_f1=0.9038
+frozen deit_tiny_patch16_224 seed=11 epoch=100 val_f1=0.9111
+frozen deit_tiny_patch16_224 seed=11 epoch=150 val_f1=0.9112
+warm deit_tiny_patch16_224 seed=11 epoch=1 val_f1=0.9185
+warm deit_tiny_patch16_224 seed=11 epoch=50 val_f1=0.9112
+warm deit_tiny_patch16_224 seed=11 epoch=100 val_f1=0.9258
+warm deit_tiny_patch16_224 seed=11 epoch=150 val_f1=0.9258
+frozen deit_tiny_patch16_224 seed=22 epoch=1 val_f1=0.2993
+frozen deit_tiny_patch16_224 seed=22 epoch=50 val_f1=0.9184
+frozen deit_tiny_patch16_224 seed=22 epoch=100 val_f1=0.9184
+frozen deit_tiny_patch16_224 seed=22 epoch=150 val_f1=0.9184
+warm deit_tiny_patch16_224 seed=22 epoch=1 val_f1=0.9257
+warm deit_tiny_patch16_224 seed=22 epoch=50 val_f1=0.9184
+warm deit_tiny_patch16_224 seed=22 epoch=100 val_f1=0.9184
+warm deit_tiny_patch16_224 seed=22 epoch=150 val_f1=0.9184
+frozen deit_tiny_patch16_224 seed=33 epoch=1 val_f1=0.4025
+frozen deit_tiny_patch16_224 seed=33 epoch=50 val_f1=0.9186
+frozen deit_tiny_patch16_224 seed=33 epoch=100 val_f1=0.9186
+frozen deit_tiny_patch16_224 seed=33 epoch=150 val_f1=0.9186
+warm deit_tiny_patch16_224 seed=33 epoch=1 val_f1=0.9186
+warm deit_tiny_patch16_224 seed=33 epoch=50 val_f1=0.9186
+warm deit_tiny_patch16_224 seed=33 epoch=100 val_f1=0.9186
+warm deit_tiny_patch16_224 seed=33 epoch=150 val_f1=0.9186
+cached fastvit_t8/train: [624, 192, 14, 14]
+cached fastvit_t8/val: [134, 192, 14, 14]
+frozen fastvit_t8 seed=11 epoch=1 val_f1=0.5779
+frozen fastvit_t8 seed=11 epoch=50 val_f1=0.9180
+frozen fastvit_t8 seed=11 epoch=100 val_f1=0.9329
+frozen fastvit_t8 seed=11 epoch=150 val_f1=0.9329
+warm fastvit_t8 seed=11 epoch=1 val_f1=0.9254
+warm fastvit_t8 seed=11 epoch=50 val_f1=0.9553
+warm fastvit_t8 seed=11 epoch=100 val_f1=0.9477
+warm fastvit_t8 seed=11 epoch=150 val_f1=0.9477
+frozen fastvit_t8 seed=22 epoch=1 val_f1=0.5889
+frozen fastvit_t8 seed=22 epoch=50 val_f1=0.8953
+frozen fastvit_t8 seed=22 epoch=100 val_f1=0.9250
+frozen fastvit_t8 seed=22 epoch=150 val_f1=0.9401
+warm fastvit_t8 seed=22 epoch=1 val_f1=0.9250
+warm fastvit_t8 seed=22 epoch=50 val_f1=0.9626
+warm fastvit_t8 seed=22 epoch=100 val_f1=0.9626
+warm fastvit_t8 seed=22 epoch=150 val_f1=0.9553
+frozen fastvit_t8 seed=33 epoch=1 val_f1=0.5050
+frozen fastvit_t8 seed=33 epoch=50 val_f1=0.9101
+frozen fastvit_t8 seed=33 epoch=100 val_f1=0.9252
+frozen fastvit_t8 seed=33 epoch=150 val_f1=0.9328
+warm fastvit_t8 seed=33 epoch=1 val_f1=0.9328
+warm fastvit_t8 seed=33 epoch=50 val_f1=0.9551
+warm fastvit_t8 seed=33 epoch=100 val_f1=0.9404
+warm fastvit_t8 seed=33 epoch=150 val_f1=0.9404
+[
+  {
+    "name": "resnet18",
+    "display": "ResNet18",
+    "year": 2016,
+    "variant": "frozen",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 11176512,
+    "trainable_parameters": 1539,
+    "feature_dimension": 512,
+    "accuracy_mean": 0.8731343283582089,
+    "accuracy_std_ddof0": 0.0,
+    "macro_f1_mean": 0.8740460050804879,
+    "macro_f1_std_ddof0": 0.0
+  },
+  {
+    "name": "resnet18",
+    "display": "ResNet18",
+    "year": 2016,
+    "variant": "warm",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 11176512,
+    "trainable_parameters": 8390147,
+    "feature_dimension": 512,
+    "accuracy_mean": 0.8781094527363185,
+    "accuracy_std_ddof0": 0.0035179441850077087,
+    "macro_f1_mean": 0.8792992203484632,
+    "macro_f1_std_ddof0": 0.0037145875812366635
+  },
+  {
+    "name": "deit_tiny_patch16_224",
+    "display": "DeiT-Tiny",
+    "year": 2021,
+    "variant": "frozen",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 5524416,
+    "trainable_parameters": 579,
+    "feature_dimension": 192,
+    "accuracy_mean": 0.9203980099502487,
+    "accuracy_std_ddof0": 0.0035179441850077087,
+    "macro_f1_mean": 0.920907289733933,
+    "macro_f1_std_ddof0": 0.003356671034637007
+  },
+  {
+    "name": "deit_tiny_patch16_224",
+    "display": "DeiT-Tiny",
+    "year": 2021,
+    "variant": "warm",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 5524416,
+    "trainable_parameters": 890691,
+    "feature_dimension": 192,
+    "accuracy_mean": 0.9228855721393034,
+    "accuracy_std_ddof0": 0.003517944185007709,
+    "macro_f1_mean": 0.9233441889303177,
+    "macro_f1_std_ddof0": 0.0033793083525440327
+  },
+  {
+    "name": "fastvit_t8",
+    "display": "FastViT-T8",
+    "year": 2023,
+    "variant": "frozen",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 3257232,
+    "trainable_parameters": 2307,
+    "feature_dimension": 768,
+    "accuracy_mean": 0.9353233830845772,
+    "accuracy_std_ddof0": 0.003517944185007709,
+    "macro_f1_mean": 0.9352536933536544,
+    "macro_f1_std_ddof0": 0.0034040728819890935
+  },
+  {
+    "name": "fastvit_t8",
+    "display": "FastViT-T8",
+    "year": 2023,
+    "variant": "warm",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 3257232,
+    "trainable_parameters": 2073651,
+    "feature_dimension": 768,
+    "accuracy_mean": 0.962686567164179,
+    "accuracy_std_ddof0": 0.006093258066624838,
+    "macro_f1_mean": 0.9626233928407685,
+    "macro_f1_std_ddof0": 0.006045389763295778
+  }
+]

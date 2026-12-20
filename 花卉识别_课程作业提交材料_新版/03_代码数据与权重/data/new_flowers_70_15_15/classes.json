@@ -1,0 +1,29 @@
+[
+  {
+    "label": "magnolia_denudata",
+    "common_name": "玉兰",
+    "scientific_name": "Magnolia denudata",
+    "count": 300,
+    "label_provenance": "user-provided class folder; not expert verified",
+    "source": "campus photography",
+    "campus_flag": 1
+  },
+  {
+    "label": "jacaranda_mimosifolia",
+    "common_name": "蓝花楹",
+    "scientific_name": "Jacaranda mimosifolia",
+    "count": 292,
+    "label_provenance": "user-provided class folder; not expert verified",
+    "source": "campus photography",
+    "campus_flag": 1
+  },
+  {
+    "label": "wisteria_sinensis",
+    "common_name": "紫藤",
+    "scientific_name": "Wisteria sinensis",
+    "count": 300,
+    "label_provenance": "user-provided class folder; not expert verified",
+    "source": "campus photography",
+    "campus_flag": 1
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "dataset": "892 campus photographs",
+  "split": "70/15/15 seed 20261103",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "std": "population ddof=0",
+  "models": [
+    {
+      "model": "ResNet-18",
+      "accuracy_mean": 0.8656716417910447,
+      "accuracy_std": 0.0,
+      "macro_recall_mean": 0.8652076318742985,
+      "macro_recall_std": 7.936103043624474e-05,
+      "macro_f1_mean": 0.8669383465925713,
+      "macro_f1_std": 0.00015285577970421057,
+      "source": "reference_results/comparison_*",
+      "variant": "warm"
+    },
+    {
+      "model": "ResNet-34",
+      "accuracy_mean": 0.8980099502487562,
+      "accuracy_std": 0.007035888370015418,
+      "macro_recall_mean": 0.8979236812570147,
+      "macro_recall_std": 0.006983770678385665,
+      "macro_f1_mean": 0.8983276399702746,
+      "macro_f1_std": 0.0069782312341626525,
+      "source": "models/comparison",
+      "variant": "warm"
+    },
+    {
+      "model": "DeiT-Tiny",
+      "accuracy_mean": 0.9253731343283583,
+      "accuracy_std": 0.021107665110046202,
+      "macro_recall_mean": 0.9254769921436589,
+      "macro_recall_std": 0.020991105065712206,
+      "macro_f1_mean": 0.9255359159423983,
+      "macro_f1_std": 0.02118382308495795,
+      "source": "reference_results/comparison_*",
+      "variant": "warm"
+    },
+    {
+      "model": "FastViT-T8",
+      "accuracy_mean": 0.9328358208955224,
+      "accuracy_std": 0.0,
+      "macro_recall_mean": 0.9331088664421999,
+      "macro_recall_std": 7.936103043619241e-05,
+      "macro_f1_mean": 0.9328798075111729,
+      "macro_f1_std": 5.279340938682532e-05,
+      "source": "reference_results/comparison_*",
+      "variant": "warm"
+    }
+  ]
+}

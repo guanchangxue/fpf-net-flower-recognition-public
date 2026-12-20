@@ -1,0 +1,42 @@
+[
+  {
+    "name": "resnet34",
+    "display": "ResNet-34",
+    "year": 2016,
+    "variant": "frozen",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 21284672,
+    "trainable_parameters": 1539,
+    "feature_dimension": 512,
+    "accuracy_mean": 0.8681592039800994,
+    "accuracy_std_ddof0": 0.0035179441850077087,
+    "macro_f1_mean": 0.8682310137043445,
+    "macro_f1_std_ddof0": 0.0033893607989171665,
+    "macro_recall_mean": 0.8680134680134679,
+    "macro_recall_std_ddof0": 0.003571246369629025
+  },
+  {
+    "name": "resnet34",
+    "display": "ResNet-34",
+    "year": 2016,
+    "variant": "warm",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 21284672,
+    "trainable_parameters": 13108739,
+    "feature_dimension": 512,
+    "accuracy_mean": 0.8855721393034827,
+    "accuracy_std_ddof0": 0.009307605439736199,
+    "macro_f1_mean": 0.8855885773359621,
+    "macro_f1_std_ddof0": 0.009206390330125176,
+    "macro_recall_mean": 0.8855218855218855,
+    "macro_recall_std_ddof0": 0.009313685565932456
+  }
+]

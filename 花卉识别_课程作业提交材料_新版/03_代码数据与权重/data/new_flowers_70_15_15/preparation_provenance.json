@@ -1,0 +1,10 @@
+{
+  "audit_sha256": "a42d0245782f377f556afda00abb84533d462331417a1c8ae84c87a4f5bc1c3c",
+  "group_review_sha256": "c104184f52ac7083239334ba412136f4c83ab76e4a184fd072f9e0a20ddd4586",
+  "generator_sha256": "3c8aaf585e0d56a942bad6434c362f759afaa181e109b13c68a5031cd6411b69",
+  "images": 892,
+  "input_bytes_preserved": true,
+  "unique_byte_hashes": 885,
+  "source_type": "campus_photo",
+  "source_clarified_by_dataset_owner": true
+}

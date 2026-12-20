@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FPF-Net 本地实时识别</title>
+<style>
+:root{--navy:#12365b;--teal:#147d73;--red:#c44536;--gold:#d39b2a;--text:#172b3a;--muted:#60758a;--line:#d9e4ec;--bg:#f3f7fa}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--text);font-family:"Microsoft YaHei","Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.wrap{max-width:1440px;margin:auto;padding:24px}.hero{background:linear-gradient(125deg,#12365b,#17567c);color:white;border-radius:22px;padding:28px 32px;box-shadow:0 12px 35px #12365b25;display:flex;justify-content:space-between;gap:24px;align-items:center}.hero h1{margin:0 0 10px;font-size:32px}.hero p{margin:5px 0;color:#dceaf4}.badge{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:#ffffff18;font-size:13px;white-space:nowrap}.dot{width:9px;height:9px;border-radius:50%;background:#62db9b}.tabs{display:flex;gap:12px;margin:24px 0}.tab{border:1px solid var(--line);background:white;color:var(--navy);padding:12px 22px;border-radius:12px;font-weight:700}.tab.active{background:var(--navy);color:white;border-color:var(--navy)}.panel{display:none}.panel.active{display:block}.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 6px 22px #16324f0b}.card h2{font-size:21px;color:var(--navy);margin:0 0 8px}.card h3{font-size:16px;color:var(--navy);margin:20px 0 10px}.muted{color:var(--muted);font-size:13px;line-height:1.7}.drop{margin:18px 0;border:2px dashed #b9cbd9;border-radius:15px;padding:22px;text-align:center;background:#f8fbfd}.drop img{display:block;max-width:100%;max-height:380px;margin:12px auto;border-radius:12px;box-shadow:0 4px 16px #12365b20}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.btn{border:0;border-radius:10px;padding:11px 18px;background:var(--navy);color:white;font-weight:700;text-decoration:none;display:inline-block}.btn.secondary{background:#e9f0f5;color:var(--navy)}.btn.teal{background:var(--teal)}.btn:disabled{opacity:.45;cursor:not-allowed}#fileInput{display:block;flex:1;min-width:230px;padding:10px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--text)}#cameraVideo{width:100%;max-height:320px;background:#10202d;border-radius:12px;margin-top:12px}.result-placeholder{display:grid;place-items:center;min-height:310px;color:var(--muted);text-align:center}.prediction{font-size:44px;font-weight:800;color:var(--teal);margin:10px 0 2px}.english{color:var(--muted);word-break:break-word}.score-row{display:grid;grid-template-columns:82px 1fr 66px;align-items:center;gap:12px;margin:15px 0}.track{height:12px;background:#e8eff3;border-radius:999px;overflow:hidden}.fill{height:100%;background:var(--teal);border-radius:999px}.score-num{text-align:right;font-variant-numeric:tabular-nums}.note{border-left:4px solid var(--gold);background:#fff8e8;padding:11px 13px;border-radius:8px;color:#6b5526;font-size:13px;line-height:1.6;margin-top:18px}.error{color:var(--red);font-size:14px;white-space:pre-wrap;margin-top:12px}.run-head{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.progress{height:14px;background:#e4edf2;border-radius:999px;overflow:hidden;margin:18px 0 8px}.progress>div{height:100%;width:0;background:linear-gradient(90deg,var(--teal),#39ad8f);transition:width .25s}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat{background:#f3f8fb;border-radius:12px;padding:15px}.stat strong{display:block;font-size:25px;color:var(--navy);margin-top:5px}.stat small{color:var(--muted)}.verified{padding:12px 15px;border-radius:10px;background:#e9f7ef;color:#176b45;font-weight:700;margin:12px 0}.table-tools{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}.table-tools select,.table-tools input{padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--text)}.table-tools input{flex:1;min-width:200px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:13px}th{background:var(--navy);color:white;text-align:left;padding:11px;white-space:nowrap}td{padding:10px 11px;border-top:1px solid #e5edf2}tr:nth-child(even) td{background:#f8fafc}.correct{color:var(--teal);font-weight:700}.wrong{color:var(--red);font-weight:700}.confusion{max-width:680px;margin:12px 0}.footer{color:var(--muted);font-size:12px;text-align:center;margin:24px 0}code{background:#eaf0f4;padding:2px 5px;border-radius:5px}@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.card{min-width:0}.stats{grid-template-columns:repeat(2,1fr)}.hero{width:100%;align-items:flex-start;flex-direction:column}.hero .badge{white-space:normal}.wrap{padding:14px}.drop .actions{flex-direction:column;align-items:stretch}#fileInput{width:100%;min-width:0}.drop .actions .btn,#realtime .actions>.btn{width:100%}.prediction{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div><h1>FPF-Net 本地实时识别</h1><p>FastViT-T8 + PSCF + FSAG｜seed11 固定权重</p><p>单图上传、摄像头拍照与固定 134 张测试集完整序列检测</p></div>
+  <div id="healthBadge" class="badge"><span class="dot"></span><span>正在加载模型</span></div>
+</header>
+<nav class="tabs">
+  <button class="tab active" data-tab="realtime">实时识别</button>
+  <button class="tab" data-tab="sequence">完整测试集检测</button>
+</nav>
+<section id="realtime" class="panel active">
+  <div class="grid">
+    <div class="card">
+      <h2>输入图片</h2><div class="muted">支持 JPEG、PNG、WebP、HEIC、HEIF；HEIC/HEIF 将自动转换为 JPEG 后识别。图片仅在本地浏览器与本机 Python 服务之间传输。</div>
+      <div class="drop" id="dropZone">
+        <div class="actions" style="justify-content:center"><input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp,image/heic,image/heif,.heic,.heif"><button id="startCamera" class="btn secondary">启用摄像头</button></div>
+        <div id="previewText" class="muted">选择一张花卉图片后开始识别</div>
+        <div id="sampleInfo" class="muted" hidden></div>
+        <img id="preview" alt="待识别图片预览" hidden>
+        <video id="cameraVideo" playsinline autoplay muted hidden></video>
+        <canvas id="cameraCanvas" hidden></canvas>
+      </div>
+      <div class="actions"><button id="sampleButton" class="btn secondary">没有照片？从数据集中抽取一张并识别</button><button id="captureCamera" class="btn secondary" hidden>拍照并识别</button><button id="stopCamera" class="btn secondary" hidden>关闭摄像头</button><button id="predictButton" class="btn teal" disabled>开始识别</button></div>
+      <div id="realtimeError" class="error"></div>
+    </div>
+    <div class="card">
+      <h2>识别结果</h2>
+      <div id="resultPlaceholder" class="result-placeholder">预测类别、Top-3 Softmax 与推理耗时将在这里显示</div>
+      <div id="predictionResult" hidden>
+        <div id="predictionName" class="prediction"></div><div id="predictionLabel" class="english"></div>
+        <div id="timing" class="muted"></div><h3>Top-3 Softmax</h3><div id="scoreList"></div>
+        <div class="note">Softmax 分数未校准，仅用于比较三个类别的相对输出，不应直接解释为可靠置信概率。</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="sequence" class="panel">
+  <div class="card">
+    <div class="run-head"><div><h2>固定 134 张测试集完整序列检测</h2><div class="muted">按 image_id 稳定顺序逐批推理；完成后严格核对 seed11 的 134 条归档预测与指标。</div></div><button id="startRun" class="btn teal">开始完整检测</button></div>
+    <div class="progress"><div id="progressBar"></div></div><div style="display:flex;justify-content:space-between"><span id="runStatus" class="muted">尚未开始</span><strong id="progressText">0 / 134</strong></div><div id="runError" class="error"></div>
+    <div id="runResult" hidden>
+      <div id="archiveStatus" class="verified">134 条预测及指标与原归档完全一致</div>
+      <div class="stats"><div class="stat"><small>Accuracy</small><strong id="metricAccuracy"></strong></div><div class="stat"><small>Macro-Recall</small><strong id="metricRecall"></strong></div><div class="stat"><small>Macro-F1</small><strong id="metricF1"></strong></div><div class="stat"><small>正确 / 错误</small><strong id="metricCorrect"></strong></div></div>
+      <h3>混淆矩阵（行=真实类别，列=预测类别）</h3><div class="table-wrap confusion"><table><thead><tr><th>真实类别</th><th>预测玉兰</th><th>预测蓝花楹</th><th>预测紫藤</th></tr></thead><tbody id="confusionBody"></tbody></table></div>
+      <div class="table-tools"><select id="filterSelect"><option value="all">全部 134 张</option><option value="errors">仅错误样本</option></select><input id="searchInput" placeholder="搜索图片 ID 或类别"><a id="downloadCsv" class="btn secondary" href="#">下载当前筛选 CSV</a></div>
+      <div id="rowCount" class="muted"></div>
+      <div class="table-wrap"><table><thead><tr><th>序号</th><th>图片 ID</th><th>真实类别</th><th>预测类别</th><th>结果</th><th>Top-1 Softmax</th></tr></thead><tbody id="resultTableBody"></tbody></table></div>
+    </div>
+  </div>
+</section>
+<div class="footer">仅监听 127.0.0.1｜模型与图片不发送到外部服务｜<code>pscf_fsag_seed11.pth</code></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+let selectedBlob=null,previewUrl=null,cameraStream=null,currentState=null,pollTimer=null;
+const fmtPct=v=>(v*100).toFixed(2)+"%";
+function blobToDataUrl(blob){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(blob)})}
+async function api(url,options={}){const response=await fetch(url,options);const data=await response.json();if(!response.ok)throw new Error(data.error||`HTTP ${response.status}`);return data}
+function setPreview(blob){selectedBlob=blob;if(previewUrl)URL.revokeObjectURL(previewUrl);previewUrl=URL.createObjectURL(blob);$('preview').src=previewUrl;$('preview').hidden=false;$('previewText').hidden=true;$('sampleInfo').hidden=true;$('predictButton').disabled=false;$('cameraVideo').hidden=true}
+async function predictBlob(blob){$('realtimeError').textContent='';$('predictButton').disabled=true;try{const data=await blobToDataUrl(blob);const result=await api('/api/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({image_base64:data})});renderPrediction(result)}catch(error){$('realtimeError').textContent=error.message}finally{$('predictButton').disabled=!selectedBlob}}
+function renderPrediction(result){$('resultPlaceholder').hidden=true;$('predictionResult').hidden=false;$('predictionName').textContent=result.common_name;$('predictionLabel').textContent=result.prediction;$('timing').textContent=`推理 ${result.timing_ms.inference} ms｜预处理 ${result.timing_ms.preprocess} ms｜总计 ${result.timing_ms.total} ms｜${result.device}｜动态批次 ${result.batch_size||1}`;$('scoreList').replaceChildren();result.scores.forEach(item=>{const row=document.createElement('div');row.className='score-row';const name=document.createElement('strong');name.textContent=item.common_name;const track=document.createElement('div');track.className='track';const fill=document.createElement('div');fill.className='fill';fill.style.width=`${Math.max(1,item.score*100)}%`;track.append(fill);const score=document.createElement('span');score.className='score-num';score.textContent=(item.score*100).toFixed(1)+'%';row.append(name,track,score);$('scoreList').append(row)})}
+function isHeif(blob){return /^image\/hei[cf]$/i.test(blob.type)||/\.(heic|heif)$/i.test(blob.name||'')}
+async function prepareInput(blob){
+  selectedBlob=null;$('predictButton').disabled=true;$('realtimeError').textContent='';
+  try{const health=await api('/api/health');if(health.busy){$('realtimeError').textContent='当前使用人数过多，请稍等';return}}catch(error){$('realtimeError').textContent=error.message;return}
+  if(!isHeif(blob)){setPreview(blob);return}
+  selectedBlob=null;$('predictButton').disabled=true;$('realtimeError').textContent='';$('preview').hidden=true;$('sampleInfo').hidden=true;$('previewText').textContent='正在将 HEIC/HEIF 转换为 JPEG…';$('previewText').hidden=false;
+  try{
+    const data=await blobToDataUrl(blob);
+    const response=await fetch('/api/convert-to-jpeg',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({image_base64:data})});
+    if(!response.ok){const result=await response.json();throw new Error(result.error||`HTTP ${response.status}`)}
+    const jpeg=await response.blob();setPreview(jpeg);$('sampleInfo').textContent='HEIC/HEIF 已自动转换为 JPEG';$('sampleInfo').hidden=false;
+  }catch(error){$('realtimeError').textContent='HEIC/HEIF 转换失败：'+error.message;$('previewText').textContent='选择一张花卉图片后开始识别'}
+}
+$('fileInput').addEventListener('change',event=>{const file=event.target.files[0];if(file)prepareInput(file)});
+$('predictButton').addEventListener('click',()=>{if(selectedBlob)predictBlob(selectedBlob)});
+$('sampleButton').addEventListener('click',async()=>{selectedBlob=null;if(previewUrl)URL.revokeObjectURL(previewUrl);previewUrl=null;$('realtimeError').textContent='';$('sampleInfo').hidden=true;$('sampleButton').disabled=true;$('predictButton').disabled=true;$('sampleButton').textContent='正在从数据集中抽取并识别…';try{const result=await api('/api/validation-sample',{method:'POST'});$('preview').src=result.image_base64;$('preview').hidden=false;$('previewText').hidden=true;$('cameraVideo').hidden=true;$('sampleInfo').textContent=`数据集随机样张｜真实类别：${result.true_common_name}`;$('sampleInfo').hidden=false;renderPrediction(result)}catch(error){$('realtimeError').textContent=error.message}finally{$('sampleButton').disabled=false;$('sampleButton').textContent='没有照片？从数据集中抽取一张并识别'}});
+$('dropZone').addEventListener('dragover',event=>{event.preventDefault();event.currentTarget.style.borderColor='#147d73'});
+$('dropZone').addEventListener('drop',event=>{event.preventDefault();event.currentTarget.style.borderColor='';const file=event.dataTransfer.files[0];if(file)prepareInput(file)});
+$('startCamera').addEventListener('click',async()=>{$('realtimeError').textContent='';try{cameraStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'},audio:false});$('cameraVideo').srcObject=cameraStream;$('cameraVideo').hidden=false;$('preview').hidden=true;$('previewText').hidden=true;$('captureCamera').hidden=false;$('stopCamera').hidden=false}catch(error){$('realtimeError').textContent='无法启用摄像头：'+error.message}});
+$('captureCamera').addEventListener('click',()=>{const video=$('cameraVideo');if(!video.videoWidth){$('realtimeError').textContent='摄像头尚未就绪';return}const canvas=$('cameraCanvas');canvas.width=video.videoWidth;canvas.height=video.videoHeight;canvas.getContext('2d').drawImage(video,0,0);canvas.toBlob(blob=>{if(blob){setPreview(blob);predictBlob(blob)}},'image/jpeg',.92)});
+function stopCamera(){if(cameraStream)cameraStream.getTracks().forEach(track=>track.stop());cameraStream=null;$('cameraVideo').hidden=true;$('captureCamera').hidden=true;$('stopCamera').hidden=true}
+$('stopCamera').addEventListener('click',stopCamera);window.addEventListener('beforeunload',stopCamera);
+document.querySelectorAll('.tab').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(item=>item.classList.toggle('active',item===button));document.querySelectorAll('.panel').forEach(panel=>panel.classList.toggle('active',panel.id===button.dataset.tab))}));
+async function loadHealth(){try{const health=await api('/api/health');$('healthBadge').textContent=`已就绪｜${health.device}｜seed11｜Pillow ${health.pillow}｜JPEG ${health.jpeg_decoder}`}catch(error){$('healthBadge').textContent='模型加载失败：'+error.message}}
+$('startRun').addEventListener('click',async()=>{$('runError').textContent='';try{await api('/api/test-runs',{method:'POST'});$('startRun').disabled=true;schedulePoll()}catch(error){$('runError').textContent=error.message}});
+function schedulePoll(){if(pollTimer)clearInterval(pollTimer);pollTimer=setInterval(refreshRun,600);refreshRun()}
+async function refreshRun(){try{const state=await api('/api/test-runs/current');currentState=state;$('progressText').textContent=`${state.done} / ${state.total}`;$('progressBar').style.width=`${state.done/state.total*100}%`;$('runStatus').textContent={idle:'尚未开始',waiting:'等待推理资源',running:'正在检测',completed:'检测完成',failed:'检测失败'}[state.status]||state.status;if(state.status==='completed'){clearInterval(pollTimer);pollTimer=null;$('startRun').disabled=false;renderRun(state)}else if(state.status==='failed'){clearInterval(pollTimer);pollTimer=null;$('startRun').disabled=false;$('runError').textContent=state.error||'检测失败'}}catch(error){$('runError').textContent=error.message;clearInterval(pollTimer);pollTimer=null;$('startRun').disabled=false}}
+function renderRun(state){$('runResult').hidden=false;const m=state.metrics;$('metricAccuracy').textContent=fmtPct(m.accuracy);$('metricRecall').textContent=fmtPct(m.macro_recall);$('metricF1').textContent=fmtPct(m.macro_f1);$('metricCorrect').textContent=`${state.correct_count} / ${state.error_count}`;const verified=state.archive_verified===true,mismatches=state.archive_mismatches||[];$('archiveStatus').textContent=verified?`归档核验通过｜${state.done} 条预测及指标完全一致｜${state.device}`:`归档核验未通过｜${mismatches.length} 条预测与归档不一致｜${state.device}`;$('archiveStatus').classList.toggle('failed',!verified);$('archiveStatus').style.background=verified?'#e9f7ef':'#fff1ed';$('archiveStatus').style.color=verified?'#176b45':'#9a3424';$('downloadCsv').hidden=!verified;$('confusionBody').replaceChildren();m.confusion_matrix.forEach((row,index)=>{const tr=document.createElement('tr');[state.class_common_names[index],...row].forEach(value=>{const td=document.createElement('td');td.textContent=value;tr.append(td)});$('confusionBody').append(tr)});renderRows()}
+function renderRows(){if(!currentState||!currentState.rows)return;const filter=$('filterSelect').value,query=$('searchInput').value.trim().toLowerCase();const rows=currentState.rows.filter(row=>(filter==='all'||!row.correct)&&(!query||`${row.image_id} ${row.true_common_name} ${row.predicted_common_name}`.toLowerCase().includes(query)));$('rowCount').textContent=`显示 ${rows.length} / ${currentState.rows.length} 条`;const body=$('resultTableBody');body.replaceChildren();rows.forEach(row=>{const tr=document.createElement('tr');const values=[row.index,row.image_id,row.true_common_name,row.predicted_common_name];values.forEach(value=>{const td=document.createElement('td');td.textContent=value;tr.append(td)});const result=document.createElement('td');result.textContent=row.correct?'正确':'错误';result.className=row.correct?'correct':'wrong';tr.append(result);const score=document.createElement('td');score.textContent=(row.top1_softmax*100).toFixed(2)+'%';tr.append(score);body.append(tr)});$('downloadCsv').href=`/api/test-runs/current/csv?errors_only=${filter==='errors'?1:0}`}
+$('filterSelect').addEventListener('change',renderRows);$('searchInput').addEventListener('input',renderRows);
+loadHealth();refreshRun();
+</script>
+</body>
+</html>

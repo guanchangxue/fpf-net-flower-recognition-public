@@ -1,0 +1,341 @@
+{
+  "model": "FastViT-T8 + PSCF + FSAG",
+  "dataset_source": "campus_photographs",
+  "dataset_split": "70/15/15",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "test_image_files_per_run": 134,
+  "test_source_groups": 133,
+  "test_images_per_class_per_run": {
+    "magnolia_denudata": 45,
+    "jacaranda_mimosifolia": 44,
+    "wisteria_sinensis": 45
+  },
+  "pooled_prediction_count": 402,
+  "confusion_matrix_pooled": [
+    [
+      126,
+      9,
+      0
+    ],
+    [
+      0,
+      128,
+      4
+    ],
+    [
+      5,
+      6,
+      124
+    ]
+  ],
+  "class_order": [
+    "magnolia_denudata",
+    "jacaranda_mimosifolia",
+    "wisteria_sinensis"
+  ],
+  "class_names": [
+    "玉兰",
+    "蓝花楹",
+    "紫藤"
+  ],
+  "class_metrics_pooled": [
+    {
+      "class": "magnolia_denudata",
+      "common_name": "玉兰",
+      "tp": 126,
+      "fn": 9,
+      "fp": 5,
+      "tn": 262,
+      "ovr_accuracy": 0.9651741293532339,
+      "precision": 0.9618320610687023,
+      "recall": 0.9333333333333333,
+      "f1": 0.9473684210526315
+    },
+    {
+      "class": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "tp": 128,
+      "fn": 4,
+      "fp": 15,
+      "tn": 255,
+      "ovr_accuracy": 0.9527363184079602,
+      "precision": 0.8951048951048951,
+      "recall": 0.9696969696969697,
+      "f1": 0.9309090909090909
+    },
+    {
+      "class": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "tp": 124,
+      "fn": 11,
+      "fp": 4,
+      "tn": 263,
+      "ovr_accuracy": 0.9626865671641791,
+      "precision": 0.96875,
+      "recall": 0.9185185185185185,
+      "f1": 0.9429657794676806
+    }
+  ],
+  "class_metrics_across_seeds": [
+    {
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "test_file_support_per_seed": 45,
+      "prediction_events_over_3_seeds": 135,
+      "precision_mean": 0.9619450317124736,
+      "precision_std_ddof0": 0.010464582385424555,
+      "recall_mean": 0.9333333333333332,
+      "recall_std_ddof0": 1.1102230246251565e-16,
+      "f1_mean": 0.9473953013278855,
+      "f1_std_ddof0": 0.0050559218266658466
+    },
+    {
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "test_file_support_per_seed": 44,
+      "prediction_events_over_3_seeds": 132,
+      "precision_mean": 0.8950945626477541,
+      "precision_std_ddof0": 0.0010447795230298063,
+      "recall_mean": 0.9696969696969697,
+      "recall_std_ddof0": 0.010713739108887073,
+      "f1_mean": 0.9308807134894092,
+      "f1_std_ddof0": 0.005518113119627457
+    },
+    {
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "test_file_support_per_seed": 45,
+      "prediction_events_over_3_seeds": 135,
+      "precision_mean": 0.9689754689754689,
+      "precision_std_ddof0": 0.010203561056082906,
+      "recall_mean": 0.9185185185185185,
+      "recall_std_ddof0": 0.010475656017578498,
+      "f1_mean": 0.9429592319944896,
+      "f1_std_ddof0": 0.000608813794125064
+    }
+  ],
+  "class_metrics_by_seed": [
+    {
+      "seed": 11,
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "precision": 0.9545454545454546,
+      "recall": 0.9333333333333333,
+      "f1": 0.9438202247191011,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 11,
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "precision": 0.8958333333333334,
+      "recall": 0.9772727272727273,
+      "f1": 0.9347826086956522,
+      "test_file_support_per_seed": 44
+    },
+    {
+      "seed": 11,
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "precision": 0.9761904761904762,
+      "recall": 0.9111111111111111,
+      "f1": 0.9425287356321839,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 22,
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "precision": 0.9545454545454546,
+      "recall": 0.9333333333333333,
+      "f1": 0.9438202247191011,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 22,
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "precision": 0.8958333333333334,
+      "recall": 0.9772727272727273,
+      "f1": 0.9347826086956522,
+      "test_file_support_per_seed": 44
+    },
+    {
+      "seed": 22,
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "precision": 0.9761904761904762,
+      "recall": 0.9111111111111111,
+      "f1": 0.9425287356321839,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 33,
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "precision": 0.9767441860465116,
+      "recall": 0.9333333333333333,
+      "f1": 0.9545454545454546,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 33,
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "precision": 0.8936170212765957,
+      "recall": 0.9545454545454546,
+      "f1": 0.9230769230769231,
+      "test_file_support_per_seed": 44
+    },
+    {
+      "seed": 33,
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "precision": 0.9545454545454546,
+      "recall": 0.9333333333333333,
+      "f1": 0.9438202247191011,
+      "test_file_support_per_seed": 45
+    }
+  ],
+  "overall_across_seeds": {
+    "accuracy_mean": 0.9402985074626866,
+    "accuracy_std_ddof0": 0.0,
+    "macro_recall_mean": 0.9405162738496072,
+    "macro_recall_std_ddof0": 7.936103043619241e-05,
+    "macro_f1_mean": 0.9404117489372615,
+    "macro_f1_std_ddof0": 4.887416705448421e-05
+  },
+  "seed_runs": [
+    {
+      "seed": 11,
+      "test": {
+        "accuracy": 0.9402985074626866,
+        "macro_recall": 0.9405723905723906,
+        "macro_f1": 0.9403771896823124,
+        "confusion_matrix": [
+          [
+            42,
+            3,
+            0
+          ],
+          [
+            0,
+            43,
+            1
+          ],
+          [
+            2,
+            2,
+            41
+          ]
+        ],
+        "per_class_recall": [
+          0.9333333333333333,
+          0.9772727272727273,
+          0.9111111111111111
+        ],
+        "per_class_precision": [
+          0.9545454545454546,
+          0.8958333333333334,
+          0.9761904761904762
+        ],
+        "per_class_f1": [
+          0.9438202247191011,
+          0.9347826086956522,
+          0.9425287356321839
+        ]
+      }
+    },
+    {
+      "seed": 22,
+      "test": {
+        "accuracy": 0.9402985074626866,
+        "macro_recall": 0.9405723905723906,
+        "macro_f1": 0.9403771896823124,
+        "confusion_matrix": [
+          [
+            42,
+            3,
+            0
+          ],
+          [
+            0,
+            43,
+            1
+          ],
+          [
+            2,
+            2,
+            41
+          ]
+        ],
+        "per_class_recall": [
+          0.9333333333333333,
+          0.9772727272727273,
+          0.9111111111111111
+        ],
+        "per_class_precision": [
+          0.9545454545454546,
+          0.8958333333333334,
+          0.9761904761904762
+        ],
+        "per_class_f1": [
+          0.9438202247191011,
+          0.9347826086956522,
+          0.9425287356321839
+        ]
+      }
+    },
+    {
+      "seed": 33,
+      "test": {
+        "accuracy": 0.9402985074626866,
+        "macro_recall": 0.9404040404040405,
+        "macro_f1": 0.9404808674471596,
+        "confusion_matrix": [
+          [
+            42,
+            3,
+            0
+          ],
+          [
+            0,
+            42,
+            2
+          ],
+          [
+            1,
+            2,
+            42
+          ]
+        ],
+        "per_class_recall": [
+          0.9333333333333333,
+          0.9545454545454546,
+          0.9333333333333333
+        ],
+        "per_class_precision": [
+          0.9767441860465116,
+          0.8936170212765957,
+          0.9545454545454546
+        ],
+        "per_class_f1": [
+          0.9545454545454546,
+          0.9230769230769231,
+          0.9438202247191011
+        ]
+      }
+    }
+  ],
+  "notes": [
+    "类别召回率为TP/(TP+FN)，总体Macro-Recall为类别召回率的等权均值。",
+    "整体及逐类主表为先按种子计算再取均值和总体标准差。",
+    "汇总混淆矩阵为三种子预测计数相加，402次预测事件来自相同的134张照片。",
+    "pooled类别指标从汇总矩阵直接计算，与逐种子均值的口径不同，应分别标注。",
+    "所有数据均为校内拍摄照片。"
+  ]
+}

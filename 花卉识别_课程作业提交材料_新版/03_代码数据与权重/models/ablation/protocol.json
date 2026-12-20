@@ -1,0 +1,65 @@
+{
+  "dataset": "data/new_flowers_70_15_15",
+  "classes": [
+    "magnolia_denudata",
+    "jacaranda_mimosifolia",
+    "wisteria_sinensis"
+  ],
+  "dataset_hashes": {
+    "annotations.csv": "b63ec5a7914ed5e825c799bde8b7c17f6e06dd8553a9bb08ab0b0d20a2f2d570",
+    "classes.json": "e1044952b1db45ce3d1dcb08279ef550edeba89b7baea7665cbb6061a3f3e98c",
+    "checksums.sha256": "57bf6240033fd53bd5f0ce96987f8892675f0d8ec7b5a00711c7fb6c36ed4de8",
+    "split_spec.json": "624a5fc004355927863b4dd72386ae3d772f50d243fcd2f6e1cb6e266813a19c"
+  },
+  "comparison": "models/comparison",
+  "comparison_protocol_sha256": "ac76af9b28850da2aa165d25a29e150f106b3c9a0e454acb126bf7ad953f59a8",
+  "cache_hashes": {
+    "fastvit_t8_train_prefix.pt": "200396c60b17ee926265fbe64439bb754d5b8bb3178822b9e16967ba443dd85c",
+    "fastvit_t8_val_prefix.pt": "5a9638a9747a393892db0e8142a3ec0e325dc1a7b00ff18a0782b44cb300e56e"
+  },
+  "phase_a_head_hashes": {
+    "fastvit_t8_frozen_seed11.pth": "ce5b7497bf29c7c200e738394218f38b3a1e5c66f9792ff536cd017c3f5a9a37",
+    "fastvit_t8_frozen_seed22.pth": "1a9854a25cdaccecf943a9852b476bdb419503feebd07badeb9b784902f058e1",
+    "fastvit_t8_frozen_seed33.pth": "7dd71670c777090c4a2c05026eea9fd6ebbc0914f75abfdae17db042b1186a3c"
+  },
+  "source_hashes": {
+    "code/run_ablation.py": "127d8c1768eecb224c7594f9c24ac7cbba73dc829fb07c31273fda7552aae597",
+    "code/train_fastvit900_specialized.py": "3c055d0da6e6f376e8612db64038f321270391e9ff62a51a120d4097c406e612",
+    "code/train_fastvit900_staged.py": "89f0a784abaf1a29b62ca82b38834b3b585654a592daff29eb0c625f62eb19c9",
+    "code/fastvit_flower_specialized.py": "7b7759bfdb839d313b0be5c96a94f208177e57c662eff1b2de0bd2ccd7edaf3e",
+    "code/train_flower900_benchmark.py": "32143d1be85ecc98c728a33b70a26ad9cb0e20c11f290ce35f0b27846a1fe464",
+    "code/benchmark_backbones.py": "1873e8c09c489664c1dd796d5171499c1d288fb9102ac142d1b590581e735cc3"
+  },
+  "pretrained_weight": "weights/fastvit_t8.pth.tar",
+  "pretrained_weight_sha256": "f066f746a40a0e9bf31c07e1d61a3e5ecb900c8464de9d48ccc8dc93c7032f70",
+  "epochs": 150,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "variants": [
+    "baseline",
+    "pscf",
+    "fsag",
+    "pscf_fsag"
+  ],
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "batch_size": 128,
+  "head_lr": 5e-05,
+  "tail_lr": 2e-06,
+  "module_lr": 0.0005,
+  "scheduler": "CosineAnnealingLR",
+  "label_smoothing": 0.05,
+  "gradient_clip": 1.0,
+  "consistency_temperature": 2,
+  "consistency_weight": 0.25,
+  "amp": false,
+  "bn_running_stats_frozen": true,
+  "bn_affine_trainable": true,
+  "independent_pristine_tail_per_run": true,
+  "selection": "earliest highest validation macro-F1 including epoch zero",
+  "torch": "2.8.0+cu128",
+  "timm": "1.0.30"
+}

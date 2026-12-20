@@ -1,0 +1,83 @@
+{
+  "strategy": "random_crop",
+  "scope": "pilot_seed11_after_validation_selection",
+  "test_used_for_checkpoint_selection": false,
+  "test_cache_sha256": "f8d5ca4a6ddf425af67f6c40b8e301bcb88cc8d1672d0c7c95204023465b6d25",
+  "runs": [
+    {
+      "strategy": "random_crop",
+      "seed": 11,
+      "best_epoch": 27,
+      "checkpoint": "pscf_fsag_random_crop_seed11.pth",
+      "checkpoint_sha256": "389339059b6924292d342c19aefc807046fca7a8995e04731c726553c8aad60f",
+      "test": {
+        "accuracy": 0.9477611940298507,
+        "macro_f1": 0.9477130787475615,
+        "macro_recall": 0.9479797979797979,
+        "per_class_recall": [
+          0.9555555555555556,
+          0.9772727272727273,
+          0.9111111111111111
+        ],
+        "confusion_matrix": [
+          [
+            43,
+            2,
+            0
+          ],
+          [
+            0,
+            43,
+            1
+          ],
+          [
+            2,
+            2,
+            41
+          ]
+        ]
+      }
+    }
+  ],
+  "baseline_runs": [
+    {
+      "seed": 11,
+      "test": {
+        "accuracy": 0.9402985074626866,
+        "macro_f1": 0.9403771896823123,
+        "confusion_matrix": [
+          [
+            42,
+            3,
+            0
+          ],
+          [
+            0,
+            43,
+            1
+          ],
+          [
+            2,
+            2,
+            41
+          ]
+        ],
+        "macro_recall": 0.9405723905723906,
+        "per_class_recall": [
+          0.9333333333333333,
+          0.9772727272727273,
+          0.9111111111111111
+        ]
+      }
+    }
+  ],
+  "accuracy_mean": 0.9477611940298507,
+  "macro_recall_mean": 0.9479797979797979,
+  "macro_f1_mean": 0.9477130787475615,
+  "baseline_accuracy_mean": 0.9402985074626866,
+  "baseline_macro_recall_mean": 0.9405723905723906,
+  "baseline_macro_f1_mean": 0.9403771896823123,
+  "delta_accuracy_pp": 0.746268656716409,
+  "delta_macro_recall_pp": 0.7407407407407307,
+  "delta_macro_f1_pp": 0.7335889065249179
+}

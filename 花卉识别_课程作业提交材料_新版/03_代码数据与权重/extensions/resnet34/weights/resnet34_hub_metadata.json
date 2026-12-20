@@ -1,0 +1,86 @@
+{
+  "_id": "642db86c2098ed5747285161",
+  "id": "timm/resnet34.a1_in1k",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "timm",
+  "tags": [
+    "timm",
+    "pytorch",
+    "safetensors",
+    "image-classification",
+    "transformers",
+    "arxiv:2110.00476",
+    "arxiv:1512.03385",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 693244,
+  "likes": 2,
+  "modelId": "timm/resnet34.a1_in1k",
+  "author": "timm",
+  "sha": "0e8757122c4c09b15fb9300c0fd09b3fe89e28bf",
+  "lastModified": "2025-01-21T21:39:27.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "library_name": "timm",
+    "tags": [
+      "image-classification",
+      "timm",
+      "transformers"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModel"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "c7d9f3332a950355d5a77d85000f05e6f45435ea",
+      "size": 1477
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "50a7e0c0f23b08e4d6e075c864c472c9276af873",
+      "size": 38417
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "06cf68642d2c366794af789cedbd39320903ec22",
+      "size": 755
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "e3cf5c54ae952df4a49e4b4da2e106893a0d27fb",
+      "size": 87278522,
+      "lfs": {
+        "sha256": "829a220f9529d2b1ffdc8719d3273463001e0daf411eaf1916865d9db62c0ed2",
+        "size": 87278522,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "091911f55d0aaa10f34397ac5af50ac759f02298",
+      "size": 87330485,
+      "lfs": {
+        "sha256": "f6c1d7785b5d0e796a83f9643fe2cb952ac95740daa9fb2d5c8c6514fdadaeb3",
+        "size": 87330485,
+        "pointerSize": 133
+      }
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2023-04-05T18:05:32.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 21814696
+    },
+    "total": 21814696
+  },
+  "usedStorage": 174609007
+}

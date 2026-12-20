@@ -1,0 +1,1630 @@
+{
+  "classes": [
+    {
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "scientific_name": "Magnolia denudata",
+      "count": 300,
+      "label_provenance": "user-provided class folder; not expert verified",
+      "source": "campus photography",
+      "campus_flag": 1
+    },
+    {
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "scientific_name": "Jacaranda mimosifolia",
+      "count": 292,
+      "label_provenance": "user-provided class folder; not expert verified",
+      "source": "campus photography",
+      "campus_flag": 1
+    },
+    {
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "scientific_name": "Wisteria sinensis",
+      "count": 300,
+      "label_provenance": "user-provided class folder; not expert verified",
+      "source": "campus photography",
+      "campus_flag": 1
+    }
+  ],
+  "split_spec": {
+    "scheme": "70/15/15",
+    "seed": 20261103,
+    "counts_per_class": {
+      "magnolia_denudata": {
+        "train": 210,
+        "val": 45,
+        "test": 45
+      },
+      "jacaranda_mimosifolia": {
+        "train": 204,
+        "val": 44,
+        "test": 44
+      },
+      "wisteria_sinensis": {
+        "train": 210,
+        "val": 45,
+        "test": 45
+      }
+    },
+    "overall_counts": {
+      "train": 624,
+      "test": 134,
+      "val": 134
+    },
+    "group_preserving": true,
+    "source_groups": 864,
+    "duplicate_or_scene_groups": 27,
+    "rounding": "round train and validation per class; test receives remainder",
+    "all_original_images_retained": true,
+    "source_group_method": "pHash DCT 64-bit <=12 or dHash <=5 candidate search, visual review; byte-identical, confirmed crops/reencodes and two visually confirmed same-scene/session pairs grouped; all original images retained",
+    "source_metadata_limit": "No capture/source metadata; visually confirmed groups only",
+    "original_pixels_and_exif_preserved": true,
+    "loader_exif_behavior": "Original loader does not apply EXIF transpose; retained"
+  },
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "summary_statistic": "arithmetic mean and population standard deviation, ddof=0",
+  "matched_comparison": [
+    {
+      "model": "ResNet18",
+      "seeds": "11,22,33",
+      "trainable_parameters": 8390147,
+      "validation_accuracy_mean": 0.8781094527363185,
+      "validation_accuracy_std_ddof0": 0.0035179441850077087,
+      "validation_macro_f1_mean": 0.8792992203484632,
+      "validation_macro_f1_std_ddof0": 0.0037145875812366635,
+      "validation_macro_recall_mean": 0.8780022446689114,
+      "validation_macro_recall_std_ddof0": 0.0034918853391928324,
+      "test_accuracy_mean": 0.8656716417910447,
+      "test_accuracy_std_ddof0": 0.0,
+      "test_macro_f1_mean": 0.8669383465925713,
+      "test_macro_f1_std_ddof0": 0.00015285577970421057,
+      "test_macro_recall_mean": 0.8652076318742985,
+      "test_macro_recall_std_ddof0": 7.936103043624474e-05
+    },
+    {
+      "model": "ResNet-34",
+      "seeds": "11,22,33",
+      "trainable_parameters": 13108739,
+      "validation_accuracy_mean": 0.8855721393034827,
+      "validation_accuracy_std_ddof0": 0.009307605439736199,
+      "validation_macro_f1_mean": 0.8855885773359621,
+      "validation_macro_f1_std_ddof0": 0.009206390330125176,
+      "validation_macro_recall_mean": 0.8855218855218855,
+      "validation_macro_recall_std_ddof0": 0.009313685565932456,
+      "test_accuracy_mean": 0.8980099502487562,
+      "test_accuracy_std_ddof0": 0.007035888370015418,
+      "test_macro_f1_mean": 0.8983276399702746,
+      "test_macro_f1_std_ddof0": 0.0069782312341626525,
+      "test_macro_recall_mean": 0.8979236812570147,
+      "test_macro_recall_std_ddof0": 0.006983770678385665
+    },
+    {
+      "model": "DeiT-Tiny",
+      "seeds": "11,22,33",
+      "trainable_parameters": 890691,
+      "validation_accuracy_mean": 0.9228855721393034,
+      "validation_accuracy_std_ddof0": 0.003517944185007709,
+      "validation_macro_f1_mean": 0.9233441889303177,
+      "validation_macro_f1_std_ddof0": 0.0033793083525440327,
+      "validation_macro_recall_mean": 0.9227272727272727,
+      "validation_macro_recall_std_ddof0": 0.0034528889030112663,
+      "test_accuracy_mean": 0.9253731343283583,
+      "test_accuracy_std_ddof0": 0.021107665110046202,
+      "test_macro_f1_mean": 0.9255359159423983,
+      "test_macro_f1_std_ddof0": 0.02118382308495795,
+      "test_macro_recall_mean": 0.9254769921436589,
+      "test_macro_recall_std_ddof0": 0.020991105065712206
+    },
+    {
+      "model": "FastViT-T8",
+      "seeds": "11,22,33",
+      "trainable_parameters": 2087475,
+      "validation_accuracy_mean": 0.962686567164179,
+      "validation_accuracy_std_ddof0": 0.006093258066624838,
+      "validation_macro_f1_mean": 0.9626233928407685,
+      "validation_macro_f1_std_ddof0": 0.006045389763295778,
+      "validation_macro_recall_mean": 0.9624017957351292,
+      "validation_macro_recall_std_ddof0": 0.00611698019413264,
+      "test_accuracy_mean": 0.9328358208955224,
+      "test_accuracy_std_ddof0": 0.0,
+      "test_macro_f1_mean": 0.9328798075111729,
+      "test_macro_f1_std_ddof0": 5.279340938682532e-05,
+      "test_macro_recall_mean": 0.9331088664421999,
+      "test_macro_recall_std_ddof0": 7.936103043619241e-05
+    }
+  ],
+  "ablation": [
+    {
+      "model": "FastViT-T8 baseline",
+      "seeds": "11,22,33",
+      "trainable_parameters": 2087475,
+      "validation_accuracy_mean": 0.962686567164179,
+      "validation_accuracy_std_ddof0": 0.006093258066624838,
+      "validation_macro_f1_mean": 0.9626233928407685,
+      "validation_macro_f1_std_ddof0": 0.006045389763295778,
+      "validation_macro_recall_mean": 0.9624017957351292,
+      "validation_macro_recall_std_ddof0": 0.00611698019413264,
+      "test_accuracy_mean": 0.9328358208955224,
+      "test_accuracy_std_ddof0": 0.0,
+      "test_macro_f1_mean": 0.9328798075111729,
+      "test_macro_f1_std_ddof0": 5.279340938682532e-05,
+      "test_macro_recall_mean": 0.9331088664421999,
+      "test_macro_recall_std_ddof0": 7.936103043619241e-05,
+      "delta_test_accuracy_pp": 0.0,
+      "delta_test_macro_f1_pp": 0.0,
+      "delta_test_macro_recall_pp": 0.0
+    },
+    {
+      "model": "FastViT-T8 + PSCF",
+      "seeds": "11,22,33",
+      "trainable_parameters": 2192980,
+      "validation_accuracy_mean": 0.9601990049751244,
+      "validation_accuracy_std_ddof0": 0.01268412814326567,
+      "validation_macro_f1_mean": 0.9601534731821108,
+      "validation_macro_f1_std_ddof0": 0.012607206943117318,
+      "validation_macro_recall_mean": 0.9599887766554432,
+      "validation_macro_recall_std_ddof0": 0.012590171638500635,
+      "test_accuracy_mean": 0.937810945273632,
+      "test_accuracy_std_ddof0": 0.009307605439736159,
+      "test_macro_f1_mean": 0.9378840140257183,
+      "test_macro_f1_std_ddof0": 0.009288649888517918,
+      "test_macro_recall_mean": 0.9380471380471379,
+      "test_macro_recall_std_ddof0": 0.009313685565932357,
+      "delta_test_accuracy_pp": 0.4975124378109541,
+      "delta_test_macro_f1_pp": 0.5004206514545362,
+      "delta_test_macro_recall_pp": 0.49382716049379827
+    },
+    {
+      "model": "FastViT-T8 + FSAG",
+      "seeds": "11,22,33",
+      "trainable_parameters": 2161997,
+      "validation_accuracy_mean": 0.9601990049751244,
+      "validation_accuracy_std_ddof0": 0.007035888370015418,
+      "validation_macro_f1_mean": 0.960257357368556,
+      "validation_macro_f1_std_ddof0": 0.007105761860460493,
+      "validation_macro_recall_mean": 0.9599887766554432,
+      "validation_macro_recall_std_ddof0": 0.006983770678385665,
+      "test_accuracy_mean": 0.937810945273632,
+      "test_accuracy_std_ddof0": 0.0035179441850077087,
+      "test_macro_f1_mean": 0.9378881270800479,
+      "test_macro_f1_std_ddof0": 0.0035936266115073044,
+      "test_macro_recall_mean": 0.9380471380471381,
+      "test_macro_recall_std_ddof0": 0.003452888903011241,
+      "delta_test_accuracy_pp": 0.4975124378109541,
+      "delta_test_macro_f1_pp": 0.500831956887493,
+      "delta_test_macro_recall_pp": 0.49382716049382047
+    },
+    {
+      "model": "FastViT-T8 + PSCF + FSAG",
+      "seeds": "11,22,33",
+      "trainable_parameters": 2267502,
+      "validation_accuracy_mean": 0.9626865671641792,
+      "validation_accuracy_std_ddof0": 0.010553832555023127,
+      "validation_macro_f1_mean": 0.9626496998162685,
+      "validation_macro_f1_std_ddof0": 0.01048885259480799,
+      "validation_macro_recall_mean": 0.9624579124579125,
+      "validation_macro_recall_std_ddof0": 0.010475656017578446,
+      "test_accuracy_mean": 0.9402985074626867,
+      "test_accuracy_std_ddof0": 1.1102230246251565e-16,
+      "test_macro_f1_mean": 0.9404117489372613,
+      "test_macro_f1_std_ddof0": 4.887416705448421e-05,
+      "test_macro_recall_mean": 0.9405162738496071,
+      "test_macro_recall_std_ddof0": 7.936103043614007e-05,
+      "delta_test_accuracy_pp": 0.7462686567164312,
+      "delta_test_macro_f1_pp": 0.7531941426088373,
+      "delta_test_macro_recall_pp": 0.7407407407407196
+    }
+  ],
+  "full_model_per_class": [
+    {
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "test_file_support_per_seed": 45,
+      "prediction_events_over_3_seeds": 135,
+      "precision_mean": 0.9619450317124736,
+      "precision_std_ddof0": 0.010464582385424555,
+      "recall_mean": 0.9333333333333332,
+      "recall_std_ddof0": 1.1102230246251565e-16,
+      "f1_mean": 0.9473953013278855,
+      "f1_std_ddof0": 0.0050559218266658466
+    },
+    {
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "test_file_support_per_seed": 44,
+      "prediction_events_over_3_seeds": 132,
+      "precision_mean": 0.8950945626477541,
+      "precision_std_ddof0": 0.0010447795230298063,
+      "recall_mean": 0.9696969696969697,
+      "recall_std_ddof0": 0.010713739108887073,
+      "f1_mean": 0.9308807134894092,
+      "f1_std_ddof0": 0.005518113119627457
+    },
+    {
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "test_file_support_per_seed": 45,
+      "prediction_events_over_3_seeds": 135,
+      "precision_mean": 0.9689754689754689,
+      "precision_std_ddof0": 0.010203561056082906,
+      "recall_mean": 0.9185185185185185,
+      "recall_std_ddof0": 0.010475656017578498,
+      "f1_mean": 0.9429592319944896,
+      "f1_std_ddof0": 0.000608813794125064
+    }
+  ],
+  "full_model_per_class_by_seed": [
+    {
+      "seed": 11,
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "precision": 0.9545454545454546,
+      "recall": 0.9333333333333333,
+      "f1": 0.9438202247191011,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 11,
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "precision": 0.8958333333333334,
+      "recall": 0.9772727272727273,
+      "f1": 0.9347826086956522,
+      "test_file_support_per_seed": 44
+    },
+    {
+      "seed": 11,
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "precision": 0.9761904761904762,
+      "recall": 0.9111111111111111,
+      "f1": 0.9425287356321839,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 22,
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "precision": 0.9545454545454546,
+      "recall": 0.9333333333333333,
+      "f1": 0.9438202247191011,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 22,
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "precision": 0.8958333333333334,
+      "recall": 0.9772727272727273,
+      "f1": 0.9347826086956522,
+      "test_file_support_per_seed": 44
+    },
+    {
+      "seed": 22,
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "precision": 0.9761904761904762,
+      "recall": 0.9111111111111111,
+      "f1": 0.9425287356321839,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 33,
+      "label": "magnolia_denudata",
+      "common_name": "玉兰",
+      "precision": 0.9767441860465116,
+      "recall": 0.9333333333333333,
+      "f1": 0.9545454545454546,
+      "test_file_support_per_seed": 45
+    },
+    {
+      "seed": 33,
+      "label": "jacaranda_mimosifolia",
+      "common_name": "蓝花楹",
+      "precision": 0.8936170212765957,
+      "recall": 0.9545454545454546,
+      "f1": 0.9230769230769231,
+      "test_file_support_per_seed": 44
+    },
+    {
+      "seed": 33,
+      "label": "wisteria_sinensis",
+      "common_name": "紫藤",
+      "precision": 0.9545454545454546,
+      "recall": 0.9333333333333333,
+      "f1": 0.9438202247191011,
+      "test_file_support_per_seed": 45
+    }
+  ],
+  "full_model_confusion_sum": [
+    [
+      126,
+      9,
+      0
+    ],
+    [
+      0,
+      128,
+      4
+    ],
+    [
+      5,
+      6,
+      124
+    ]
+  ],
+  "test_file_count": 134,
+  "test_source_groups": 133,
+  "full_model_prediction_events": 402,
+  "test_metrics_by_seed": [
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "frozen",
+      "seed": 11,
+      "accuracy": 0.8656716417910447,
+      "macro_f1": 0.8668302612341988,
+      "macro_recall": 0.8651515151515151,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "warm",
+      "seed": 11,
+      "accuracy": 0.8656716417910447,
+      "macro_f1": 0.8668302612341988,
+      "macro_recall": 0.8651515151515151,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "frozen",
+      "seed": 22,
+      "accuracy": 0.8656716417910447,
+      "macro_f1": 0.8670622711857741,
+      "macro_recall": 0.8653198653198654,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "warm",
+      "seed": 22,
+      "accuracy": 0.8656716417910447,
+      "macro_f1": 0.867154517309316,
+      "macro_recall": 0.8653198653198654,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "frozen",
+      "seed": 33,
+      "accuracy": 0.8656716417910447,
+      "macro_f1": 0.8668302612341988,
+      "macro_recall": 0.8651515151515151,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "warm",
+      "seed": 33,
+      "accuracy": 0.8656716417910447,
+      "macro_f1": 0.8668302612341988,
+      "macro_recall": 0.8651515151515151,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "frozen",
+      "seed": 11,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9404808674471598,
+      "macro_recall": 0.9404040404040405,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "warm",
+      "seed": 11,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9404808674471598,
+      "macro_recall": 0.9404040404040405,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "frozen",
+      "seed": 22,
+      "accuracy": 0.8955223880597015,
+      "macro_f1": 0.8955774921528,
+      "macro_recall": 0.8957912457912457,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "warm",
+      "seed": 22,
+      "accuracy": 0.8955223880597015,
+      "macro_f1": 0.8955774921528,
+      "macro_recall": 0.8957912457912457,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "frozen",
+      "seed": 33,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9405493882272348,
+      "macro_recall": 0.9402356902356903,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "warm",
+      "seed": 33,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9405493882272348,
+      "macro_recall": 0.9402356902356903,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "frozen",
+      "seed": 11,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.9329796640141468,
+      "macro_recall": 0.932996632996633,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "warm",
+      "seed": 11,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.9328063241106719,
+      "macro_recall": 0.9331649831649832,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "frozen",
+      "seed": 22,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.9331357048748353,
+      "macro_recall": 0.932996632996633,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "warm",
+      "seed": 22,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.932927988551445,
+      "macro_recall": 0.9331649831649832,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "frozen",
+      "seed": 33,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.9329796640141468,
+      "macro_recall": 0.932996632996633,
+      "test_files": 134
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "warm",
+      "seed": 33,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.932905109871402,
+      "macro_recall": 0.932996632996633,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "baseline",
+      "seed": 11,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.9328063241106719,
+      "macro_recall": 0.9331649831649832,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "baseline",
+      "seed": 22,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.932927988551445,
+      "macro_recall": 0.9331649831649832,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "baseline",
+      "seed": 33,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.932905109871402,
+      "macro_recall": 0.932996632996633,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf",
+      "seed": 11,
+      "accuracy": 0.9477611940298507,
+      "macro_f1": 0.9478068747731668,
+      "macro_recall": 0.9479797979797979,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf",
+      "seed": 22,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9403771896823123,
+      "macro_recall": 0.9405723905723905,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf",
+      "seed": 33,
+      "accuracy": 0.9253731343283582,
+      "macro_f1": 0.925467977621676,
+      "macro_recall": 0.9255892255892256,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "fsag",
+      "seed": 11,
+      "accuracy": 0.9328358208955224,
+      "macro_f1": 0.9328063241106719,
+      "macro_recall": 0.9331649831649832,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "fsag",
+      "seed": 22,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9403771896823123,
+      "macro_recall": 0.9405723905723905,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "fsag",
+      "seed": 33,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9404808674471595,
+      "macro_recall": 0.9404040404040405,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf_fsag",
+      "seed": 11,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9403771896823123,
+      "macro_recall": 0.9405723905723905,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf_fsag",
+      "seed": 22,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9403771896823123,
+      "macro_recall": 0.9405723905723905,
+      "test_files": 134
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf_fsag",
+      "seed": 33,
+      "accuracy": 0.9402985074626866,
+      "macro_f1": 0.9404808674471595,
+      "macro_recall": 0.9404040404040405,
+      "test_files": 134
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "frozen",
+      "seed": 11,
+      "accuracy": 0.8955223880597015,
+      "macro_f1": 0.8960678575440961,
+      "macro_recall": 0.8954545454545454,
+      "test_files": 134
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "warm",
+      "seed": 11,
+      "accuracy": 0.9029850746268657,
+      "macro_f1": 0.9032876196577234,
+      "macro_recall": 0.9028619528619529,
+      "test_files": 134
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "frozen",
+      "seed": 22,
+      "accuracy": 0.9029850746268657,
+      "macro_f1": 0.9034125259467644,
+      "macro_recall": 0.9028619528619529,
+      "test_files": 134
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "warm",
+      "seed": 22,
+      "accuracy": 0.9029850746268657,
+      "macro_f1": 0.9032363250998614,
+      "macro_recall": 0.9028619528619529,
+      "test_files": 134
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "frozen",
+      "seed": 33,
+      "accuracy": 0.8805970149253731,
+      "macro_f1": 0.8812563323201621,
+      "macro_recall": 0.8806397306397306,
+      "test_files": 134
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "warm",
+      "seed": 33,
+      "accuracy": 0.8880597014925373,
+      "macro_f1": 0.8884589751532389,
+      "macro_recall": 0.8880471380471381,
+      "test_files": 134
+    }
+  ],
+  "selected_checkpoints": [
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "frozen",
+      "seed": 11,
+      "best_epoch": 69,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/resnet18_frozen_seed11.pth",
+      "checkpoint_sha256": "eb5f2deb20543054fdde7adf6fcab3eadd65cb504919038d0ad01f0817bc9030",
+      "trainable_parameters": 1539,
+      "selected_validation_accuracy": 0.8731343283582089,
+      "selected_validation_macro_f1": 0.8740460050804879
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "warm",
+      "seed": 11,
+      "best_epoch": 0,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/resnet18_warm_seed11.pth",
+      "checkpoint_sha256": "0ab9c7c3a0732cf312ef35d29d2e0cc855af624aa72fbfb2a6a3c4d799ab6e52",
+      "trainable_parameters": 8390147,
+      "selected_validation_accuracy": 0.8731343283582089,
+      "selected_validation_macro_f1": 0.8740460050804879
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "frozen",
+      "seed": 22,
+      "best_epoch": 44,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/resnet18_frozen_seed22.pth",
+      "checkpoint_sha256": "bf3f560497f13d42b100baf322864886632ad37d4f9414f25ff92caba458e0f8",
+      "trainable_parameters": 1539,
+      "selected_validation_accuracy": 0.8731343283582089,
+      "selected_validation_macro_f1": 0.8740460050804879
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "warm",
+      "seed": 22,
+      "best_epoch": 125,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/resnet18_warm_seed22.pth",
+      "checkpoint_sha256": "82d611180b32e3cd6adb5775dd8fc8c93d57cb892cd7d382dc8b9d5edae4fd37",
+      "trainable_parameters": 8390147,
+      "selected_validation_accuracy": 0.8805970149253731,
+      "selected_validation_macro_f1": 0.8819320214669052
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "frozen",
+      "seed": 33,
+      "best_epoch": 56,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/resnet18_frozen_seed33.pth",
+      "checkpoint_sha256": "74ae54744029c3d2361191960122da56c69fa097ab6b8a6ef43ecf7524c92f9b",
+      "trainable_parameters": 1539,
+      "selected_validation_accuracy": 0.8731343283582089,
+      "selected_validation_macro_f1": 0.8740460050804879
+    },
+    {
+      "source": "comparison",
+      "name": "resnet18",
+      "variant": "warm",
+      "seed": 33,
+      "best_epoch": 94,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/resnet18_warm_seed33.pth",
+      "checkpoint_sha256": "7b4a5a3b5a4a957170c391526fe06dac5f83534d66442564161c57698ec2cf62",
+      "trainable_parameters": 8390147,
+      "selected_validation_accuracy": 0.8805970149253731,
+      "selected_validation_macro_f1": 0.8819196344979966
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "frozen",
+      "seed": 11,
+      "best_epoch": 101,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/deit_tiny_patch16_224_frozen_seed11.pth",
+      "checkpoint_sha256": "0921435ff313d2ad5f1c81ec327c9a3c2843c5fbb85151d4e629c9468da08a4e",
+      "trainable_parameters": 579,
+      "selected_validation_accuracy": 0.917910447761194,
+      "selected_validation_macro_f1": 0.9185016771223667
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "warm",
+      "seed": 11,
+      "best_epoch": 72,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/deit_tiny_patch16_224_warm_seed11.pth",
+      "checkpoint_sha256": "fa5020b41caef72c25d7645fead914f39f61402d2c115d124a5d589f8b861d58",
+      "trainable_parameters": 890691,
+      "selected_validation_accuracy": 0.9253731343283582,
+      "selected_validation_macro_f1": 0.9258123747115207
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "frozen",
+      "seed": 22,
+      "best_epoch": 63,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/deit_tiny_patch16_224_frozen_seed22.pth",
+      "checkpoint_sha256": "9fb39c43ea2c7805b9c42842e55087b56442505053da287f19f634b9dcd73e3f",
+      "trainable_parameters": 579,
+      "selected_validation_accuracy": 0.9253731343283582,
+      "selected_validation_macro_f1": 0.925654194179506
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "warm",
+      "seed": 22,
+      "best_epoch": 0,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/deit_tiny_patch16_224_warm_seed22.pth",
+      "checkpoint_sha256": "bfcf84ef7677f4a3d6207a3edf732653f7d5bc8c0522dfeb43322e655adc7721",
+      "trainable_parameters": 890691,
+      "selected_validation_accuracy": 0.9253731343283582,
+      "selected_validation_macro_f1": 0.925654194179506
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "frozen",
+      "seed": 33,
+      "best_epoch": 50,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/deit_tiny_patch16_224_frozen_seed33.pth",
+      "checkpoint_sha256": "cacbf4940dc9b9e9a10b6a303e27fb885d2e5f8d782c05a396b089e34fb627d8",
+      "trainable_parameters": 579,
+      "selected_validation_accuracy": 0.917910447761194,
+      "selected_validation_macro_f1": 0.9185659978999264
+    },
+    {
+      "source": "comparison",
+      "name": "deit_tiny_patch16_224",
+      "variant": "warm",
+      "seed": 33,
+      "best_epoch": 0,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/deit_tiny_patch16_224_warm_seed33.pth",
+      "checkpoint_sha256": "215a9c4e8ff62fc48f2dfbf2dbae2d5b810dcd5698b8d7717aaf80e9a5e01dec",
+      "trainable_parameters": 890691,
+      "selected_validation_accuracy": 0.917910447761194,
+      "selected_validation_macro_f1": 0.9185659978999264
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "frozen",
+      "seed": 11,
+      "best_epoch": 70,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/fastvit_t8_frozen_seed11.pth",
+      "checkpoint_sha256": "ce5b7497bf29c7c200e738394218f38b3a1e5c66f9792ff536cd017c3f5a9a37",
+      "trainable_parameters": 2307,
+      "selected_validation_accuracy": 0.9328358208955224,
+      "selected_validation_macro_f1": 0.93294386398532
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "warm",
+      "seed": 11,
+      "best_epoch": 35,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/fastvit_t8_warm_seed11.pth",
+      "checkpoint_sha256": "5f1b4f579d6f379f6984eae24fb9c61fb61ae78df6c74e68e38a1e3b67bce9e7",
+      "trainable_parameters": 2073651,
+      "selected_validation_accuracy": 0.9552238805970149,
+      "selected_validation_macro_f1": 0.9552725396378646
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "frozen",
+      "seed": 22,
+      "best_epoch": 109,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/fastvit_t8_frozen_seed22.pth",
+      "checkpoint_sha256": "1a9854a25cdaccecf943a9852b476bdb419503feebd07badeb9b784902f058e1",
+      "trainable_parameters": 2307,
+      "selected_validation_accuracy": 0.9402985074626866,
+      "selected_validation_macro_f1": 0.9400664878192968
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "warm",
+      "seed": 22,
+      "best_epoch": 19,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/fastvit_t8_warm_seed22.pth",
+      "checkpoint_sha256": "6374e994c21d2347f96d7f310ef8c8ab09a2733703368e0c5f5c75f3ca193a92",
+      "trainable_parameters": 2073651,
+      "selected_validation_accuracy": 0.9701492537313433,
+      "selected_validation_macro_f1": 0.970079536831455
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "frozen",
+      "seed": 33,
+      "best_epoch": 110,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/fastvit_t8_frozen_seed33.pth",
+      "checkpoint_sha256": "7dd71670c777090c4a2c05026eea9fd6ebbc0914f75abfdae17db042b1186a3c",
+      "trainable_parameters": 2307,
+      "selected_validation_accuracy": 0.9328358208955224,
+      "selected_validation_macro_f1": 0.9327507282563463
+    },
+    {
+      "source": "comparison",
+      "name": "fastvit_t8",
+      "variant": "warm",
+      "seed": 33,
+      "best_epoch": 45,
+      "epochs_trained": 150,
+      "checkpoint": "models/comparison/fastvit_t8_warm_seed33.pth",
+      "checkpoint_sha256": "cb197ccb542fc869cda1062b0d07dfb44032fa883a35b91b1aa26db4cc2f7494",
+      "trainable_parameters": 2073651,
+      "selected_validation_accuracy": 0.9626865671641791,
+      "selected_validation_macro_f1": 0.9625181020529858
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "baseline",
+      "seed": 11,
+      "best_epoch": 34,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/baseline_seed11.pth",
+      "checkpoint_sha256": "1e20362561be10f56a67ef7153fc767933a1e80a82f1418795833f49222bb3ad",
+      "trainable_parameters": 2087475,
+      "selected_validation_accuracy": 0.9552238805970149,
+      "selected_validation_macro_f1": 0.9552725396378646
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "baseline",
+      "seed": 22,
+      "best_epoch": 19,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/baseline_seed22.pth",
+      "checkpoint_sha256": "3d917dd0cc80572a318b4891948c4baea01f7e4f8ab582889c5a1bb16d46815e",
+      "trainable_parameters": 2087475,
+      "selected_validation_accuracy": 0.9701492537313433,
+      "selected_validation_macro_f1": 0.970079536831455
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "baseline",
+      "seed": 33,
+      "best_epoch": 44,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/baseline_seed33.pth",
+      "checkpoint_sha256": "214b7b9abaa58d56f836da96d519258cf61e31d1de88e450da0c6f79f116f9b6",
+      "trainable_parameters": 2087475,
+      "selected_validation_accuracy": 0.9626865671641791,
+      "selected_validation_macro_f1": 0.9625181020529858
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf",
+      "seed": 11,
+      "best_epoch": 45,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/pscf_seed11.pth",
+      "checkpoint_sha256": "d0511dd00b409cd8f2f074c35b93afa783d855b339125c88ef1a095c490c8d6e",
+      "trainable_parameters": 2192980,
+      "selected_validation_accuracy": 0.9477611940298507,
+      "selected_validation_macro_f1": 0.947857327445759
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf",
+      "seed": 22,
+      "best_epoch": 36,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/pscf_seed22.pth",
+      "checkpoint_sha256": "ee3c55f805c89ef429edb8070ab08c20d172700079532ea1869ad6dd70bdf926",
+      "trainable_parameters": 2192980,
+      "selected_validation_accuracy": 0.9776119402985075,
+      "selected_validation_macro_f1": 0.9774826059456041
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf",
+      "seed": 33,
+      "best_epoch": 17,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/pscf_seed33.pth",
+      "checkpoint_sha256": "d7f2aa025ac8ffa762c2e901c1fd95cc8a2c64feb54643a321dc9b7f53bdac32",
+      "trainable_parameters": 2192980,
+      "selected_validation_accuracy": 0.9552238805970149,
+      "selected_validation_macro_f1": 0.955120486154969
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "fsag",
+      "seed": 11,
+      "best_epoch": 20,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/fsag_seed11.pth",
+      "checkpoint_sha256": "0f5c76157f3214ecf0830e0a5e9602f70c6ba09e6acdccf2beb40efec97c3f48",
+      "trainable_parameters": 2161997,
+      "selected_validation_accuracy": 0.9552238805970149,
+      "selected_validation_macro_f1": 0.9553460073482322
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "fsag",
+      "seed": 22,
+      "best_epoch": 17,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/fsag_seed22.pth",
+      "checkpoint_sha256": "5203118efc2fb1651b60245fde88a791174eae5afef34c91087d405bafc1f45c",
+      "trainable_parameters": 2161997,
+      "selected_validation_accuracy": 0.9701492537313433,
+      "selected_validation_macro_f1": 0.9703055786024666
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "fsag",
+      "seed": 33,
+      "best_epoch": 11,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/fsag_seed33.pth",
+      "checkpoint_sha256": "b8d80b3adb4a1fd500fcd55595f51696bb8d8c9208e0b9fecdfa7f34741c7ba8",
+      "trainable_parameters": 2161997,
+      "selected_validation_accuracy": 0.9552238805970149,
+      "selected_validation_macro_f1": 0.955120486154969
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf_fsag",
+      "seed": 11,
+      "best_epoch": 20,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/pscf_fsag_seed11.pth",
+      "checkpoint_sha256": "788c4425028f7868e13ab5066d4548bfd514298852e4e66a28b466e142264c33",
+      "trainable_parameters": 2267502,
+      "selected_validation_accuracy": 0.9552238805970149,
+      "selected_validation_macro_f1": 0.9553460073482322
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf_fsag",
+      "seed": 22,
+      "best_epoch": 17,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/pscf_fsag_seed22.pth",
+      "checkpoint_sha256": "dd63d9d71109b1ed04c6d6ddd3dbdc3569edd7c780328530ca1c92f96ad67834",
+      "trainable_parameters": 2267502,
+      "selected_validation_accuracy": 0.9776119402985075,
+      "selected_validation_macro_f1": 0.9774826059456041
+    },
+    {
+      "source": "ablation",
+      "name": "fastvit_t8",
+      "variant": "pscf_fsag",
+      "seed": 33,
+      "best_epoch": 11,
+      "epochs_trained": 150,
+      "checkpoint": "models/ablation/pscf_fsag_seed33.pth",
+      "checkpoint_sha256": "a4026d493f649ae6b7cda6d89909a0c895aed750a189212c764521ca660d5407",
+      "trainable_parameters": 2267502,
+      "selected_validation_accuracy": 0.9552238805970149,
+      "selected_validation_macro_f1": 0.955120486154969
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "frozen",
+      "seed": 11,
+      "best_epoch": 85,
+      "epochs_trained": 150,
+      "checkpoint": "extensions/resnet34/models/comparison/resnet34_frozen_seed11.pth",
+      "checkpoint_sha256": "d449a7b125cee92841c308a6deca3cb8df46a1f154677e9fba09a80a6bb78618",
+      "trainable_parameters": 1539,
+      "selected_validation_accuracy": 0.8656716417910447,
+      "selected_validation_macro_f1": 0.8658343736995423
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "warm",
+      "seed": 11,
+      "best_epoch": 57,
+      "epochs_trained": 150,
+      "checkpoint": "extensions/resnet34/models/comparison/resnet34_warm_seed11.pth",
+      "checkpoint_sha256": "1fb3259eafc09ef5417a82c95411c1d25e95f8593f7794c1c12d53d98610b3e6",
+      "trainable_parameters": 13108739,
+      "selected_validation_accuracy": 0.8880597014925373,
+      "selected_validation_macro_f1": 0.8880131362889984
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "frozen",
+      "seed": 22,
+      "best_epoch": 101,
+      "epochs_trained": 150,
+      "checkpoint": "extensions/resnet34/models/comparison/resnet34_frozen_seed22.pth",
+      "checkpoint_sha256": "b7dd1e63b59d0016882a3053fc25c8b4b3c1743f7541befe6a8a726d3a03d25f",
+      "trainable_parameters": 1539,
+      "selected_validation_accuracy": 0.8731343283582089,
+      "selected_validation_macro_f1": 0.8730242937139489
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "warm",
+      "seed": 22,
+      "best_epoch": 93,
+      "epochs_trained": 150,
+      "checkpoint": "extensions/resnet34/models/comparison/resnet34_warm_seed22.pth",
+      "checkpoint_sha256": "6ebd3ddd1dfc7b3be960c52c837763e0d616223aa3073abc140f3f97c60c1bb6",
+      "trainable_parameters": 13108739,
+      "selected_validation_accuracy": 0.8955223880597015,
+      "selected_validation_macro_f1": 0.8954545454545455
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "frozen",
+      "seed": 33,
+      "best_epoch": 74,
+      "epochs_trained": 150,
+      "checkpoint": "extensions/resnet34/models/comparison/resnet34_frozen_seed33.pth",
+      "checkpoint_sha256": "ab4a7e4397f2344ad4539e40a88fc7e7ee9e2ad953f5bf95c0ba9398896bb481",
+      "trainable_parameters": 1539,
+      "selected_validation_accuracy": 0.8656716417910447,
+      "selected_validation_macro_f1": 0.8658343736995423
+    },
+    {
+      "source": "extension_resnet34",
+      "name": "resnet34",
+      "variant": "warm",
+      "seed": 33,
+      "best_epoch": 59,
+      "epochs_trained": 150,
+      "checkpoint": "extensions/resnet34/models/comparison/resnet34_warm_seed33.pth",
+      "checkpoint_sha256": "7386ed372286c4afeb97806d1df6d57d35aa78699e065eca44098881a183c558",
+      "trainable_parameters": 13108739,
+      "selected_validation_accuracy": 0.8731343283582089,
+      "selected_validation_macro_f1": 0.8732980502643425
+    }
+  ],
+  "evaluation_sha256": {
+    "comparison": "cceb93bd8ef49d09273d1a39dbd9512d81392d3e928d7be048b6d8e9d7b01fdf",
+    "ablation": "fe5825470547fe6900585e02e2991637fc7c99555edebe83484681f83c6c972e",
+    "extension_resnet34_evaluation": "1a48008326a6f94a44bdd5392876dc5186773c0b1431a99e9cf30e56890d0b15",
+    "extension_resnet34_validation_runs": "38307e6a2980d53d83300df01ab0fecb1427ee30445388ac16192d6c7ee34c75"
+  },
+  "baseline_extension": {
+    "scope": "ResNet-34 only",
+    "source": "outputs/花卉识别_扩展基线对比实验_20261114/results/comprehensive_results.json",
+    "new_stage_count": 6,
+    "new_total_epochs": 900,
+    "test_previously_exposed_in_project": true,
+    "validation": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "accuracy": 0.8880597014925373,
+          "macro_recall": 0.8880471380471381,
+          "macro_f1": 0.8880131362889984,
+          "per_class_precision": [
+            0.9333333333333333,
+            0.8297872340425532,
+            0.9047619047619048
+          ],
+          "per_class_recall": [
+            0.9333333333333333,
+            0.8863636363636364,
+            0.8444444444444444
+          ],
+          "per_class_f1": [
+            0.9333333333333333,
+            0.8571428571428571,
+            0.8735632183908046
+          ],
+          "per_class_ovr_accuracy": [
+            0.9552238805970149,
+            0.9029850746268657,
+            0.917910447761194
+          ],
+          "confusion_matrix": [
+            [
+              42,
+              3,
+              0
+            ],
+            [
+              1,
+              39,
+              4
+            ],
+            [
+              2,
+              5,
+              38
+            ]
+          ]
+        },
+        {
+          "seed": 22,
+          "accuracy": 0.8955223880597015,
+          "macro_recall": 0.8954545454545455,
+          "macro_f1": 0.8954545454545455,
+          "per_class_precision": [
+            0.9333333333333333,
+            0.8478260869565217,
+            0.9069767441860465
+          ],
+          "per_class_recall": [
+            0.9333333333333333,
+            0.8863636363636364,
+            0.8666666666666667
+          ],
+          "per_class_f1": [
+            0.9333333333333333,
+            0.8666666666666667,
+            0.8863636363636364
+          ],
+          "per_class_ovr_accuracy": [
+            0.9552238805970149,
+            0.9104477611940298,
+            0.9253731343283582
+          ],
+          "confusion_matrix": [
+            [
+              42,
+              3,
+              0
+            ],
+            [
+              1,
+              39,
+              4
+            ],
+            [
+              2,
+              4,
+              39
+            ]
+          ]
+        },
+        {
+          "seed": 33,
+          "accuracy": 0.8731343283582089,
+          "macro_recall": 0.873063973063973,
+          "macro_f1": 0.8732980502643425,
+          "per_class_precision": [
+            0.9545454545454546,
+            0.8085106382978723,
+            0.8604651162790697
+          ],
+          "per_class_recall": [
+            0.9333333333333333,
+            0.8636363636363636,
+            0.8222222222222222
+          ],
+          "per_class_f1": [
+            0.9438202247191011,
+            0.8351648351648352,
+            0.8409090909090909
+          ],
+          "per_class_ovr_accuracy": [
+            0.9626865671641791,
+            0.8880597014925373,
+            0.8955223880597015
+          ],
+          "confusion_matrix": [
+            [
+              42,
+              3,
+              0
+            ],
+            [
+              0,
+              38,
+              6
+            ],
+            [
+              2,
+              6,
+              37
+            ]
+          ]
+        }
+      ],
+      "accuracy_mean": 0.8855721393034827,
+      "accuracy_std_ddof0": 0.009307605439736199,
+      "macro_recall_mean": 0.8855218855218855,
+      "macro_recall_std_ddof0": 0.009313685565932456,
+      "macro_f1_mean": 0.8855885773359621,
+      "macro_f1_std_ddof0": 0.009206390330125176,
+      "confusion_matrix_pooled": [
+        [
+          126,
+          9,
+          0
+        ],
+        [
+          2,
+          116,
+          14
+        ],
+        [
+          6,
+          15,
+          114
+        ]
+      ],
+      "class_metrics": [
+        {
+          "label": "magnolia_denudata",
+          "common_name": "玉兰",
+          "support_per_seed": 45,
+          "precision_mean": 0.9404040404040405,
+          "precision_std_ddof0": 0.00999948983496129,
+          "recall_mean": 0.9333333333333332,
+          "recall_std_ddof0": 1.1102230246251565e-16,
+          "f1_mean": 0.9368289637952559,
+          "f1_std_ddof0": 0.004943568008295444,
+          "ovr_accuracy_mean": 0.9577114427860697,
+          "ovr_accuracy_std_ddof0": 0.003517944185007709
+        },
+        {
+          "label": "jacaranda_mimosifolia",
+          "common_name": "蓝花楹",
+          "support_per_seed": 44,
+          "precision_mean": 0.8287079864323158,
+          "precision_std_ddof0": 0.016068596855582994,
+          "recall_mean": 0.8787878787878788,
+          "recall_std_ddof0": 0.010713739108887073,
+          "f1_mean": 0.8529914529914531,
+          "f1_std_ddof0": 0.013191334638407323,
+          "ovr_accuracy_mean": 0.900497512437811,
+          "ovr_accuracy_std_ddof0": 0.00930760543973616
+        },
+        {
+          "label": "wisteria_sinensis",
+          "common_name": "紫藤",
+          "support_per_seed": 45,
+          "precision_mean": 0.890734588409007,
+          "precision_std_ddof0": 0.021422839613948922,
+          "recall_mean": 0.8444444444444444,
+          "recall_std_ddof0": 0.018144368465060606,
+          "f1_mean": 0.8669453152211773,
+          "f1_std_ddof0": 0.019137683722466804,
+          "ovr_accuracy_mean": 0.9129353233830845,
+          "ovr_accuracy_std_ddof0": 0.01268412814326562
+        }
+      ]
+    },
+    "test": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "accuracy": 0.9029850746268657,
+          "macro_recall": 0.9028619528619529,
+          "macro_f1": 0.9032876196577234,
+          "per_class_precision": [
+            0.975609756097561,
+            0.8666666666666667,
+            0.875
+          ],
+          "per_class_recall": [
+            0.8888888888888888,
+            0.8863636363636364,
+            0.9333333333333333
+          ],
+          "per_class_f1": [
+            0.9302325581395349,
+            0.8764044943820225,
+            0.9032258064516129
+          ],
+          "per_class_ovr_accuracy": [
+            0.9552238805970149,
+            0.917910447761194,
+            0.9328358208955224
+          ],
+          "confusion_matrix": [
+            [
+              40,
+              4,
+              1
+            ],
+            [
+              0,
+              39,
+              5
+            ],
+            [
+              1,
+              2,
+              42
+            ]
+          ]
+        },
+        {
+          "seed": 22,
+          "accuracy": 0.9029850746268657,
+          "macro_recall": 0.9028619528619529,
+          "macro_f1": 0.9032363250998614,
+          "per_class_precision": [
+            0.9523809523809523,
+            0.9069767441860465,
+            0.8571428571428571
+          ],
+          "per_class_recall": [
+            0.8888888888888888,
+            0.8863636363636364,
+            0.9333333333333333
+          ],
+          "per_class_f1": [
+            0.9195402298850575,
+            0.896551724137931,
+            0.8936170212765957
+          ],
+          "per_class_ovr_accuracy": [
+            0.9477611940298507,
+            0.9328358208955224,
+            0.9253731343283582
+          ],
+          "confusion_matrix": [
+            [
+              40,
+              3,
+              2
+            ],
+            [
+              0,
+              39,
+              5
+            ],
+            [
+              2,
+              1,
+              42
+            ]
+          ]
+        },
+        {
+          "seed": 33,
+          "accuracy": 0.8880597014925373,
+          "macro_recall": 0.8880471380471381,
+          "macro_f1": 0.8884589751532389,
+          "per_class_precision": [
+            0.9743589743589743,
+            0.8666666666666667,
+            0.84
+          ],
+          "per_class_recall": [
+            0.8444444444444444,
+            0.8863636363636364,
+            0.9333333333333333
+          ],
+          "per_class_f1": [
+            0.9047619047619048,
+            0.8764044943820225,
+            0.8842105263157894
+          ],
+          "per_class_ovr_accuracy": [
+            0.9402985074626866,
+            0.917910447761194,
+            0.917910447761194
+          ],
+          "confusion_matrix": [
+            [
+              38,
+              4,
+              3
+            ],
+            [
+              0,
+              39,
+              5
+            ],
+            [
+              1,
+              2,
+              42
+            ]
+          ]
+        }
+      ],
+      "accuracy_mean": 0.8980099502487562,
+      "accuracy_std_ddof0": 0.007035888370015418,
+      "macro_recall_mean": 0.8979236812570147,
+      "macro_recall_std_ddof0": 0.006983770678385665,
+      "macro_f1_mean": 0.8983276399702746,
+      "macro_f1_std_ddof0": 0.0069782312341626525,
+      "confusion_matrix_pooled": [
+        [
+          118,
+          11,
+          6
+        ],
+        [
+          0,
+          117,
+          15
+        ],
+        [
+          4,
+          5,
+          126
+        ]
+      ],
+      "class_metrics": [
+        {
+          "label": "magnolia_denudata",
+          "common_name": "玉兰",
+          "support_per_seed": 45,
+          "precision_mean": 0.9674498942791625,
+          "precision_std_ddof0": 0.01066757926892263,
+          "recall_mean": 0.8740740740740741,
+          "recall_std_ddof0": 0.020951312035156943,
+          "f1_mean": 0.9181782309288323,
+          "f1_std_ddof0": 0.010442854869508102,
+          "ovr_accuracy_mean": 0.9477611940298507,
+          "ovr_accuracy_std_ddof0": 0.006093258066624793
+        },
+        {
+          "label": "jacaranda_mimosifolia",
+          "common_name": "蓝花楹",
+          "support_per_seed": 44,
+          "precision_mean": 0.8801033591731265,
+          "precision_std_ddof0": 0.019002352776072557,
+          "recall_mean": 0.8863636363636364,
+          "recall_std_ddof0": 0.0,
+          "f1_mean": 0.883120237633992,
+          "f1_std_ddof0": 0.009497495188350883,
+          "ovr_accuracy_mean": 0.9228855721393034,
+          "ovr_accuracy_std_ddof0": 0.007035888370015418
+        },
+        {
+          "label": "wisteria_sinensis",
+          "common_name": "紫藤",
+          "support_per_seed": 45,
+          "precision_mean": 0.8573809523809524,
+          "precision_std_ddof0": 0.01428968198868921,
+          "recall_mean": 0.9333333333333332,
+          "recall_std_ddof0": 1.1102230246251565e-16,
+          "f1_mean": 0.8936844513479993,
+          "f1_std_ddof0": 0.007763102033416685,
+          "ovr_accuracy_mean": 0.9253731343283582,
+          "ovr_accuracy_std_ddof0": 0.006093258066624838
+        }
+      ]
+    },
+    "selected_epochs": {
+      "11": 57,
+      "22": 93,
+      "33": 59
+    },
+    "pretraining_recipe": "timm/resnet34.a1_in1k",
+    "paper_url": "https://arxiv.org/abs/1512.03385",
+    "model_card_url": "https://huggingface.co/timm/resnet34.a1_in1k",
+    "pretrained_weight_sha256": "829a220f9529d2b1ffdc8719d3273463001e0daf411eaf1916865d9db62c0ed2",
+    "cut": "layer4 trainable; prefix through layer3",
+    "parameters_with_three_class_head": 21286211,
+    "backbone_parameters": 21284672
+  },
+  "execution_summary": {
+    "total_stage_count": 36,
+    "total_epochs": 5400
+  }
+}

@@ -1,0 +1,226 @@
+--- original_source/predict_fastvit_specialized.py
++++ code/predict_fastvit_specialized.py
+@@ -13,8 +13,10 @@
+     parser.add_argument("--image",type=Path,required=True)
+     args=parser.parse_args()
+     device=torch.device("cuda" if torch.cuda.is_available() else "cpu")
++    torch.set_num_threads(4)
++    Image.MAX_IMAGE_PIXELS=200_000_000
+     backbone=load_backbone().eval()
+-    prefix=torch.nn.Sequential(backbone.stem,*list(backbone.stages[:3])).eval()
++    prefix=torch.nn.Sequential(backbone.stem,*list(backbone.stages[:3])).to(device).eval()
+     tail=torch.nn.Sequential(backbone.stages[3],backbone.final_conv).eval()
+     saved=torch.load(args.checkpoint,map_location="cpu",weights_only=True)
+     state=saved["state_dict"]
+@@ -29,7 +31,7 @@
+         image=transform(im.convert("RGB")).unsqueeze(0).to(device)
+     with torch.no_grad():
+         logits=model(prefix(image))
+-    names=["magnolia_denudata","prunus_mume","camellia_japonica"]
++    names=saved["classes"]
+     print(json.dumps({"image":str(args.image),"variant":saved["variant"],
+         "prediction":names[logits.argmax(-1).item()],
+         "scores":dict(zip(names,logits.softmax(-1)[0].cpu().tolist())),
+--- original_source/predict_flower900_benchmark.py
++++ code/predict_flower900_benchmark.py
+@@ -46,6 +46,7 @@
+ 
+ 
+ def read_image(path):
++    Image.MAX_IMAGE_PIXELS = 200_000_000
+     transform = transforms.Compose([
+         transforms.Resize(256), transforms.CenterCrop(224), transforms.ToTensor(),
+         transforms.Normalize((.485, .456, .406), (.229, .224, .225)),
+--- original_source/train_fastvit900_specialized.py
++++ code/train_fastvit900_specialized.py
+@@ -16,8 +16,8 @@
+ from train_fastvit900_staged import load_backbone, metric
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-PREV = ROOT / "models" / "flower900_multibaseline_150ep"
+-DATA = ROOT / "data" / "swu_flower_dataset_900_curated_v3_70_15_15"
++PREV = ROOT / "models" / "comparison"
++DATA = ROOT / "data" / "new_flowers_70_15_15"
+ VARIANTS = ("baseline", "pscf", "fsag", "pscf_fsag")
+ 
+ 
+@@ -129,6 +129,8 @@
+             "accuracy_std_ddof0": float(np.std([r[key]["accuracy"] for r in selected])),
+             "macro_f1_mean": float(np.mean([r[key]["macro_f1"] for r in selected])),
+             "macro_f1_std_ddof0": float(np.std([r[key]["macro_f1"] for r in selected])),
++            "macro_recall_mean": float(np.mean([r[key]["macro_recall"] for r in selected])),
++            "macro_recall_std_ddof0": float(np.std([r[key]["macro_recall"] for r in selected])),
+             "trainable_parameters": selected[0]["trainable_parameters"],
+         })
+     return result
+--- original_source/train_fastvit900_staged.py
++++ code/train_fastvit900_staged.py
+@@ -16,8 +16,8 @@
+ from timm.models.fastvit import checkpoint_filter_fn
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-DATA = ROOT / "data" / "swu_flower_dataset_900_curated_v3_70_15_15"
+-PREV = ROOT / "models" / "flower900_multibaseline_150ep"
++DATA = ROOT / "data" / "new_flowers_70_15_15"
++PREV = ROOT / "models" / "comparison"
+ WEIGHTS = ROOT / "weights" / "fastvit_t8.pth.tar"
+ VARIANTS = ("warm_head", "warm_tail", "warm_tail_detail")
+ 
+@@ -106,6 +106,8 @@
+     return {
+         "accuracy": float(matrix.trace() / matrix.sum()),
+         "macro_f1": float(np.mean(f1s)),
++        "macro_recall": float(np.mean([matrix[i, i] / max(1, matrix[i].sum()) for i in range(classes)])),
++        "per_class_recall": [float(matrix[i, i] / max(1, matrix[i].sum())) for i in range(classes)],
+         "confusion_matrix": matrix.tolist(),
+     }
+ 
+@@ -218,6 +220,8 @@
+             "accuracy_std_ddof0": float(np.std([r[field]["accuracy"] for r in rows])),
+             "macro_f1_mean": float(np.mean([r[field]["macro_f1"] for r in rows])),
+             "macro_f1_std_ddof0": float(np.std([r[field]["macro_f1"] for r in rows])),
++            "macro_recall_mean": float(np.mean([r[field]["macro_recall"] for r in rows])),
++            "macro_recall_std_ddof0": float(np.std([r[field]["macro_recall"] for r in rows])),
+             "trainable_parameters": rows[0]["trainable_parameters"],
+         })
+     return result
+--- original_source/train_flower900_benchmark.py
++++ code/train_flower900_benchmark.py
+@@ -22,11 +22,19 @@
+ from benchmark_backbones import MODELS, SPECS, WarmClassifier, split_backbone, weight_path
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-DATA = ROOT / "data" / "swu_flower_dataset_900_curated_v3_70_15_15"
++DATA = ROOT / "data" / "new_flowers_70_15_15"
+ SOURCES = [
+     Path(__file__),
+     Path(__file__).with_name("benchmark_backbones.py"),
+ ]
++
++def package_path(value):
++    return (ROOT / value).resolve()
++
++
++def relative_path(value):
++    return Path(value).resolve().relative_to(ROOT).as_posix()
++
+ 
+ def sha(path):
+     result = hashlib.sha256()
+@@ -44,19 +52,28 @@
+     names = [r["label"] for r in json.loads((data / "classes.json").read_text("utf-8"))]
+     with (data / "annotations.csv").open(encoding="utf-8-sig", newline="") as handle:
+         rows = sorted(csv.DictReader(handle), key=lambda r: r["relative_path"])
+-    if len(rows) != 900 or len({r["sha256"] for r in rows}) != 900:
+-        raise ValueError("Expected 900 unique images")
++    if not rows or len({r["image_id"] for r in rows}) != len(rows):
++        raise ValueError("Expected nonempty data with unique image IDs")
++    if set(r["label"] for r in rows) != set(names):
++        raise ValueError("Class metadata differs from annotation labels")
++    if any(r["split"] not in ("train", "val", "test") for r in rows):
++        raise ValueError("Unknown dataset partition")
+     groups = defaultdict(set)
++    duplicate_splits = defaultdict(set)
+     for row in rows:
+         groups[row["group_id"]].add(row["split"])
++        duplicate_splits[row["sha256"]].add(row["split"])
+     if any(len(v) != 1 for v in groups.values()):
+         raise ValueError("Cross-partition source group")
++    if any(len(v) != 1 for v in duplicate_splits.values()):
++        raise ValueError("Cross-partition duplicate image")
+     counts = Counter((r["label"], r["split"]) for r in rows)
+     spec = json.loads((data / "split_spec.json").read_text("utf-8"))
+     expected = spec["counts_per_class"]
+     for name in names:
++        class_expected = expected[name] if name in expected else expected
+         if [counts[(name, s)] for s in ("train", "val", "test")] != [
+-            expected[s] for s in ("train", "val", "test")
++            class_expected[s] for s in ("train", "val", "test")
+         ]:
+             raise ValueError("Unexpected class counts")
+     return names, rows
+@@ -64,6 +81,7 @@
+ 
+ @torch.no_grad()
+ def extract(data, rows, names, split, prefix, device, output, model_name):
++    Image.MAX_IMAGE_PIXELS = 200_000_000
+     transform = transforms.Compose([
+         transforms.Resize(256), transforms.CenterCrop(224), transforms.ToTensor(),
+         transforms.Normalize((.485, .456, .406), (.229, .224, .225)),
+@@ -104,6 +122,8 @@
+     return {
+         "accuracy": float(matrix.trace() / matrix.sum()),
+         "macro_f1": float(np.mean(f1s)),
++        "macro_recall": float(np.mean([matrix[i, i] / max(1, matrix[i].sum()) for i in range(classes)])),
++        "per_class_recall": [float(matrix[i, i] / max(1, matrix[i].sum())) for i in range(classes)],
+         "confusion_matrix": matrix.tolist(),
+     }
+ 
+@@ -252,7 +272,7 @@
+             "trainable_parameters": subset[0]["trainable_parameters"],
+             "feature_dimension": subset[0]["feature_dimension"],
+         }
+-        for metric_name in ("accuracy", "macro_f1"):
++        for metric_name in ("accuracy", "macro_f1", "macro_recall"):
+             values = [r[key][metric_name] for r in subset]
+             row[f"{metric_name}_mean"] = float(np.mean(values))
+             row[f"{metric_name}_std_ddof0"] = float(np.std(values))
+@@ -263,13 +283,13 @@
+ def validate_protocol(args, protocol):
+     if args.epochs != protocol["epochs_per_phase"] or args.models != protocol["models"] or args.seeds != protocol["seeds"]:
+         raise ValueError("Resume settings differ from protocol")
+-    if str(args.data.resolve()) != protocol["data"]:
++    if args.data.resolve() != package_path(protocol["data"]):
+         raise ValueError("Resume dataset differs")
+     for filename, digest in protocol["dataset_hashes"].items():
+         if sha(args.data / filename) != digest:
+             raise ValueError("Dataset changed")
+     for filename, digest in protocol["source_hashes"].items():
+-        if sha(Path(filename)) != digest:
++        if sha(package_path(filename)) != digest:
+             raise ValueError("Training code changed")
+     for name, info in protocol["weights"].items():
+         if sha(weight_path(name)) != info["sha256"]:
+@@ -291,12 +311,12 @@
+         for source in SOURCES:
+             shutil.copy2(source, args.output / "source_snapshot" / source.name)
+         protocol = {
+-            "data": str(args.data.resolve()), "classes": names,
++            "data": relative_path(args.data), "classes": names,
+             "models": args.models, "seeds": args.seeds, "epochs_per_phase": args.epochs,
+             "dataset_hashes": {f: sha(args.data / f) for f in ("annotations.csv", "classes.json", "checksums.sha256")},
+-            "source_hashes": {str(s): sha(s) for s in SOURCES},
++            "source_hashes": {relative_path(s): sha(s) for s in SOURCES},
+             "weights": {
+-                name: {"path": str(weight_path(name)), "sha256": sha(weight_path(name)), **SPECS[name]}
++                name: {"path": relative_path(weight_path(name)), "sha256": sha(weight_path(name)), **SPECS[name]}
+                 for name in args.models
+             },
+             "phase_a": "150 epochs from random linear head, frozen pretrained descriptor",
+@@ -312,7 +332,7 @@
+             "extra_repvit_method": "same CrossStageDetailResidual as current method, train-only normalization",
+             "torch": torch.__version__, "timm": __import__("timm").__version__,
+             "device": torch.cuda.get_device_name(0) if device.type == "cuda" else "cpu",
+-            "amp": False, "test_previously_exposed_in_project": True,
++            "amp": False, "test_previously_exposed_in_project": False,
+             "pretraining_recipes_differ": True, "strict_state_dict_loading": True,
+         }
+         write_json(args.output / "protocol.json", protocol)
+@@ -393,7 +413,7 @@
+         if sha(args.output / filename) != lock[key]:
+             raise ValueError("Locked file changed")
+     args.data, args.models, args.seeds, args.epochs = (
+-        Path(protocol["data"]), protocol["models"], protocol["seeds"], protocol["epochs_per_phase"]
++        package_path(protocol["data"]), protocol["models"], protocol["seeds"], protocol["epochs_per_phase"]
+     )
+     validate_protocol(args, protocol)
+     names, rows = metadata(args.data)
+@@ -441,7 +461,7 @@
+     write_json(args.output / "evaluation.json", {
+         "classes": names, "selection": lock, "summary": aggregate(runs, "test"), "runs": runs,
+         "test_image_ids": test_ids, "test_labels": test_labels, "test_groups": test_groups,
+-        "prior_test_exposure": True,
++        "prior_test_exposure": False,
+     })
+     print(json.dumps(aggregate(runs, "test"), indent=2), flush=True)
+ 

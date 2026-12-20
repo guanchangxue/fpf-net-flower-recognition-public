@@ -1,0 +1,11 @@
+{
+  "image": "C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\花卉识别_课程作业提交材料_新版\\04_代码数据与权重\\data\\new_flowers_70_15_15\\images\\jacaranda_mimosifolia\\3 (100).png",
+  "checkpoint": "C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\花卉识别_课程作业提交材料_新版\\04_代码数据与权重\\models\\comparison\\resnet18_warm_seed11.pth",
+  "prediction": "wisteria_sinensis",
+  "scores": {
+    "magnolia_denudata": 0.04073579981923103,
+    "jacaranda_mimosifolia": 0.2725944519042969,
+    "wisteria_sinensis": 0.6866697669029236
+  },
+  "scores_are_uncalibrated": true
+}

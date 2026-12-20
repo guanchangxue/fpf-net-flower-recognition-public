@@ -1,0 +1,18 @@
+{
+  "ranking_by_validation": {
+    "frozen": [
+      "fastvit_t8:frozen",
+      "deit_tiny_patch16_224:frozen",
+      "resnet18:frozen"
+    ],
+    "warm": [
+      "fastvit_t8:warm",
+      "deit_tiny_patch16_224:warm",
+      "resnet18:warm"
+    ]
+  },
+  "protocol_sha256": "ac76af9b28850da2aa165d25a29e150f106b3c9a0e454acb126bf7ad953f59a8",
+  "validation_runs_sha256": "04fc505b5e0d13cb2b470da99112750995ec90ba14f45cb93472e5a6a1e135bd",
+  "cache_index_sha256": "586393ddecfb8e68263928048ca0a4b444f0108d915110d1bd03a06b75606aa2",
+  "test_seen_this_screen": false
+}

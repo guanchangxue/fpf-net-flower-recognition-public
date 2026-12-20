@@ -1,0 +1,5 @@
+{
+  "resnet34_train_prefix.pt": "b83e66e8304b24eedf8998942d10887e7c3cd57e624d199cf7fb44d2c8a38350",
+  "resnet34_val_prefix.pt": "91524295cb4f62fbfe41e66508bf941a88c9434392fb73c22cb7f94b1214a451",
+  "resnet34_test_prefix.pt": "1c0fb39daff962d812dfa18720882d6d246c0322623f22f51198b3510501b1df"
+}

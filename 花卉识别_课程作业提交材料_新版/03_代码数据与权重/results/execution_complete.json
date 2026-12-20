@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "completed_steps": [
+    "comparison_train",
+    "ablation_train",
+    "comparison_test",
+    "ablation_test"
+  ],
+  "seconds": 671.6965215206146,
+  "python": "C:\\Users\\Ayaka\\.conda\\envs\\ubench\\python.exe"
+}

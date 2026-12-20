@@ -1,0 +1,119 @@
+
+COMMAND ['C:\\Users\\Ayaka\\.conda\\envs\\ubench\\python.exe', 'train_flower900_benchmark.py', 'evaluate', '--output', 'C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\outputs\\flower_comparison_ablation_20261113\\models\\comparison']
+C:\Users\Ayaka\.conda\envs\ubench\Lib\site-packages\pydantic\_internal\_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+C:\Users\Ayaka\.conda\envs\ubench\Lib\site-packages\pydantic\_internal\_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+cached resnet18/test: [134, 256, 14, 14]
+cached deit_tiny_patch16_224/test: [134, 197, 192]
+cached fastvit_t8/test: [134, 192, 14, 14]
+[
+  {
+    "name": "resnet18",
+    "display": "ResNet18",
+    "year": 2016,
+    "variant": "frozen",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 11176512,
+    "trainable_parameters": 1539,
+    "feature_dimension": 512,
+    "accuracy_mean": 0.8656716417910447,
+    "accuracy_std_ddof0": 0.0,
+    "macro_f1_mean": 0.8669075978847239,
+    "macro_f1_std_ddof0": 0.00010937054004107672
+  },
+  {
+    "name": "resnet18",
+    "display": "ResNet18",
+    "year": 2016,
+    "variant": "warm",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 11176512,
+    "trainable_parameters": 8390147,
+    "feature_dimension": 512,
+    "accuracy_mean": 0.8656716417910447,
+    "accuracy_std_ddof0": 0.0,
+    "macro_f1_mean": 0.8669383465925713,
+    "macro_f1_std_ddof0": 0.00015285577970421057
+  },
+  {
+    "name": "deit_tiny_patch16_224",
+    "display": "DeiT-Tiny",
+    "year": 2021,
+    "variant": "frozen",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 5524416,
+    "trainable_parameters": 579,
+    "feature_dimension": 192,
+    "accuracy_mean": 0.9253731343283583,
+    "accuracy_std_ddof0": 0.021107665110046202,
+    "macro_f1_mean": 0.9255359159423983,
+    "macro_f1_std_ddof0": 0.02118382308495795
+  },
+  {
+    "name": "deit_tiny_patch16_224",
+    "display": "DeiT-Tiny",
+    "year": 2021,
+    "variant": "warm",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 5524416,
+    "trainable_parameters": 890691,
+    "feature_dimension": 192,
+    "accuracy_mean": 0.9253731343283583,
+    "accuracy_std_ddof0": 0.021107665110046202,
+    "macro_f1_mean": 0.9255359159423983,
+    "macro_f1_std_ddof0": 0.02118382308495795
+  },
+  {
+    "name": "fastvit_t8",
+    "display": "FastViT-T8",
+    "year": 2023,
+    "variant": "frozen",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 3257232,
+    "trainable_parameters": 2307,
+    "feature_dimension": 768,
+    "accuracy_mean": 0.9328358208955224,
+    "accuracy_std_ddof0": 0.0,
+    "macro_f1_mean": 0.9330316776343763,
+    "macro_f1_std_ddof0": 7.35583671567034e-05
+  },
+  {
+    "name": "fastvit_t8",
+    "display": "FastViT-T8",
+    "year": 2023,
+    "variant": "warm",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "backbone_parameters": 3257232,
+    "trainable_parameters": 2073651,
+    "feature_dimension": 768,
+    "accuracy_mean": 0.9328358208955224,
+    "accuracy_std_ddof0": 0.0,
+    "macro_f1_mean": 0.9328798075111729,
+    "macro_f1_std_ddof0": 5.279340938682532e-05
+  }
+]

@@ -1,0 +1,146 @@
+{
+  "created_utc": "2026-11-14T01:58:28.508534+00:00",
+  "source_package": "花卉识别_扩展基线对比实验_20261114",
+  "export_kind": "ResNet-34-only submission archive from completed five-baseline experiment",
+  "models": [
+    "resnet34"
+  ],
+  "retrained": false,
+  "trained_checkpoint_or_cache_modified": false,
+  "dataset_relative_to_extension_root": "../../data/new_flowers_70_15_15",
+  "source_results_sha256": {
+    "validation_runs.json": "0b71cd207d1b5a5896ff3598f7a73d718d8c9c99d65612c99101120a977c713a",
+    "validation_summary.json": "2a537c79679c6d8949bef3d7481335719b1d556e717d2d81cdf14c5578df521c",
+    "evaluation.json": "ce0490eee29e4e0dec54bdace50c248aaac8f4e60211c928e9de317e41a34bfc"
+  },
+  "unchanged_copied_artifacts": [
+    {
+      "source_relative_path": "models/comparison/resnet34_frozen_seed11.pth",
+      "subset_relative_path": "models/comparison/resnet34_frozen_seed11.pth",
+      "sha256": "d449a7b125cee92841c308a6deca3cb8df46a1f154677e9fba09a80a6bb78618",
+      "bytes": 8037
+    },
+    {
+      "source_relative_path": "models/comparison/resnet34_warm_seed11.pth",
+      "subset_relative_path": "models/comparison/resnet34_warm_seed11.pth",
+      "sha256": "1fb3259eafc09ef5417a82c95411c1d25e95f8593f7794c1c12d53d98610b3e6",
+      "bytes": 52505503
+    },
+    {
+      "source_relative_path": "models/comparison/resnet34_frozen_seed22.pth",
+      "subset_relative_path": "models/comparison/resnet34_frozen_seed22.pth",
+      "sha256": "b7dd1e63b59d0016882a3053fc25c8b4b3c1743f7541befe6a8a726d3a03d25f",
+      "bytes": 8037
+    },
+    {
+      "source_relative_path": "models/comparison/resnet34_warm_seed22.pth",
+      "subset_relative_path": "models/comparison/resnet34_warm_seed22.pth",
+      "sha256": "6ebd3ddd1dfc7b3be960c52c837763e0d616223aa3073abc140f3f97c60c1bb6",
+      "bytes": 52505503
+    },
+    {
+      "source_relative_path": "models/comparison/resnet34_frozen_seed33.pth",
+      "subset_relative_path": "models/comparison/resnet34_frozen_seed33.pth",
+      "sha256": "ab4a7e4397f2344ad4539e40a88fc7e7ee9e2ad953f5bf95c0ba9398896bb481",
+      "bytes": 8037
+    },
+    {
+      "source_relative_path": "models/comparison/resnet34_warm_seed33.pth",
+      "subset_relative_path": "models/comparison/resnet34_warm_seed33.pth",
+      "sha256": "7386ed372286c4afeb97806d1df6d57d35aa78699e065eca44098881a183c558",
+      "bytes": 52505503
+    },
+    {
+      "source_relative_path": "models/comparison/resnet34_train_prefix.pt",
+      "subset_relative_path": "models/comparison/resnet34_train_prefix.pt",
+      "sha256": "b83e66e8304b24eedf8998942d10887e7c3cd57e624d199cf7fb44d2c8a38350",
+      "bytes": 125298405
+    },
+    {
+      "source_relative_path": "models/comparison/resnet34_val_prefix.pt",
+      "subset_relative_path": "models/comparison/resnet34_val_prefix.pt",
+      "sha256": "91524295cb4f62fbfe41e66508bf941a88c9434392fb73c22cb7f94b1214a451",
+      "bytes": 26907941
+    },
+    {
+      "source_relative_path": "models/comparison/resnet34_test_prefix.pt",
+      "subset_relative_path": "models/comparison/resnet34_test_prefix.pt",
+      "sha256": "1c0fb39daff962d812dfa18720882d6d246c0322623f22f51198b3510501b1df",
+      "bytes": 26907877
+    },
+    {
+      "source_relative_path": "models/comparison/source_snapshot/benchmark_backbones.py",
+      "subset_relative_path": "models/comparison/source_snapshot/benchmark_backbones.py",
+      "sha256": "30ec4500a50ee2c72e5352851b1583c49989d797d7757c643d5fa15acdcc46a2",
+      "bytes": 9717
+    },
+    {
+      "source_relative_path": "models/comparison/source_snapshot/train_flower900_benchmark.py",
+      "subset_relative_path": "models/comparison/source_snapshot/train_flower900_benchmark.py",
+      "sha256": "d66c4537bdcc4c0e437c0b954b905dc55d444b393209b3bee13d8056470e8a3e",
+      "bytes": 24584
+    },
+    {
+      "source_relative_path": "weights/resnet34_a1_in1k.safetensors",
+      "subset_relative_path": "weights/resnet34_a1_in1k.safetensors",
+      "sha256": "829a220f9529d2b1ffdc8719d3273463001e0daf411eaf1916865d9db62c0ed2",
+      "bytes": 87278522
+    },
+    {
+      "source_relative_path": "weights/resnet34_hub_metadata.json",
+      "subset_relative_path": "weights/resnet34_hub_metadata.json",
+      "sha256": "9667572045f3779d89789ebedaa5b8766883c7ba86f9819df949988b14081f2d",
+      "bytes": 2119
+    },
+    {
+      "source_relative_path": "weights/resnet34_model_card.md",
+      "subset_relative_path": "weights/resnet34_model_card.md",
+      "sha256": "35670e86705ea8657786e73d395fea0ec8370d9371477dec6ea1e249dd205859",
+      "bytes": 38835
+    },
+    {
+      "source_relative_path": "weights/resnet34_pretrained_config.json",
+      "subset_relative_path": "weights/resnet34_pretrained_config.json",
+      "sha256": "1d15203552d81c6dde3a065b9b41774f9a6017af070f684288ba3f94467e6c11",
+      "bytes": 797
+    },
+    {
+      "source_relative_path": "weights/resnet34_provenance.json",
+      "subset_relative_path": "weights/resnet34_provenance.json",
+      "sha256": "e1ea068ca730fd87136cc8e72d169d5c60e43754bfda4587d71a58261a16c48c",
+      "bytes": 2188
+    },
+    {
+      "source_relative_path": "models/comparison/protocol.json",
+      "subset_relative_path": "provenance/original_protocol.json",
+      "sha256": "c940368dd16f8dec557978f3ec39ce14572bc34f977aa330cc4abd907cbb25f2",
+      "bytes": 4854
+    },
+    {
+      "source_relative_path": "models/comparison/selection_lock.json",
+      "subset_relative_path": "provenance/original_selection_lock.json",
+      "sha256": "b55587f0810f57846c2277fce767dbe1c1af9710d77fb5aaa3c3263fa13a5056",
+      "bytes": 725
+    },
+    {
+      "source_relative_path": "environment_effective.json",
+      "subset_relative_path": "environment_effective.json",
+      "sha256": "45e7ccb0db95136ea5f3ef2f3f23edaa1c1935d9fe37753c19ba5bd6bc79e699",
+      "bytes": 1208
+    },
+    {
+      "source_relative_path": "requirements.txt",
+      "subset_relative_path": "requirements.txt",
+      "sha256": "5a8f08eba29e0725fb04aa6c4441949a0f5ce80803fab669276dfe55e6f620c9",
+      "bytes": 106
+    }
+  ],
+  "code_provenance": "models/comparison/source_snapshot contains byte-identical original trained sources. code/ contains a post-training restricted reproduction interface and independent verifier; it did not generate the archived checkpoints.",
+  "post_training_reproduction_code_sha256": {
+    "code/predict_resnet34.py": "f124a3b13f9780067d5fb209caee31fc63320884f500a1501eac1477aec237d3",
+    "code/resnet34_adapter.py": "2bd33c075505ad243bd5ddb7c4574ac4c7a7df744c1fe0dac26da1923ee1eb2b",
+    "code/train_flower900_benchmark.py": "7cebdccd7560da9ddbabd842f8db36c11cdd16461728f46e59692f669816429c",
+    "code/verify_extension.py": "8dcea1cb6caea6944c62d26766ae473e4b5353cb502c97cc5be2bf773cf5c470",
+    "run_resnet34.py": "ece6e217394fbdb884a825460ddbabbbef11d5ca0af5124cf95da5a3be2da904"
+  }
+}

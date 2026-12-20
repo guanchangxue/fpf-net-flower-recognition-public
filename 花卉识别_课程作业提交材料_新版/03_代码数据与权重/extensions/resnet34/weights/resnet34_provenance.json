@@ -1,0 +1,70 @@
+{
+  "name": "resnet34",
+  "recipe": "resnet34.a1_in1k",
+  "hf_hub_id": "timm/resnet34.a1_in1k",
+  "revision": "0e8757122c4c09b15fb9300c0fd09b3fe89e28bf",
+  "source_url": "https://huggingface.co/timm/resnet34.a1_in1k/resolve/0e8757122c4c09b15fb9300c0fd09b3fe89e28bf/model.safetensors",
+  "download_url": "https://hf-mirror.com/timm/resnet34.a1_in1k/resolve/0e8757122c4c09b15fb9300c0fd09b3fe89e28bf/model.safetensors",
+  "metadata_url": "https://hf-mirror.com/api/models/timm/resnet34.a1_in1k?blobs=true",
+  "local": "resnet34_a1_in1k.safetensors",
+  "sha256": "829a220f9529d2b1ffdc8719d3273463001e0daf411eaf1916865d9db62c0ed2",
+  "bytes": 87278522,
+  "sha256_verified_against": "Hugging Face repository LFS metadata returned by hf-mirror",
+  "strict_load_passed": true,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "pretrained_classes": 1000,
+  "pretrained_dataset": "ImageNet-1k",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "pretrained_cfg": {
+    "url": "https://github.com/huggingface/pytorch-image-models/releases/download/v0.1-rsb-weights/resnet34_a1_0-46f8f793.pth",
+    "hf_hub_id": "timm/resnet34.a1_in1k",
+    "architecture": "resnet34",
+    "tag": "a1_in1k",
+    "custom_load": false,
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "test_input_size": [
+      3,
+      288,
+      288
+    ],
+    "fixed_input_size": false,
+    "interpolation": "bicubic",
+    "crop_pct": 0.95,
+    "test_crop_pct": 1.0,
+    "crop_mode": "center",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "num_classes": 1000,
+    "pool_size": [
+      7,
+      7
+    ],
+    "first_conv": "conv1",
+    "classifier": "fc",
+    "license": "apache-2.0",
+    "origin_url": "https://github.com/huggingface/pytorch-image-models",
+    "paper_ids": "arXiv:2110.00476"
+  },
+  "model_card_license": "apache-2.0",
+  "pretraining_distillation": false,
+  "architecture_paper": "https://arxiv.org/abs/1512.03385",
+  "official_architecture_repository": "https://github.com/huggingface/pytorch-image-models",
+  "model_parameters_with_imagenet_head": 21797672
+}

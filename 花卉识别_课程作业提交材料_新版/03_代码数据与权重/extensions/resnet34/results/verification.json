@@ -1,0 +1,4858 @@
+{
+  "passed": true,
+  "checked_utc": "2026-11-14T02:02:07.804181+00:00",
+  "root": "C:\\Users\\Ayaka\\Documents\\Codex\\2026-11-13\\yi\\work\\res34_update\\extension_resnet34",
+  "device": "cuda",
+  "seconds": 8.303245299990522,
+  "verification_mode": "full selected checkpoint reload on validation and test cached prefixes",
+  "checkpoint_count": 6,
+  "check_count": 1210,
+  "failure_count": 0,
+  "notes": [
+    "134 test photos are reused across seeds; each model has 402 repeated prediction events.",
+    "Cached prefix correctness is covered by per-architecture prefix/tail equivalence checks and cache hashes."
+  ],
+  "checks": [
+    {
+      "check": "ResNet-34-only active subset",
+      "passed": true
+    },
+    {
+      "check": "three fixed seeds",
+      "passed": true
+    },
+    {
+      "check": "150 epochs per phase",
+      "passed": true
+    },
+    {
+      "check": "previous project test exposure disclosed",
+      "passed": true
+    },
+    {
+      "check": "historical screen did not inspect test",
+      "passed": true
+    },
+    {
+      "check": "subset lock disclosed as post-test export",
+      "passed": true
+    },
+    {
+      "check": "locked selection copied to test evaluation",
+      "passed": true
+    },
+    {
+      "check": "selection lock: protocol.json",
+      "passed": true
+    },
+    {
+      "check": "selection lock: validation_runs.json",
+      "passed": true
+    },
+    {
+      "check": "selection lock: cache_index.json",
+      "passed": true
+    },
+    {
+      "check": "training source hash: models/comparison/source_snapshot/train_flower900_benchmark.py",
+      "passed": true
+    },
+    {
+      "check": "training source snapshot: models/comparison/source_snapshot/train_flower900_benchmark.py",
+      "passed": true
+    },
+    {
+      "check": "training source hash: models/comparison/source_snapshot/benchmark_backbones.py",
+      "passed": true
+    },
+    {
+      "check": "training source snapshot: models/comparison/source_snapshot/benchmark_backbones.py",
+      "passed": true
+    },
+    {
+      "check": "class order",
+      "passed": true
+    },
+    {
+      "check": "892 unique images",
+      "passed": true
+    },
+    {
+      "check": "campus source for every image",
+      "passed": true
+    },
+    {
+      "check": "partition counts: magnolia_denudata",
+      "passed": true
+    },
+    {
+      "check": "partition counts: jacaranda_mimosifolia",
+      "passed": true
+    },
+    {
+      "check": "partition counts: wisteria_sinensis",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (1).jpeg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (1).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (1).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (10).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (10).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (100).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (100).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (101).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (101).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (102).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (102).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (103).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (103).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (104).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (104).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (105).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (105).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (106).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (106).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (107).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (107).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (108).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (108).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (109).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (109).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (11).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (11).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (110).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (110).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (111).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (111).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (112).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (112).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (113).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (113).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (114).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (114).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (115).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (115).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (116).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (116).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (117).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (117).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (118).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (118).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (119).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (119).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (12).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (12).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (120).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (120).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (121).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (121).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (122).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (122).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (123).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (123).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (124).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (124).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (125).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (125).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (126).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (126).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (127).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (128).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (129).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (13).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (13).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (130).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (131).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (132).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (133).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (134).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (135).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (136).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (137).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (138).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (139).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (14).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (14).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (140).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (141).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (142).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (143).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (144).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (145).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (146).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (147).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (148).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (149).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (15).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (15).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (150).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (151).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (152).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (153).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (154).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (155).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (156).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (157).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (158).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (159).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (16).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (16).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (160).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (161).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (162).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (163).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (164).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (17).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (17).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (18).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (18).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (19).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (19).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (2).jpeg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (2).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (2).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (20).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (20).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (21).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (21).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (22).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (22).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (23).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (23).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (24).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (24).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (25).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (25).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (26).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (26).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (27).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (27).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (28).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (28).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (29).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (29).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (3).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (3).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (30).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (30).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (31).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (31).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (32).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (32).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (33).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (33).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (34).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (34).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (35).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (35).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (36).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (36).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (37).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (37).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (38).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (38).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (39).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (39).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (4).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (4).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (40).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (40).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (41).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (41).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (42).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (42).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (43).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (43).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (44).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (44).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (45).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (45).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (46).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (46).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (47).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (47).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (48).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (48).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (49).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (49).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (5).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (5).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (50).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (50).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (51).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (51).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (52).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (52).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (53).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (53).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (54).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (54).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (55).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (55).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (56).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (56).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (57).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (57).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (58).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (58).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (59).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (59).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (6).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (6).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (60).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (60).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (61).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (61).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (62).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (62).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (63).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (63).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (64).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (64).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (65).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (65).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (66).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (66).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (67).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (67).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (68).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (68).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (69).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (69).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (7).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (7).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (70).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (70).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (71).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (71).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (72).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (72).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (73).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (73).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (74).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (74).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (75).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (75).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (76).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (76).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (77).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (77).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (78).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (78).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (79).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (79).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (8).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (8).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (80).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (80).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (81).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (81).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (82).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (82).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (83).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (83).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (84).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (84).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (85).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (85).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (86).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (86).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (87).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (87).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (88).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (88).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (89).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (89).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (9).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (9).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (90).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (90).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (91).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (91).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (92).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (92).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (93).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (93).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (94).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (94).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (95).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (95).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (96).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (96).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (97).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (97).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (98).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (98).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (99).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: jacaranda_mimosifolia/3 (99).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (1).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (1).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (10).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (10).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (100).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (100).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (101).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (101).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (102).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (102).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (103).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (103).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (104).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (104).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (105).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (105).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (106).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (106).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (107).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (107).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (108).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (108).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (109).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (109).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (11).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (11).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (110).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (110).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (111).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (111).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (112).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (112).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (113).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (113).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (114).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (114).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (115).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (115).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (116).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (116).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (117).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (117).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (118).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (118).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (119).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (119).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (12).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (12).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (120).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (120).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (121).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (121).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (122).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (122).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (123).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (123).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (124).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (124).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (125).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (125).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (126).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (126).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (127).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (127).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (128).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (128).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (129).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (129).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (13).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (13).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (130).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (130).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (131).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (131).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (132).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (132).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (133).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (133).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (134).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (134).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (135).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (135).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (136).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (136).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (137).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (137).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (138).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (138).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (139).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (139).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (14).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (14).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (140).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (140).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (141).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (141).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (142).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (142).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (143).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (143).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (144).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (144).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (145).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (145).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (146).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (146).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (147).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (147).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (148).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (149).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (15).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (15).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (150).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (151).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (152).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (153).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (16).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (16).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (17).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (17).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (18).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (18).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (19).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (19).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (2).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (2).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (20).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (20).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (21).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (21).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (22).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (22).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (23).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (23).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (24).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (24).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (25).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (25).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (26).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (26).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (27).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (27).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (28).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (28).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (29).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (29).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (3).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (3).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (30).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (30).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (31).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (31).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (32).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (32).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (33).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (33).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (34).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (34).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (35).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (35).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (36).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (36).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (37).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (37).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (38).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (38).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (39).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (39).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (4).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (4).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (40).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (40).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (41).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (41).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (42).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (42).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (43).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (43).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (44).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (44).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (45).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (45).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (46).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (46).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (47).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (47).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (48).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (48).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (49).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (49).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (5).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (5).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (50).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (50).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (51).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (51).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (52).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (52).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (53).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (53).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (54).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (54).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (55).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (55).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (56).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (56).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (57).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (57).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (58).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (58).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (59).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (59).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (6).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (6).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (60).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (60).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (61).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (61).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (62).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (62).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (63).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (63).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (64).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (64).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (65).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (65).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (66).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (66).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (67).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (67).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (68).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (68).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (69).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (69).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (7).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (7).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (70).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (70).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (71).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (71).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (72).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (72).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (73).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (73).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (74).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (74).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (75).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (75).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (76).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (76).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (77).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (77).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (78).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (78).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (79).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (79).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (8).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (8).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (80).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (80).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (81).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (81).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (82).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (82).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (83).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (83).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (84).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (84).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (85).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (85).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (86).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (86).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (87).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (87).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (88).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (88).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (89).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (89).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (9).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (9).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (90).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (90).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (91).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (91).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (92).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (92).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (93).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (93).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (94).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (94).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (95).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (95).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (96).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (96).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (97).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (97).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (98).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (98).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (99).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: magnolia_denudata/1 (99).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (1).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (1).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (10).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (10).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (100).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (101).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (102).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (103).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (104).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (105).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (106).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (107).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (108).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (109).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (11).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (11).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (110).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (111).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (112).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (113).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (114).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (115).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (116).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (117).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (118).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (119).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (12).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (12).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (120).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (121).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (122).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (123).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (124).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (125).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (126).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (127).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (128).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (129).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (13).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (13).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (130).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (131).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (132).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (133).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (134).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (135).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (136).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (137).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (138).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (139).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (14).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (14).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (140).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (141).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (142).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (143).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (144).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (145).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (146).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (147).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (148).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (149).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (15).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (15).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (150).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (151).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (152).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (153).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (154).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (155).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (156).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (157).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (158).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (159).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (16).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (16).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (160).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (161).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (162).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (163).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (164).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (165).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (166).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (167).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (168).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (169).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (17).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (17).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (170).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (171).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (172).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (173).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (174).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (175).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (176).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (177).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (178).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (179).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (18).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (18).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (180).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (181).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (182).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (183).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (184).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (185).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (186).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (187).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (188).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (189).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (19).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (19).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (190).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (191).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (192).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (193).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (194).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (195).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (196).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (197).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (198).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (199).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (2).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (2).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (20).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (20).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (200).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (201).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (202).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (203).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (204).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (205).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (206).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (21).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (21).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (22).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (22).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (23).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (23).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (24).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (24).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (25).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (25).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (26).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (26).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (27).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (27).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (28).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (28).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (29).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (29).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (3).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (3).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (30).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (30).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (31).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (31).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (32).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (32).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (33).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (33).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (34).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (34).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (35).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (35).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (36).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (36).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (37).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (37).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (38).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (38).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (39).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (39).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (4).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (4).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (40).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (40).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (41).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (41).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (42).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (42).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (43).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (43).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (44).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (44).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (45).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (45).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (46).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (46).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (47).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (47).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (48).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (48).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (49).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (49).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (5).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (5).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (50).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (50).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (51).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (51).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (52).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (52).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (53).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (53).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (54).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (54).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (55).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (55).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (56).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (56).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (57).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (57).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (58).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (58).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (59).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (59).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (6).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (6).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (60).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (60).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (61).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (61).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (62).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (62).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (63).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (63).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (64).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (64).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (65).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (65).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (66).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (66).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (67).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (67).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (68).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (68).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (69).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (69).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (7).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (7).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (70).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (70).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (71).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (71).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (72).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (72).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (73).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (73).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (74).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (74).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (75).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (75).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (76).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (76).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (77).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (77).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (78).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (78).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (79).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (79).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (8).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (8).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (80).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (80).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (81).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (81).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (82).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (82).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (83).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (83).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (84).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (84).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (85).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (85).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (86).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (86).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (87).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (87).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (88).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (88).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (89).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (89).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (9).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (9).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (90).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (90).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (91).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (91).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (92).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (92).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (93).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (93).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (94).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (94).png",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (95).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (96).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (97).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (98).jpg",
+      "passed": true
+    },
+    {
+      "check": "image hash: wisteria_sinensis/2 (99).jpg",
+      "passed": true
+    },
+    {
+      "check": "864 recognized source groups",
+      "passed": true
+    },
+    {
+      "check": "source groups cannot cross partitions",
+      "passed": true
+    },
+    {
+      "check": "byte duplicates cannot cross partitions",
+      "passed": true
+    },
+    {
+      "check": "133 recognized test source groups",
+      "passed": true
+    },
+    {
+      "check": "dataset metadata hash: annotations.csv",
+      "passed": true
+    },
+    {
+      "check": "dataset metadata hash: classes.json",
+      "passed": true
+    },
+    {
+      "check": "dataset metadata hash: checksums.sha256",
+      "passed": true
+    },
+    {
+      "check": "6 unique selected checkpoints",
+      "passed": true
+    },
+    {
+      "check": "6 unique test runs",
+      "passed": true
+    },
+    {
+      "check": "900 complete epoch records",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed11: 150 contiguous epochs",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed11: finite history",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed11: earliest best validation F1 selection",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed11: selected validation F1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed11: checkpoint hash",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: 150 contiguous epochs",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: finite history",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: earliest best validation F1 selection",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: selected validation F1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: checkpoint hash",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: BN statistics logged unchanged",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: phase-A warm initialization accuracy",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: phase-A warm initialization macro_recall",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: phase-A warm initialization macro_f1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed11: phase-A warm initialization confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed22: 150 contiguous epochs",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed22: finite history",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed22: earliest best validation F1 selection",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed22: selected validation F1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed22: checkpoint hash",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: 150 contiguous epochs",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: finite history",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: earliest best validation F1 selection",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: selected validation F1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: checkpoint hash",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: BN statistics logged unchanged",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: phase-A warm initialization accuracy",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: phase-A warm initialization macro_recall",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: phase-A warm initialization macro_f1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed22: phase-A warm initialization confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed33: 150 contiguous epochs",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed33: finite history",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed33: earliest best validation F1 selection",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed33: selected validation F1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:frozen:seed33: checkpoint hash",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: 150 contiguous epochs",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: finite history",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: earliest best validation F1 selection",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: selected validation F1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: checkpoint hash",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: BN statistics logged unchanged",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: phase-A warm initialization accuracy",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: phase-A warm initialization macro_recall",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: phase-A warm initialization macro_f1",
+      "passed": true
+    },
+    {
+      "check": "resnet34:warm:seed33: phase-A warm initialization confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "test image IDs",
+      "passed": true
+    },
+    {
+      "check": "test labels",
+      "passed": true
+    },
+    {
+      "check": "test source groups",
+      "passed": true
+    },
+    {
+      "check": "locked train/validation cache hash: resnet34_train_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "locked train/validation cache hash: resnet34_val_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "locked train/validation cache hash: resnet34_test_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "historical protocol hash matches original lock",
+      "passed": true
+    },
+    {
+      "check": "historical lock hash retained",
+      "passed": true
+    },
+    {
+      "check": "original source hashes unchanged",
+      "passed": true
+    },
+    {
+      "check": "post-training interface hash: code/predict_resnet34.py",
+      "passed": true
+    },
+    {
+      "check": "post-training interface hash: code/resnet34_adapter.py",
+      "passed": true
+    },
+    {
+      "check": "post-training interface hash: code/train_flower900_benchmark.py",
+      "passed": true
+    },
+    {
+      "check": "post-training interface hash: code/verify_extension.py",
+      "passed": true
+    },
+    {
+      "check": "post-training interface hash: run_resnet34.py",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_frozen_seed11.pth",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_warm_seed11.pth",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_frozen_seed22.pth",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_warm_seed22.pth",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_frozen_seed33.pth",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_warm_seed33.pth",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_train_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_val_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/resnet34_test_prefix.pt",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/source_snapshot/benchmark_backbones.py",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: models/comparison/source_snapshot/train_flower900_benchmark.py",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: weights/resnet34_a1_in1k.safetensors",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: weights/resnet34_hub_metadata.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: weights/resnet34_model_card.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: weights/resnet34_pretrained_config.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: weights/resnet34_provenance.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: provenance/original_protocol.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: provenance/original_selection_lock.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: environment_effective.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged source artifact: requirements.txt",
+      "passed": true
+    },
+    {
+      "check": "pretrained weight hash: resnet34",
+      "passed": true
+    },
+    {
+      "check": "resnet34:val cached IDs",
+      "passed": true
+    },
+    {
+      "check": "resnet34:val cached groups",
+      "passed": true
+    },
+    {
+      "check": "resnet34:val cached labels",
+      "passed": true
+    },
+    {
+      "check": "resnet34:test cached IDs",
+      "passed": true
+    },
+    {
+      "check": "resnet34:test cached groups",
+      "passed": true
+    },
+    {
+      "check": "resnet34:test cached labels",
+      "passed": true
+    },
+    {
+      "check": "all 134 original-image test prefixes match archived cache",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): checkpoint identity",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh val accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh val macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh val macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh val per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh val confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh test accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh test macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh test macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh test per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): fresh test confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): 134 fresh test predictions",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 11): test probabilities",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): checkpoint identity",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh val accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh val macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh val macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh val per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh val confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh test accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh test macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh test macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh test per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): fresh test confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): 134 fresh test predictions",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 22): test probabilities",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): checkpoint identity",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh val accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh val macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh val macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh val per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh val confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh test accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh test macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh test macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh test per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): fresh test confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): 134 fresh test predictions",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen', 33): test probabilities",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): checkpoint identity",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): BN stats disabled during train",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): BN affine gradients disabled",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.downsample.1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.downsample.1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.downsample.1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.downsample.1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.0.downsample.1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.1.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): frozen BN tensor 0.2.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh val accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh val macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh val macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh val per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh val confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh test accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh test macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh test macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh test per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): fresh test confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): 134 fresh test predictions",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 11): test probabilities",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): checkpoint identity",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): BN stats disabled during train",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): BN affine gradients disabled",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.downsample.1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.downsample.1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.downsample.1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.downsample.1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.0.downsample.1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.1.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): frozen BN tensor 0.2.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh val accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh val macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh val macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh val per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh val confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh test accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh test macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh test macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh test per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): fresh test confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): 134 fresh test predictions",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 22): test probabilities",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): checkpoint identity",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): BN stats disabled during train",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): BN affine gradients disabled",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.downsample.1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.downsample.1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.downsample.1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn1.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn1.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn1.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn2.running_mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn2.running_var",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn2.num_batches_tracked",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.downsample.1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.0.downsample.1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.1.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn1.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn1.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn2.weight",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): frozen BN tensor 0.2.bn2.bias",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh val accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh val macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh val macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh val per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh val confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh test accuracy",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh test macro_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh test macro_f1",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh test per_class_recall",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): fresh test confusion_matrix",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): 134 fresh test predictions",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm', 33): test probabilities",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen'): aggregate accuracy mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen'): aggregate accuracy SD",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen'): aggregate macro_recall mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen'): aggregate macro_recall SD",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen'): aggregate macro_f1 mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'frozen'): aggregate macro_f1 SD",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm'): aggregate accuracy mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm'): aggregate accuracy SD",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm'): aggregate macro_recall mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm'): aggregate macro_recall SD",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm'): aggregate macro_f1 mean",
+      "passed": true
+    },
+    {
+      "check": "('resnet34', 'warm'): aggregate macro_f1 SD",
+      "passed": true
+    }
+  ]
+}

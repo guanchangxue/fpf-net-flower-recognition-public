@@ -1,0 +1,109 @@
+absl-py==2.3.1
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.1
+aiosignal==1.4.0
+albumentations==1.2.0
+annotated-types==0.7.0
+attrs==26.1.0
+beautifulsoup4==4.15.0
+brotlicffi @ file:///C:/miniconda3/conda-bld/brotlicffi_1764961370587/work
+certifi @ file:///C:/Users/task_178221458302726/croot/certifi_1782214938388/work/certifi
+cffi @ file:///C:/Users/task_IuQViaCeTZa9W_0/croot/cffi_1784189024025/work
+charset-normalizer @ file:///C:/Users/task_cU6cRRWFQl6Bt_0/croot/charset-normalizer_1782917499173/work
+click==8.1.8
+colorama==0.4.6
+contextlib2==21.6.0
+contourpy==1.3.3
+cycler==0.12.1
+einops==0.8.1
+filelock @ file:///C:/Users/task_178170259649405/croot/filelock_1781703380481/work
+fonttools==4.63.0
+frozenlist==1.8.0
+fsspec==2026.6.0
+gdown==6.1.0
+gitdb==4.0.12
+GitPython==3.1.44
+gmpy2 @ file:///C:/miniconda3/conda-bld/gmpy2_1764748103115/work
+grpcio==1.73.1
+h5py==3.14.0
+huggingface-hub==0.17.3
+idna @ file:///C:/Users/task_178056140082204/croot/idna_1780561467236/work
+ImageIO==2.37.3
+importlib_resources==7.1.0
+Jinja2 @ file:///C:/b/abs_920kup4e6u/croot/jinja2_1741711580669/work
+joblib==1.5.3
+kiwisolver==1.5.0
+lightning==2.5.2
+lightning-utilities==0.15.3
+Markdown==3.10.2
+MarkupSafe @ file:///C:/Users/task_178239072175843/croot/markupsafe_1782390848574/work
+matplotlib==3.11.1
+MedPy==0.5.2
+mkl-service==2.4.0
+mkl_fft @ file:///C:/Users/dev-admin/mkl/mkl_fft_1730823082242/work
+mkl_random @ file:///C:/Users/dev-admin/mkl/mkl_random_1730822522280/work
+ml_collections==0.1.1
+monai==1.2.0
+mpmath @ file:///C:/b/abs_7833jrbiox/croot/mpmath_1690848321154/work
+multidict==6.7.1
+narwhals==2.24.0
+networkx @ file:///C:/miniconda3/conda-bld/networkx_1765378660274/work
+nibabel==5.4.2
+numpy==1.26.4
+opencv-python==4.5.5.64
+opencv-python-headless==4.9.0.80
+packaging==26.0
+pandas==3.0.3
+pillow @ file:///C:/b/abs_b50vowcrzo/croot/pillow_1738010273782/work
+platformdirs==4.10.1
+propcache==0.5.2
+protobuf==6.31.1
+pycparser @ file:///C:/Users/task_177495971060608/croot/pycparser_1774959807716/work
+pydantic==2.13.4
+pydantic_core==2.46.4
+pyparsing==3.3.2
+PySocks @ file:///C:/miniconda3/conda-bld/pysocks_1761753028158/work
+python-dateutil==2.9.0.post0
+pytorch-lightning==2.5.2
+pytorch-wavelets==1.3.0
+PyWavelets==1.9.0
+PyYAML @ file:///C:/miniconda3/conda-bld/pyyaml_1763465512847/work
+qudida==0.0.4
+regex==2026.7.19
+requests @ file:///C:/Users/task_178034870851729/croot/requests_1780348781727/work
+safetensors==0.5.3
+scikit-image==0.18.3
+scikit-learn==1.9.0
+scipy==1.17.1
+seaborn==0.13.2
+sentry-sdk==2.66.0
+simpleitk==2.5.2
+six==1.17.0
+smmap==5.0.3
+soupsieve==2.9.2
+sympy==1.14.0
+tensorboard==2.20.0
+tensorboard-data-server==0.7.2
+tensorboardX==2.6.4
+thop==0.1.1.post2209072238
+threadpoolctl==3.6.0
+tifffile==2026.3.3
+timm==0.9.2
+tokenizers==0.14.1
+torch==2.8.0+cu128
+torchaudio==2.8.0+cu128
+torchmetrics==1.7.4
+torchsummary==1.5.1
+torchvision==0.23.0+cu128
+tqdm==4.69.0
+transformers==4.34.1
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+tzdata==2026.3
+urllib3 @ file:///C:/Users/task_177853588401322/croot/urllib3_1778536216654/work
+wandb==0.21.0
+Werkzeug==3.1.8
+wget==3.2
+win_inet_pton @ file:///C:/miniconda3/conda-bld/win_inet_pton_1761746278197/work
+yacs==0.1.8
+yarl==1.24.2

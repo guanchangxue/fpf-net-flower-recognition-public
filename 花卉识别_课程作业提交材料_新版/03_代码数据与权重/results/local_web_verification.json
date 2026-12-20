@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "checked_utc": "2026-12-02T07:17:18.369427+00:00",
+  "service": {
+    "ready": true,
+    "model": "FastViT-T8 + PSCF + FSAG",
+    "seed": 11,
+    "checkpoint": "pscf_fsag_seed11.pth",
+    "checkpoint_sha256": "788c4425028f7868e13ab5066d4548bfd514298852e4e66a28b466e142264c33",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "pillow": "11.1.0",
+    "jpeg_decoder": "9.0",
+    "test_count": 134,
+    "scores_are_uncalibrated": true
+  },
+  "single_image": {
+    "image_id": "magnolia_denudata/1 (84).png",
+    "prediction": "magnolia_denudata",
+    "expected_prediction": "magnolia_denudata",
+    "top1_softmax": 0.9951836466789246,
+    "max_score_delta_vs_prior_batch_inference": 2.2649765014648438e-06,
+    "invalid_input_http_status": 400,
+    "browser_visible_prediction": "玉兰",
+    "result_placeholder_hidden_after_prediction": true,
+    "result_placeholder_computed_display": "none",
+    "console_errors": 0
+  },
+  "full_sequence": {
+    "status": "completed",
+    "done": 134,
+    "archive_verified": true,
+    "correct_count": 126,
+    "error_count": 8,
+    "metrics": {
+      "accuracy": 0.9402985074626866,
+      "macro_recall": 0.9405723905723905,
+      "macro_f1": 0.9403771896823124,
+      "per_class_recall": [
+        0.9333333333333333,
+        0.9772727272727273,
+        0.9111111111111111
+      ],
+      "per_class_precision": [
+        0.9545454545454546,
+        0.8958333333333334,
+        0.9761904761904762
+      ],
+      "per_class_f1": [
+        0.9438202247191012,
+        0.9347826086956522,
+        0.9425287356321839
+      ],
+      "confusion_matrix": [
+        [
+          42,
+          3,
+          0
+        ],
+        [
+          0,
+          43,
+          1
+        ],
+        [
+          2,
+          2,
+          41
+        ]
+      ],
+      "correct_count": 126,
+      "test_count": 134
+    },
+    "result_rows": 134,
+    "csv_all_rows": 134,
+    "csv_error_rows": 8,
+    "duplicate_start_http_status_observed_while_running": 409,
+    "browser_error_filter_rows": 8,
+    "browser_error_csv_href": "/api/test-runs/current/csv?errors_only=1"
+  },
+  "physical_camera": {
+    "tested": false,
+    "reason": "需要用户在浏览器中明确授权；仅验证按钮与实现路径，不宣称物理摄像头已实测"
+  },
+  "scope": "本地127.0.0.1网页，seed11单图与固定134张测试集；非公网部署，非视频连续帧检测"
+}

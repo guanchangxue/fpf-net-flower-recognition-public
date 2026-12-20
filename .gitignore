@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Regenerable distribution packages; local copies are retained.
+**/FPF-Net_云服务器部署包.zip
+**/FPF-Net_公网应用试用包.zip
+**/FPF-Net_本地应用试用包.zip

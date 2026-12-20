@@ -1,0 +1,121 @@
+{
+  "selection_metric": "best validation Macro-F1, ties broken by validation Accuracy",
+  "selection_seed": 11,
+  "test_seen_during_selection": false,
+  "selected_strategy": "random_crop",
+  "selected_checkpoint": "pscf_fsag_random_crop_seed11.pth",
+  "baseline_validation": {
+    "accuracy": 0.9552238805970149,
+    "macro_f1": 0.9553460073482322,
+    "confusion_matrix": [
+      [
+        43,
+        1,
+        1
+      ],
+      [
+        0,
+        41,
+        3
+      ],
+      [
+        0,
+        1,
+        44
+      ]
+    ],
+    "macro_recall": 0.955050505050505,
+    "per_class_recall": [
+      0.9555555555555556,
+      0.9318181818181818,
+      0.9777777777777777
+    ]
+  },
+  "candidate_validation": [
+    {
+      "strategy": "random_crop",
+      "best_epoch": 27,
+      "validation": {
+        "accuracy": 0.9776119402985075,
+        "macro_f1": 0.9774826059456041,
+        "macro_recall": 0.9772727272727272,
+        "per_class_recall": [
+          1.0,
+          0.9318181818181818,
+          1.0
+        ],
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            41,
+            3
+          ],
+          [
+            0,
+            0,
+            45
+          ]
+        ]
+      }
+    },
+    {
+      "strategy": "random_resized_crop",
+      "best_epoch": 55,
+      "validation": {
+        "accuracy": 0.9776119402985075,
+        "macro_f1": 0.9774826059456041,
+        "macro_recall": 0.9772727272727272,
+        "per_class_recall": [
+          1.0,
+          0.9318181818181818,
+          1.0
+        ],
+        "confusion_matrix": [
+          [
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            41,
+            3
+          ],
+          [
+            0,
+            0,
+            45
+          ]
+        ]
+      }
+    }
+  ],
+  "selection_runs_sha256": "65b161489ca0f7cb52673ca0050401334c069fa8ab37a8ae6999401784063fa0",
+  "checkpoint_sha256": {
+    "pscf_fsag_random_crop_seed11.pth": "389339059b6924292d342c19aefc807046fca7a8995e04731c726553c8aad60f",
+    "pscf_fsag_random_resized_crop_seed11.pth": "39d9f524c158c0fb95ba614cbe3e38ac2c6602e75e9f29cd036943e0fca077e1"
+  },
+  "strategies": {
+    "random_crop": {
+      "description": "Resize 256 followed by random translation crop 224",
+      "scale": null,
+      "ratio": null
+    },
+    "random_resized_crop": {
+      "description": "Resize 256 followed by mild random resized crop 224",
+      "scale": [
+        0.85,
+        1.0
+      ],
+      "ratio": [
+        0.9,
+        1.1
+      ]
+    }
+  }
+}

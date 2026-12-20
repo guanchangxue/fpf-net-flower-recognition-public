@@ -1,0 +1,516 @@
+{
+  "scope": "ResNet-34 only",
+  "dataset_source": "campus photographs",
+  "dataset_images": 892,
+  "split": {
+    "train": 624,
+    "validation": 134,
+    "test": 134
+  },
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "std_ddof": 0,
+  "protocol_group": "comparison_bn_stats_and_affine_frozen",
+  "baseline": {
+    "name": "resnet34",
+    "display": "ResNet-34",
+    "family": "传统CNN",
+    "variant": "warm",
+    "protocol_group": "comparison_bn_stats_and_affine_frozen",
+    "new_training": true,
+    "validation": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "accuracy": 0.8880597014925373,
+          "macro_recall": 0.8880471380471381,
+          "macro_f1": 0.8880131362889984,
+          "per_class_precision": [
+            0.9333333333333333,
+            0.8297872340425532,
+            0.9047619047619048
+          ],
+          "per_class_recall": [
+            0.9333333333333333,
+            0.8863636363636364,
+            0.8444444444444444
+          ],
+          "per_class_f1": [
+            0.9333333333333333,
+            0.8571428571428571,
+            0.8735632183908046
+          ],
+          "per_class_ovr_accuracy": [
+            0.9552238805970149,
+            0.9029850746268657,
+            0.917910447761194
+          ],
+          "confusion_matrix": [
+            [
+              42,
+              3,
+              0
+            ],
+            [
+              1,
+              39,
+              4
+            ],
+            [
+              2,
+              5,
+              38
+            ]
+          ]
+        },
+        {
+          "seed": 22,
+          "accuracy": 0.8955223880597015,
+          "macro_recall": 0.8954545454545455,
+          "macro_f1": 0.8954545454545455,
+          "per_class_precision": [
+            0.9333333333333333,
+            0.8478260869565217,
+            0.9069767441860465
+          ],
+          "per_class_recall": [
+            0.9333333333333333,
+            0.8863636363636364,
+            0.8666666666666667
+          ],
+          "per_class_f1": [
+            0.9333333333333333,
+            0.8666666666666667,
+            0.8863636363636364
+          ],
+          "per_class_ovr_accuracy": [
+            0.9552238805970149,
+            0.9104477611940298,
+            0.9253731343283582
+          ],
+          "confusion_matrix": [
+            [
+              42,
+              3,
+              0
+            ],
+            [
+              1,
+              39,
+              4
+            ],
+            [
+              2,
+              4,
+              39
+            ]
+          ]
+        },
+        {
+          "seed": 33,
+          "accuracy": 0.8731343283582089,
+          "macro_recall": 0.873063973063973,
+          "macro_f1": 0.8732980502643425,
+          "per_class_precision": [
+            0.9545454545454546,
+            0.8085106382978723,
+            0.8604651162790697
+          ],
+          "per_class_recall": [
+            0.9333333333333333,
+            0.8636363636363636,
+            0.8222222222222222
+          ],
+          "per_class_f1": [
+            0.9438202247191011,
+            0.8351648351648352,
+            0.8409090909090909
+          ],
+          "per_class_ovr_accuracy": [
+            0.9626865671641791,
+            0.8880597014925373,
+            0.8955223880597015
+          ],
+          "confusion_matrix": [
+            [
+              42,
+              3,
+              0
+            ],
+            [
+              0,
+              38,
+              6
+            ],
+            [
+              2,
+              6,
+              37
+            ]
+          ]
+        }
+      ],
+      "accuracy_mean": 0.8855721393034827,
+      "accuracy_std_ddof0": 0.009307605439736199,
+      "macro_recall_mean": 0.8855218855218855,
+      "macro_recall_std_ddof0": 0.009313685565932456,
+      "macro_f1_mean": 0.8855885773359621,
+      "macro_f1_std_ddof0": 0.009206390330125176,
+      "confusion_matrix_pooled": [
+        [
+          126,
+          9,
+          0
+        ],
+        [
+          2,
+          116,
+          14
+        ],
+        [
+          6,
+          15,
+          114
+        ]
+      ],
+      "class_metrics": [
+        {
+          "label": "magnolia_denudata",
+          "common_name": "玉兰",
+          "support_per_seed": 45,
+          "precision_mean": 0.9404040404040405,
+          "precision_std_ddof0": 0.00999948983496129,
+          "recall_mean": 0.9333333333333332,
+          "recall_std_ddof0": 1.1102230246251565e-16,
+          "f1_mean": 0.9368289637952559,
+          "f1_std_ddof0": 0.004943568008295444,
+          "ovr_accuracy_mean": 0.9577114427860697,
+          "ovr_accuracy_std_ddof0": 0.003517944185007709
+        },
+        {
+          "label": "jacaranda_mimosifolia",
+          "common_name": "蓝花楹",
+          "support_per_seed": 44,
+          "precision_mean": 0.8287079864323158,
+          "precision_std_ddof0": 0.016068596855582994,
+          "recall_mean": 0.8787878787878788,
+          "recall_std_ddof0": 0.010713739108887073,
+          "f1_mean": 0.8529914529914531,
+          "f1_std_ddof0": 0.013191334638407323,
+          "ovr_accuracy_mean": 0.900497512437811,
+          "ovr_accuracy_std_ddof0": 0.00930760543973616
+        },
+        {
+          "label": "wisteria_sinensis",
+          "common_name": "紫藤",
+          "support_per_seed": 45,
+          "precision_mean": 0.890734588409007,
+          "precision_std_ddof0": 0.021422839613948922,
+          "recall_mean": 0.8444444444444444,
+          "recall_std_ddof0": 0.018144368465060606,
+          "f1_mean": 0.8669453152211773,
+          "f1_std_ddof0": 0.019137683722466804,
+          "ovr_accuracy_mean": 0.9129353233830845,
+          "ovr_accuracy_std_ddof0": 0.01268412814326562
+        }
+      ]
+    },
+    "test": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "runs": [
+        {
+          "seed": 11,
+          "accuracy": 0.9029850746268657,
+          "macro_recall": 0.9028619528619529,
+          "macro_f1": 0.9032876196577234,
+          "per_class_precision": [
+            0.975609756097561,
+            0.8666666666666667,
+            0.875
+          ],
+          "per_class_recall": [
+            0.8888888888888888,
+            0.8863636363636364,
+            0.9333333333333333
+          ],
+          "per_class_f1": [
+            0.9302325581395349,
+            0.8764044943820225,
+            0.9032258064516129
+          ],
+          "per_class_ovr_accuracy": [
+            0.9552238805970149,
+            0.917910447761194,
+            0.9328358208955224
+          ],
+          "confusion_matrix": [
+            [
+              40,
+              4,
+              1
+            ],
+            [
+              0,
+              39,
+              5
+            ],
+            [
+              1,
+              2,
+              42
+            ]
+          ]
+        },
+        {
+          "seed": 22,
+          "accuracy": 0.9029850746268657,
+          "macro_recall": 0.9028619528619529,
+          "macro_f1": 0.9032363250998614,
+          "per_class_precision": [
+            0.9523809523809523,
+            0.9069767441860465,
+            0.8571428571428571
+          ],
+          "per_class_recall": [
+            0.8888888888888888,
+            0.8863636363636364,
+            0.9333333333333333
+          ],
+          "per_class_f1": [
+            0.9195402298850575,
+            0.896551724137931,
+            0.8936170212765957
+          ],
+          "per_class_ovr_accuracy": [
+            0.9477611940298507,
+            0.9328358208955224,
+            0.9253731343283582
+          ],
+          "confusion_matrix": [
+            [
+              40,
+              3,
+              2
+            ],
+            [
+              0,
+              39,
+              5
+            ],
+            [
+              2,
+              1,
+              42
+            ]
+          ]
+        },
+        {
+          "seed": 33,
+          "accuracy": 0.8880597014925373,
+          "macro_recall": 0.8880471380471381,
+          "macro_f1": 0.8884589751532389,
+          "per_class_precision": [
+            0.9743589743589743,
+            0.8666666666666667,
+            0.84
+          ],
+          "per_class_recall": [
+            0.8444444444444444,
+            0.8863636363636364,
+            0.9333333333333333
+          ],
+          "per_class_f1": [
+            0.9047619047619048,
+            0.8764044943820225,
+            0.8842105263157894
+          ],
+          "per_class_ovr_accuracy": [
+            0.9402985074626866,
+            0.917910447761194,
+            0.917910447761194
+          ],
+          "confusion_matrix": [
+            [
+              38,
+              4,
+              3
+            ],
+            [
+              0,
+              39,
+              5
+            ],
+            [
+              1,
+              2,
+              42
+            ]
+          ]
+        }
+      ],
+      "accuracy_mean": 0.8980099502487562,
+      "accuracy_std_ddof0": 0.007035888370015418,
+      "macro_recall_mean": 0.8979236812570147,
+      "macro_recall_std_ddof0": 0.006983770678385665,
+      "macro_f1_mean": 0.8983276399702746,
+      "macro_f1_std_ddof0": 0.0069782312341626525,
+      "confusion_matrix_pooled": [
+        [
+          118,
+          11,
+          6
+        ],
+        [
+          0,
+          117,
+          15
+        ],
+        [
+          4,
+          5,
+          126
+        ]
+      ],
+      "class_metrics": [
+        {
+          "label": "magnolia_denudata",
+          "common_name": "玉兰",
+          "support_per_seed": 45,
+          "precision_mean": 0.9674498942791625,
+          "precision_std_ddof0": 0.01066757926892263,
+          "recall_mean": 0.8740740740740741,
+          "recall_std_ddof0": 0.020951312035156943,
+          "f1_mean": 0.9181782309288323,
+          "f1_std_ddof0": 0.010442854869508102,
+          "ovr_accuracy_mean": 0.9477611940298507,
+          "ovr_accuracy_std_ddof0": 0.006093258066624793
+        },
+        {
+          "label": "jacaranda_mimosifolia",
+          "common_name": "蓝花楹",
+          "support_per_seed": 44,
+          "precision_mean": 0.8801033591731265,
+          "precision_std_ddof0": 0.019002352776072557,
+          "recall_mean": 0.8863636363636364,
+          "recall_std_ddof0": 0.0,
+          "f1_mean": 0.883120237633992,
+          "f1_std_ddof0": 0.009497495188350883,
+          "ovr_accuracy_mean": 0.9228855721393034,
+          "ovr_accuracy_std_ddof0": 0.007035888370015418
+        },
+        {
+          "label": "wisteria_sinensis",
+          "common_name": "紫藤",
+          "support_per_seed": 45,
+          "precision_mean": 0.8573809523809524,
+          "precision_std_ddof0": 0.01428968198868921,
+          "recall_mean": 0.9333333333333332,
+          "recall_std_ddof0": 1.1102230246251565e-16,
+          "f1_mean": 0.8936844513479993,
+          "f1_std_ddof0": 0.007763102033416685,
+          "ovr_accuracy_mean": 0.9253731343283582,
+          "ovr_accuracy_std_ddof0": 0.006093258066624838
+        }
+      ]
+    },
+    "trainable_parameters": 13108739,
+    "backbone_parameters": 21284672,
+    "feature_dimension": 512,
+    "parameters_with_three_class_head": 21286211,
+    "cut": "layer4 trainable; prefix through layer3",
+    "pretraining_recipe": "timm/resnet34.a1_in1k",
+    "pretrained_weight_sha256": "829a220f9529d2b1ffdc8719d3273463001e0daf411eaf1916865d9db62c0ed2",
+    "pretraining_distillation": false,
+    "paper_url": "https://arxiv.org/abs/1512.03385",
+    "source": "models/comparison",
+    "selected_epochs": {
+      "11": 57,
+      "22": 93,
+      "33": 59
+    },
+    "pretrained_provenance": {
+      "name": "resnet34",
+      "recipe": "resnet34.a1_in1k",
+      "hf_hub_id": "timm/resnet34.a1_in1k",
+      "revision": "0e8757122c4c09b15fb9300c0fd09b3fe89e28bf",
+      "source_url": "https://huggingface.co/timm/resnet34.a1_in1k/resolve/0e8757122c4c09b15fb9300c0fd09b3fe89e28bf/model.safetensors",
+      "download_url": "https://hf-mirror.com/timm/resnet34.a1_in1k/resolve/0e8757122c4c09b15fb9300c0fd09b3fe89e28bf/model.safetensors",
+      "metadata_url": "https://hf-mirror.com/api/models/timm/resnet34.a1_in1k?blobs=true",
+      "local": "resnet34_a1_in1k.safetensors",
+      "sha256": "829a220f9529d2b1ffdc8719d3273463001e0daf411eaf1916865d9db62c0ed2",
+      "bytes": 87278522,
+      "sha256_verified_against": "Hugging Face repository LFS metadata returned by hf-mirror",
+      "strict_load_passed": true,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "pretrained_classes": 1000,
+      "pretrained_dataset": "ImageNet-1k",
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "pretrained_cfg": {
+        "url": "https://github.com/huggingface/pytorch-image-models/releases/download/v0.1-rsb-weights/resnet34_a1_0-46f8f793.pth",
+        "hf_hub_id": "timm/resnet34.a1_in1k",
+        "architecture": "resnet34",
+        "tag": "a1_in1k",
+        "custom_load": false,
+        "input_size": [
+          3,
+          224,
+          224
+        ],
+        "test_input_size": [
+          3,
+          288,
+          288
+        ],
+        "fixed_input_size": false,
+        "interpolation": "bicubic",
+        "crop_pct": 0.95,
+        "test_crop_pct": 1.0,
+        "crop_mode": "center",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "num_classes": 1000,
+        "pool_size": [
+          7,
+          7
+        ],
+        "first_conv": "conv1",
+        "classifier": "fc",
+        "license": "apache-2.0",
+        "origin_url": "https://github.com/huggingface/pytorch-image-models",
+        "paper_ids": "arXiv:2110.00476"
+      },
+      "model_card_license": "apache-2.0",
+      "pretraining_distillation": false,
+      "architecture_paper": "https://arxiv.org/abs/1512.03385",
+      "official_architecture_repository": "https://github.com/huggingface/pytorch-image-models",
+      "model_parameters_with_imagenet_head": 21797672
+    },
+    "model_card_url": "https://huggingface.co/timm/resnet34.a1_in1k"
+  },
+  "source_comprehensive_results": "outputs/花卉识别_扩展基线对比实验_20261114/results/comprehensive_results.json"
+}

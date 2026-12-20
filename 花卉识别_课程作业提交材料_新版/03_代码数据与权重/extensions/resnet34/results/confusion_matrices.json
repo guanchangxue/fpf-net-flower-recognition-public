@@ -1,0 +1,70 @@
+[
+  {
+    "name": "resnet34",
+    "variant": "frozen",
+    "class_order": [
+      "magnolia_denudata",
+      "jacaranda_mimosifolia",
+      "wisteria_sinensis"
+    ],
+    "pooled_confusion_matrix": [
+      [
+        119,
+        11,
+        5
+      ],
+      [
+        0,
+        117,
+        15
+      ],
+      [
+        3,
+        9,
+        123
+      ]
+    ],
+    "prediction_events": 402,
+    "unique_photos": 134,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "note": "Same test photos evaluated three times; counts are not independent photos."
+  },
+  {
+    "name": "resnet34",
+    "variant": "warm",
+    "class_order": [
+      "magnolia_denudata",
+      "jacaranda_mimosifolia",
+      "wisteria_sinensis"
+    ],
+    "pooled_confusion_matrix": [
+      [
+        118,
+        11,
+        6
+      ],
+      [
+        0,
+        117,
+        15
+      ],
+      [
+        4,
+        5,
+        126
+      ]
+    ],
+    "prediction_events": 402,
+    "unique_photos": 134,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "note": "Same test photos evaluated three times; counts are not independent photos."
+  }
+]

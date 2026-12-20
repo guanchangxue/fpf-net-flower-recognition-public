@@ -1,0 +1,28 @@
+name: fpfnet
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.cloud
+    command: ["https://${DOMAIN}"]
+    expose:
+      - "8000"
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2-alpine
+    command: ["sh", "-c", "exec caddy reverse-proxy --from ${DOMAIN} --to app:8000"]
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,21 @@
+{
+  "protocol_sha256": "2ba48fef1c56e8f92be66f4df19ba0b0db805db6fdd9e66ae78c91d34888ccb7",
+  "run_results_sha256": "b96db5bcbf4735bc303359dbecd76dd20d48e5ddb4312d9ab46343b825638ecd",
+  "validation_summary_sha256": "668aa931656f4f253ef28a2cb766fb7aea4729778a94b308d8c54a073d5cc92c",
+  "selected_checkpoints": {
+    "baseline_seed11.pth": "1e20362561be10f56a67ef7153fc767933a1e80a82f1418795833f49222bb3ad",
+    "baseline_seed22.pth": "3d917dd0cc80572a318b4891948c4baea01f7e4f8ab582889c5a1bb16d46815e",
+    "baseline_seed33.pth": "214b7b9abaa58d56f836da96d519258cf61e31d1de88e450da0c6f79f116f9b6",
+    "pscf_seed11.pth": "d0511dd00b409cd8f2f074c35b93afa783d855b339125c88ef1a095c490c8d6e",
+    "pscf_seed22.pth": "ee3c55f805c89ef429edb8070ab08c20d172700079532ea1869ad6dd70bdf926",
+    "pscf_seed33.pth": "d7f2aa025ac8ffa762c2e901c1fd95cc8a2c64feb54643a321dc9b7f53bdac32",
+    "fsag_seed11.pth": "0f5c76157f3214ecf0830e0a5e9602f70c6ba09e6acdccf2beb40efec97c3f48",
+    "fsag_seed22.pth": "5203118efc2fb1651b60245fde88a791174eae5afef34c91087d405bafc1f45c",
+    "fsag_seed33.pth": "b8d80b3adb4a1fd500fcd55595f51696bb8d8c9208e0b9fecdfa7f34741c7ba8",
+    "pscf_fsag_seed11.pth": "788c4425028f7868e13ab5066d4548bfd514298852e4e66a28b466e142264c33",
+    "pscf_fsag_seed22.pth": "dd63d9d71109b1ed04c6d6ddd3dbdc3569edd7c780328530ca1c92f96ad67834",
+    "pscf_fsag_seed33.pth": "a4026d493f649ae6b7cda6d89909a0c895aed750a189212c764521ca660d5407"
+  },
+  "test_seen_this_training": false,
+  "selection": "earliest highest validation macro-F1 including epoch zero"
+}

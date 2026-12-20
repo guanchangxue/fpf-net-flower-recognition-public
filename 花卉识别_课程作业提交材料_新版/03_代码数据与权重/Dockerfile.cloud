@@ -1,0 +1,28 @@
+FROM docker.m.daocloud.io/continuumio/miniconda3:24.11.1-0
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1
+
+# 使用与原始实验归档一致的 libjpeg 9.x，避免边界 JPEG 样本因解码差异翻转。
+RUN conda create --name app --override-channels -c defaults \
+        python=3.11 pillow=11.1.0 jpeg=9f -y && conda clean -afy
+ENV PATH="/opt/conda/envs/app/bin:${PATH}"
+
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
+COPY requirements-cloud.txt /app/requirements-cloud.txt
+RUN pip install -r /app/requirements-cloud.txt
+COPY wheels /tmp/wheels
+RUN pip install /tmp/wheels/*.whl && rm -rf /tmp/wheels
+RUN python -c "from PIL import features; version = features.version('jpg'); assert version == '9.0', f'JPEG 9.0 required, got {version}'"
+
+COPY code /app/code
+COPY weights/fastvit_t8.pth.tar /app/weights/fastvit_t8.pth.tar
+COPY models/ablation/pscf_fsag_seed11.pth /app/models/ablation/pscf_fsag_seed11.pth
+COPY data/new_flowers_70_15_15 /app/data/new_flowers_70_15_15
+COPY results/test_predictions_ablation.csv /app/results/test_predictions_ablation.csv
+COPY results/results_full_model_class_metrics.json /app/results/results_full_model_class_metrics.json
+
+EXPOSE 8000
+ENTRYPOINT ["python", "code/local_web.py", "--root", "/app", "--port", "8000", "--device", "cpu", "--public-url"]

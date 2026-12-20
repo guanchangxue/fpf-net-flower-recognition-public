@@ -1,0 +1,22 @@
+{
+  "ranking_by_validation": {
+    "frozen": [
+      "densenet121:frozen",
+      "mobilenetv3_large_100:frozen",
+      "efficientformer_l1:frozen",
+      "efficientformerv2_s0:frozen",
+      "resnet34:frozen"
+    ],
+    "warm": [
+      "densenet121:warm",
+      "mobilenetv3_large_100:warm",
+      "efficientformer_l1:warm",
+      "efficientformerv2_s0:warm",
+      "resnet34:warm"
+    ]
+  },
+  "protocol_sha256": "c940368dd16f8dec557978f3ec39ce14572bc34f977aa330cc4abd907cbb25f2",
+  "validation_runs_sha256": "0b71cd207d1b5a5896ff3598f7a73d718d8c9c99d65612c99101120a977c713a",
+  "cache_index_sha256": "937c26cd6c34563cb8a428e297d013e178c2765d2b93e0dbf890df56559f2267",
+  "test_seen_this_screen": false
+}

@@ -1,0 +1,34 @@
+{
+  "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:12:53) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "C:\\Users\\Ayaka\\.conda\\envs\\ubench\\python.exe",
+  "modules": {
+    "torch": {
+      "version": "2.8.0+cu128",
+      "path": "C:\\Users\\Ayaka\\.conda\\envs\\ubench\\Lib\\site-packages\\torch\\__init__.py"
+    },
+    "torchvision": {
+      "version": "0.23.0+cu128",
+      "path": "C:\\Users\\Ayaka\\.conda\\envs\\ubench\\Lib\\site-packages\\torchvision\\__init__.py"
+    },
+    "numpy": {
+      "version": "1.26.4",
+      "path": "C:\\Users\\Ayaka\\.conda\\envs\\ubench\\Lib\\site-packages\\numpy\\__init__.py"
+    },
+    "PIL": {
+      "version": "11.1.0",
+      "path": "C:\\Users\\Ayaka\\.conda\\envs\\ubench\\Lib\\site-packages\\PIL\\__init__.py"
+    },
+    "timm": {
+      "version": "1.0.30",
+      "path": "runtime/timm/__init__.py"
+    },
+    "safetensors": {
+      "version": "0.5.3",
+      "path": "runtime/safetensors/__init__.py"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "note": "Versions used in completed training; bundled-module paths are relative for the submission"
+}

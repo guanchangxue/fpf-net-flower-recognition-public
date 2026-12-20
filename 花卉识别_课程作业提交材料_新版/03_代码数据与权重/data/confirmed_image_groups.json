@@ -1,0 +1,744 @@
+{
+  "algorithm": "pHash DCT 64-bit <=12 or dHash <=5 candidate search, visual review; byte-identical, confirmed crops/reencodes and two visually confirmed same-scene/session pairs grouped; all original images retained",
+  "confirmed_pairs": [
+    {
+      "i": 236,
+      "j": 238,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": true,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (70).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (71).jpg"
+    },
+    {
+      "i": 250,
+      "j": 252,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": true,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (77).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (78).jpg"
+    },
+    {
+      "i": 254,
+      "j": 258,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": true,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (79).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (80).jpg"
+    },
+    {
+      "i": 262,
+      "j": 264,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": true,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (82).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (83).jpg"
+    },
+    {
+      "i": 266,
+      "j": 268,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": true,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (84).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (85).jpg"
+    },
+    {
+      "i": 270,
+      "j": 272,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": true,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (86).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (87).jpg"
+    },
+    {
+      "i": 317,
+      "j": 319,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": true,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (106).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (107).jpg"
+    },
+    {
+      "i": 472,
+      "j": 574,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (45).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (91).jpg"
+    },
+    {
+      "i": 749,
+      "j": 751,
+      "phash_distance": 0,
+      "dhash_distance": 0,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (32).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (33).jpg"
+    },
+    {
+      "i": 437,
+      "j": 519,
+      "phash_distance": 2,
+      "dhash_distance": 1,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (29).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (66).png"
+    },
+    {
+      "i": 425,
+      "j": 495,
+      "phash_distance": 2,
+      "dhash_distance": 2,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (23).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (55).png"
+    },
+    {
+      "i": 441,
+      "j": 521,
+      "phash_distance": 2,
+      "dhash_distance": 4,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (30).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (67).png"
+    },
+    {
+      "i": 433,
+      "j": 451,
+      "phash_distance": 2,
+      "dhash_distance": 5,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (27).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (35).png"
+    },
+    {
+      "i": 443,
+      "j": 523,
+      "phash_distance": 4,
+      "dhash_distance": 0,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (31).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (68).png"
+    },
+    {
+      "i": 454,
+      "j": 490,
+      "phash_distance": 4,
+      "dhash_distance": 0,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (37).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (53).jpg"
+    },
+    {
+      "i": 446,
+      "j": 494,
+      "phash_distance": 4,
+      "dhash_distance": 1,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (33).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (55).jpg"
+    },
+    {
+      "i": 452,
+      "j": 492,
+      "phash_distance": 4,
+      "dhash_distance": 3,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (36).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (54).jpg"
+    },
+    {
+      "i": 453,
+      "j": 455,
+      "phash_distance": 4,
+      "dhash_distance": 3,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (36).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (37).png"
+    },
+    {
+      "i": 457,
+      "j": 518,
+      "phash_distance": 4,
+      "dhash_distance": 4,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (38).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (66).jpg"
+    },
+    {
+      "i": 503,
+      "j": 508,
+      "phash_distance": 4,
+      "dhash_distance": 6,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (59).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (61).jpg"
+    },
+    {
+      "i": 497,
+      "j": 507,
+      "phash_distance": 6,
+      "dhash_distance": 4,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (56).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (60).png"
+    },
+    {
+      "i": 436,
+      "j": 499,
+      "phash_distance": 6,
+      "dhash_distance": 5,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (29).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (57).png"
+    },
+    {
+      "i": 459,
+      "j": 520,
+      "phash_distance": 6,
+      "dhash_distance": 7,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (39).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (67).jpg"
+    },
+    {
+      "i": 442,
+      "j": 501,
+      "phash_distance": 10,
+      "dhash_distance": 5,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (31).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (58).png"
+    },
+    {
+      "i": 189,
+      "j": 211,
+      "phash_distance": 10,
+      "dhash_distance": 13,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (49).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (59).png"
+    },
+    {
+      "i": 432,
+      "j": 507,
+      "phash_distance": 12,
+      "dhash_distance": 7,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (27).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (60).png"
+    },
+    {
+      "i": 604,
+      "j": 610,
+      "phash_distance": 8,
+      "dhash_distance": 11,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (108).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (112).jpg",
+      "grouping_reason": "visually confirmed same scene and apparent photo session; conservatively keep in one source group"
+    },
+    {
+      "i": 699,
+      "j": 706,
+      "phash_distance": 12,
+      "dhash_distance": 19,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (187).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (192).jpg",
+      "grouping_reason": "visually confirmed same scene and apparent photo session; conservatively keep in one source group"
+    }
+  ],
+  "groups": [
+    [
+      {
+        "index": 189,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (49).png",
+        "name": "1 (49).png",
+        "sha256": "5e9d610a500f274a57eb64df26f0079a6d3aceecc140704d6a52852a9ce2722a"
+      },
+      {
+        "index": 211,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (59).png",
+        "name": "1 (59).png",
+        "sha256": "c11ea1aa37c057a7ecd804e726b386963911c150de32d545c4a9af4ff46e4d71"
+      }
+    ],
+    [
+      {
+        "index": 236,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (70).jpg",
+        "name": "1 (70).jpg",
+        "sha256": "c9d76c272f8a071c4851fb12cbd5b36cd0b876186a909627f0209cac36001315"
+      },
+      {
+        "index": 238,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (71).jpg",
+        "name": "1 (71).jpg",
+        "sha256": "c9d76c272f8a071c4851fb12cbd5b36cd0b876186a909627f0209cac36001315"
+      }
+    ],
+    [
+      {
+        "index": 250,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (77).jpg",
+        "name": "1 (77).jpg",
+        "sha256": "ca95bfc045a3b2baf9739021ee50f079716e5f7d44ed60c53e877d2c2edc2730"
+      },
+      {
+        "index": 252,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (78).jpg",
+        "name": "1 (78).jpg",
+        "sha256": "ca95bfc045a3b2baf9739021ee50f079716e5f7d44ed60c53e877d2c2edc2730"
+      }
+    ],
+    [
+      {
+        "index": 254,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (79).jpg",
+        "name": "1 (79).jpg",
+        "sha256": "896888e79fa515edbe898b8297eaf1221fbd3aa9d77ae474c82bb5caea11d886"
+      },
+      {
+        "index": 258,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (80).jpg",
+        "name": "1 (80).jpg",
+        "sha256": "896888e79fa515edbe898b8297eaf1221fbd3aa9d77ae474c82bb5caea11d886"
+      }
+    ],
+    [
+      {
+        "index": 262,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (82).jpg",
+        "name": "1 (82).jpg",
+        "sha256": "67877ebed877df7478ea4ba35e191e573ed12721432a45350ecec0bce7a9099c"
+      },
+      {
+        "index": 264,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (83).jpg",
+        "name": "1 (83).jpg",
+        "sha256": "67877ebed877df7478ea4ba35e191e573ed12721432a45350ecec0bce7a9099c"
+      }
+    ],
+    [
+      {
+        "index": 266,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (84).jpg",
+        "name": "1 (84).jpg",
+        "sha256": "bf49c6a46444faeb190ced31514d67deece97a3142de161e23b93a38687bed02"
+      },
+      {
+        "index": 268,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (85).jpg",
+        "name": "1 (85).jpg",
+        "sha256": "bf49c6a46444faeb190ced31514d67deece97a3142de161e23b93a38687bed02"
+      }
+    ],
+    [
+      {
+        "index": 270,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (86).jpg",
+        "name": "1 (86).jpg",
+        "sha256": "e7fbcad3b142752569802e86ab3e8c8cdc2ed66bd8b6ba548f1535c647d00297"
+      },
+      {
+        "index": 272,
+        "label": "magnolia_denudata",
+        "path": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (87).jpg",
+        "name": "1 (87).jpg",
+        "sha256": "e7fbcad3b142752569802e86ab3e8c8cdc2ed66bd8b6ba548f1535c647d00297"
+      }
+    ],
+    [
+      {
+        "index": 317,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (106).jpg",
+        "name": "3 (106).jpg",
+        "sha256": "4a48efcad301f6913b329895b7d793d4c2e4b5c3e068583f13d8d2cedade62f1"
+      },
+      {
+        "index": 319,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (107).jpg",
+        "name": "3 (107).jpg",
+        "sha256": "4a48efcad301f6913b329895b7d793d4c2e4b5c3e068583f13d8d2cedade62f1"
+      }
+    ],
+    [
+      {
+        "index": 425,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (23).png",
+        "name": "3 (23).png",
+        "sha256": "c4eaa94ddce1a4fe9df65eebbb913c1408ef15c9616903ea55113cd40276178e"
+      },
+      {
+        "index": 495,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (55).png",
+        "name": "3 (55).png",
+        "sha256": "9b628a6e4106fcf04cf6f709360c176a48265d2906122c48fac1747839db5005"
+      }
+    ],
+    [
+      {
+        "index": 432,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (27).jpg",
+        "name": "3 (27).jpg",
+        "sha256": "9b011a9733d3994c73595e27cb442774fd630e6a69a4f89445be38c143f18d7f"
+      },
+      {
+        "index": 497,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (56).png",
+        "name": "3 (56).png",
+        "sha256": "53d50c59981f1e1e717942c5955f24cdaec7c95bfa9b2ae3564e347e0fbf0e91"
+      },
+      {
+        "index": 507,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (60).png",
+        "name": "3 (60).png",
+        "sha256": "4d78131a03805d86188a648e20415d115edf41b9efe40eab0f658414b5723ef7"
+      }
+    ],
+    [
+      {
+        "index": 433,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (27).png",
+        "name": "3 (27).png",
+        "sha256": "49a1699526910a7bee03717dfacf428f5080d0e33122ec99a461bab4a70066b7"
+      },
+      {
+        "index": 451,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (35).png",
+        "name": "3 (35).png",
+        "sha256": "470d081118a9d04a3fcbf49687d75f00ea940b497870eb5df120169946505d9e"
+      }
+    ],
+    [
+      {
+        "index": 436,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (29).jpg",
+        "name": "3 (29).jpg",
+        "sha256": "1356a39236dd2e169708054bd7d15a3c20b43d9f5c7d60ca2a5125e4701b2a25"
+      },
+      {
+        "index": 499,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (57).png",
+        "name": "3 (57).png",
+        "sha256": "f708aa121ab361f5a64307544481653920f207a9a224593aea3d4b567bc095da"
+      }
+    ],
+    [
+      {
+        "index": 437,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (29).png",
+        "name": "3 (29).png",
+        "sha256": "89599abdd850ee7bdbf68848b8b9aaca09b8351a3efd900cda1f03aa140c0a36"
+      },
+      {
+        "index": 519,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (66).png",
+        "name": "3 (66).png",
+        "sha256": "5e8cc61f8f8cb58c6595a68366b5f9ade7447f09af05195ab420ab4453a000f8"
+      }
+    ],
+    [
+      {
+        "index": 441,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (30).png",
+        "name": "3 (30).png",
+        "sha256": "80103e1ee8c3d0ecf3c66229b03ebb85ab606ef57b2555af17b87e258b0e7978"
+      },
+      {
+        "index": 521,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (67).png",
+        "name": "3 (67).png",
+        "sha256": "ddfb34e04cebf623d6ea1b2ffd1a01b6be3a41dc14ebcc09fd15b45505e9d714"
+      }
+    ],
+    [
+      {
+        "index": 442,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (31).jpg",
+        "name": "3 (31).jpg",
+        "sha256": "957caf394dc34ff64f8bd3b910179f35606357d94d855648a63a5071fe96a433"
+      },
+      {
+        "index": 501,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (58).png",
+        "name": "3 (58).png",
+        "sha256": "afee55f69b856d53ce8d41e9ccff207b156c132db022134e5e423b30b44aca09"
+      }
+    ],
+    [
+      {
+        "index": 443,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (31).png",
+        "name": "3 (31).png",
+        "sha256": "6dc46d1dd1615c1f65c32f2ba03d7b92428d09ec227114acc8f8c50c50f51fd7"
+      },
+      {
+        "index": 523,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (68).png",
+        "name": "3 (68).png",
+        "sha256": "34c7ef70e3d4292e0644fc9be1e5a5b2f98865ede75bb8006a967d4368d72c24"
+      }
+    ],
+    [
+      {
+        "index": 446,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (33).jpg",
+        "name": "3 (33).jpg",
+        "sha256": "9fa08a810368fcafa7bd4992a01430175e5cd39bc521c7a8b9d71c3657245e20"
+      },
+      {
+        "index": 494,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (55).jpg",
+        "name": "3 (55).jpg",
+        "sha256": "e7e2046267b190a62cd8bce812c34aa350ae419d8f1268895887324a14dd387f"
+      }
+    ],
+    [
+      {
+        "index": 452,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (36).jpg",
+        "name": "3 (36).jpg",
+        "sha256": "4a1be82f5283790c855a5933b994227ea6b50145e4a7bd78b41be2f4ff1d8328"
+      },
+      {
+        "index": 492,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (54).jpg",
+        "name": "3 (54).jpg",
+        "sha256": "45e22fd4fe77368eb5bf794310a1ecbbe0b8d229a1118f73ca69e95f67bc5b39"
+      }
+    ],
+    [
+      {
+        "index": 453,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (36).png",
+        "name": "3 (36).png",
+        "sha256": "f730b78556bf05dea3e7f62c00976f5387ef25d1f62da5ae3dbf50aec9b8abbd"
+      },
+      {
+        "index": 455,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (37).png",
+        "name": "3 (37).png",
+        "sha256": "99d9eb21e8a6782631f5dd9426118ffe901a585cfa4f71c861048b712e9f17dd"
+      }
+    ],
+    [
+      {
+        "index": 454,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (37).jpg",
+        "name": "3 (37).jpg",
+        "sha256": "d9a32cc99507a599b6e5c23d98e3faeb3d3260548a366bf1211035f6263ac4c1"
+      },
+      {
+        "index": 490,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (53).jpg",
+        "name": "3 (53).jpg",
+        "sha256": "47d2971c7fe2035828a036ae76254c890584d6588388c70e0a94e354bb7c795f"
+      }
+    ],
+    [
+      {
+        "index": 457,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (38).png",
+        "name": "3 (38).png",
+        "sha256": "0f17e0bda5c13b66200997793a334c48397c04cb83dbac35c45c4ef2a432a52e"
+      },
+      {
+        "index": 518,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (66).jpg",
+        "name": "3 (66).jpg",
+        "sha256": "c6a183b55549c3340f77b915d5106de4bc4bd034777e4a0e6d8bc3fb2b572dfd"
+      }
+    ],
+    [
+      {
+        "index": 459,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (39).png",
+        "name": "3 (39).png",
+        "sha256": "9644a12723f9e0e15014cbca2d7279fbd5a250791d2ddeb936181340b2d878bc"
+      },
+      {
+        "index": 520,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (67).jpg",
+        "name": "3 (67).jpg",
+        "sha256": "ab5d181845d3b126b7a6ca0a936de473919038881010a7d7552606aff6eb3f89"
+      }
+    ],
+    [
+      {
+        "index": 472,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (45).jpg",
+        "name": "3 (45).jpg",
+        "sha256": "bb800df04ebe937e681bcb07dc304ea223cf8bd8b27262d4f0f504f7b8731d89"
+      },
+      {
+        "index": 574,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (91).jpg",
+        "name": "3 (91).jpg",
+        "sha256": "d294430c66e2f172e4b04ff2b6b961c642edeee5383d7db3cb1fdbc425821589"
+      }
+    ],
+    [
+      {
+        "index": 503,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (59).png",
+        "name": "3 (59).png",
+        "sha256": "4f16b104e7832a96641aef4da414dfc47a4dbe04dbb6278dd578aa7d2e8817ef"
+      },
+      {
+        "index": 508,
+        "label": "jacaranda_mimosifolia",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\蓝花楹\\3 (61).jpg",
+        "name": "3 (61).jpg",
+        "sha256": "a6be0703b1483ae3bec54b91cdb89606db8fd72f65e9cb61036e60cb87bd0c38"
+      }
+    ],
+    [
+      {
+        "index": 604,
+        "label": "wisteria_sinensis",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (108).jpg",
+        "name": "2 (108).jpg",
+        "sha256": "5da4dfec0a8052bc8c4ab701becca5a8332a3f87c9f5f82d465a29474426d4cb"
+      },
+      {
+        "index": 610,
+        "label": "wisteria_sinensis",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (112).jpg",
+        "name": "2 (112).jpg",
+        "sha256": "6e45d484c26a55b31bfb336525bf1378cdf72a24b7c35b5104b8c81fc943454f"
+      }
+    ],
+    [
+      {
+        "index": 699,
+        "label": "wisteria_sinensis",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (187).jpg",
+        "name": "2 (187).jpg",
+        "sha256": "07b75a8dda7b342b598175e0548ee67319ae577450735eed94ff77a842b8775d"
+      },
+      {
+        "index": 706,
+        "label": "wisteria_sinensis",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (192).jpg",
+        "name": "2 (192).jpg",
+        "sha256": "8e630331ad993796987d921a30db5254257f398303b43606a960d5554aa876ab"
+      }
+    ],
+    [
+      {
+        "index": 749,
+        "label": "wisteria_sinensis",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (32).jpg",
+        "name": "2 (32).jpg",
+        "sha256": "6cddf43160de5f51c3e53beecbe251604d77b9e792844dedb7e7928e1eedf1b3"
+      },
+      {
+        "index": 751,
+        "label": "wisteria_sinensis",
+        "path": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (33).jpg",
+        "name": "2 (33).jpg",
+        "sha256": "8d4d7e8fbbc33afc18223c0221a0aadcfef772fea2a9bad80252821e71b9674e"
+      }
+    ]
+  ],
+  "rejected_pairs": [
+    {
+      "i": 5,
+      "j": 882,
+      "phash_distance": 12,
+      "dhash_distance": 23,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (100).png",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (92).png"
+    },
+    {
+      "i": 78,
+      "j": 259,
+      "phash_distance": 12,
+      "dhash_distance": 23,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (134).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\玉兰\\1 (80).png"
+    }
+  ],
+  "all_images": 892,
+  "group_count": 864,
+  "source_scene_pairs": [
+    {
+      "i": 604,
+      "j": 610,
+      "phash_distance": 8,
+      "dhash_distance": 11,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (108).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (112).jpg",
+      "grouping_reason": "visually confirmed same scene and apparent photo session; conservatively keep in one source group"
+    },
+    {
+      "i": 699,
+      "j": 706,
+      "phash_distance": 12,
+      "dhash_distance": 19,
+      "same_sha": false,
+      "a": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (187).jpg",
+      "b": "C:\\Users\\Ayaka\\Desktop\\花卉识别\\紫藤\\2 (192).jpg",
+      "grouping_reason": "visually confirmed same scene and apparent photo session; conservatively keep in one source group"
+    }
+  ]
+}
